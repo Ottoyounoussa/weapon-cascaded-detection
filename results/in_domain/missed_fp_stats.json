@@ -1,0 +1,27 @@
+{
+  "n_val_fp_total": 201,
+  "n_missed": 78,
+  "n_correctly_filtered": 123,
+  "by_source_category": {
+    "confusion_sans_arme": 33,
+    "background_pur": 3,
+    "armes_propres": 28,
+    "confusion_pure": 14
+  },
+  "by_predicted_class": {
+    "Handgun": 35,
+    "Machine_Gun": 43
+  },
+  "by_confidence_bin": {
+    "0.10-0.25": 24,
+    "0.50-0.75": 20,
+    "0.75+": 3,
+    "0.25-0.50": 31
+  },
+  "by_coco_object": {
+    "cell phone": 21,
+    "remote": 6,
+    "book": 16,
+    "backpack": 10
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "model_a": {
+    "seed": 0,
+    "epochs_run": 6,
+    "stopped_early_at": 6,
+    "best_epoch_macro_f1": 0.7285853848160443,
+    "best_val_accuracy": 0.8540630182421227,
+    "best_val_precision": {
+      "false_positive": 0.5675675675675675,
+      "true_gun": 0.9059745347698335
+    },
+    "best_val_recall": {
+      "false_positive": 0.5223880597014925,
+      "true_gun": 0.9203980099502488
+    },
+    "best_val_f1": {
+      "false_positive": 0.5440414507772021,
+      "true_gun": 0.9131293188548865
+    },
+    "best_val_confusion_matrix": [
+      [
+        105,
+        96
+      ],
+      [
+        80,
+        925
+      ]
+    ],
+    "roc_auc_false_positive_detection": 0.8020643053389768,
+    "n_train": 1980,
+    "n_val": 1206
+  },
+  "model_b": {
+    "seed": 42,
+    "epochs_run": 6,
+    "stopped_early_at": 6,
+    "best_epoch_macro_f1": 0.7057217473884141,
+    "best_val_accuracy": 0.8159203980099502,
+    "best_val_precision": {
+      "false_positive": 0.4606741573033708,
+      "true_gun": 0.9169329073482428
+    },
+    "best_val_recall": {
+      "false_positive": 0.6119402985074627,
+      "true_gun": 0.8567164179104477
+    },
+    "best_val_f1": {
+      "false_positive": 0.5256410256410257,
+      "true_gun": 0.8858024691358025
+    },
+    "best_val_confusion_matrix": [
+      [
+        123,
+        78
+      ],
+      [
+        144,
+        861
+      ]
+    ],
+    "roc_auc_false_positive_detection": 0.819380708398307,
+    "n_train": 1980,
+    "n_val": 1206
+  },
+  "model_c": {
+    "seed": 123,
+    "epochs_run": 11,
+    "stopped_early_at": 11,
+    "best_epoch_macro_f1": 0.7141367213425619,
+    "best_val_accuracy": 0.8424543946932007,
+    "best_val_precision": {
+      "false_positive": 0.5279187817258884,
+      "true_gun": 0.9038652130822596
+    },
+    "best_val_recall": {
+      "false_positive": 0.5174129353233831,
+      "true_gun": 0.9074626865671642
+    },
+    "best_val_f1": {
+      "false_positive": 0.5226130653266332,
+      "true_gun": 0.9056603773584906
+    },
+    "best_val_confusion_matrix": [
+      [
+        104,
+        97
+      ],
+      [
+        93,
+        912
+      ]
+    ],
+    "roc_auc_false_positive_detection": 0.7986039949506201,
+    "n_train": 1980,
+    "n_val": 1206
+  }
+}

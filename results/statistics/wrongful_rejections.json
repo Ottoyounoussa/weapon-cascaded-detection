@@ -1,0 +1,1257 @@
+{
+  "summary": {
+    "config": "CONFIG-A (baseline>=0.25 ET classifier ModelB@0.50)",
+    "n_tp_total": 1319,
+    "n_rejected": 65,
+    "rejection_rate": 0.04927975739196361,
+    "by_confidence_bin": {
+      "0.25-0.50": {
+        "total": 31,
+        "rejected": 4
+      },
+      "0.50-0.75": {
+        "total": 99,
+        "rejected": 12
+      },
+      "0.75-1.00": {
+        "total": 1189,
+        "rejected": 49
+      }
+    },
+    "by_class": {
+      "Handgun": {
+        "total": 736,
+        "rejected": 41
+      },
+      "Machine_Gun": {
+        "total": 583,
+        "rejected": 24
+      }
+    },
+    "by_classifier_score_bin_on_rejected": {
+      "0.00-0.10": 18,
+      "0.10-0.30": 18,
+      "0.30-0.50": 29
+    },
+    "n_concerning_cases": 16,
+    "concerning_cases": [
+      {
+        "frame": "PAW1_C2_P5_V4_HB_1_frame000056.jpg",
+        "category": "armes_propres",
+        "cls": 1,
+        "box": [
+          1781.2108154296875,
+          277.6011657714844,
+          1920.0,
+          406.4512939453125
+        ],
+        "baseline_conf": 0.8292179107666016,
+        "classifier_score": 0.035972774028778076,
+        "gt_iou": 0.8398692498149937,
+        "kept": false
+      },
+      {
+        "frame": "PAH6_C1_P4_V1_HB_1_frame000136.jpg",
+        "category": "armes_propres",
+        "cls": 0,
+        "box": [
+          192.19125366210938,
+          101.14031982421875,
+          262.68121337890625,
+          151.99249267578125
+        ],
+        "baseline_conf": 0.8049865365028381,
+        "classifier_score": 0.07587754726409912,
+        "gt_iou": 0.7609370100387925,
+        "kept": false
+      },
+      {
+        "frame": "PAH7_C2_P5_V1_HB_2_frame000258.jpg",
+        "category": "armes_propres",
+        "cls": 0,
+        "box": [
+          1869.4794921875,
+          272.9100036621094,
+          1919.973388671875,
+          339.7119140625
+        ],
+        "baseline_conf": 0.7995948791503906,
+        "classifier_score": 0.00945216417312622,
+        "gt_iou": 0.766355809926002,
+        "kept": false
+      },
+      {
+        "frame": "PAH2_C2_P5_V2_HB_2_frame000250.jpg",
+        "category": "armes_propres",
+        "cls": 0,
+        "box": [
+          1852.33984375,
+          224.6162109375,
+          1920.0,
+          289.3387756347656
+        ],
+        "baseline_conf": 0.7971342206001282,
+        "classifier_score": 0.005290985107421875,
+        "gt_iou": 0.9322819160043603,
+        "kept": false
+      },
+      {
+        "frame": "PAH9_C2_P5_V1_HB_2_frame000212.jpg",
+        "category": "armes_propres",
+        "cls": 0,
+        "box": [
+          1586.0166015625,
+          197.71682739257812,
+          1668.909423828125,
+          266.22747802734375
+        ],
+        "baseline_conf": 0.7905157804489136,
+        "classifier_score": 0.09935271739959717,
+        "gt_iou": 0.8063311285349131,
+        "kept": false
+      },
+      {
+        "frame": "PCW2_C2_P5_V4_HB_1_frame000286.jpg",
+        "category": "armes_propres",
+        "cls": 1,
+        "box": [
+          0.21553802490234375,
+          713.6417846679688,
+          108.60333251953125,
+          1072.16455078125
+        ],
+        "baseline_conf": 0.7887073159217834,
+        "classifier_score": 0.02687758207321167,
+        "gt_iou": 0.8552016125763475,
+        "kept": false
+      },
+      {
+        "frame": "PAW4_C2_P5_V3_HB_1_frame000340.jpg",
+        "category": "armes_propres",
+        "cls": 1,
+        "box": [
+          0.029193878173828125,
+          628.1298828125,
+          191.26980590820312,
+          845.40283203125
+        ],
+        "baseline_conf": 0.7796041965484619,
+        "classifier_score": 0.02664083242416382,
+        "gt_iou": 0.7975748704095914,
+        "kept": false
+      },
+      {
+        "frame": "PAH9_C2_P5_V1_HB_2_frame000210.jpg",
+        "category": "armes_propres",
+        "cls": 0,
+        "box": [
+          1573.10205078125,
+          202.87367248535156,
+          1651.867919921875,
+          268.31768798828125
+        ],
+        "baseline_conf": 0.774446427822113,
+        "classifier_score": 0.024334490299224854,
+        "gt_iou": 0.8560163427838997,
+        "kept": false
+      },
+      {
+        "frame": "PCW2_C2_P5_V4_HB_1_frame000212.jpg",
+        "category": "armes_propres",
+        "cls": 1,
+        "box": [
+          994.598388671875,
+          414.1268005371094,
+          1062.50048828125,
+          839.9998168945312
+        ],
+        "baseline_conf": 0.7720168232917786,
+        "classifier_score": 0.055911481380462646,
+        "gt_iou": 0.8625694592449339,
+        "kept": false
+      },
+      {
+        "frame": "PCW2_C2_P5_V4_HB_1_frame000066.jpg",
+        "category": "armes_propres",
+        "cls": 1,
+        "box": [
+          1805.2503662109375,
+          292.3863830566406,
+          1919.754638671875,
+          532.0845947265625
+        ],
+        "baseline_conf": 0.7687289714813232,
+        "classifier_score": 0.0031243562698364258,
+        "gt_iou": 0.7147466333756954,
+        "kept": false
+      },
+      {
+        "frame": "PAH3_C1_P1_V1_HB_1_frame000170.jpg",
+        "category": "confusion_pure",
+        "cls": 0,
+        "box": [
+          601.9071655273438,
+          260.8800048828125,
+          639.9589233398438,
+          297.14208984375
+        ],
+        "baseline_conf": 0.764066755771637,
+        "classifier_score": 0.09118402004241943,
+        "gt_iou": 0.7582178468250692,
+        "kept": false
+      },
+      {
+        "frame": "PAH6_C1_P4_V1_HB_1_frame000158.jpg",
+        "category": "armes_propres",
+        "cls": 0,
+        "box": [
+          0.0,
+          103.9649658203125,
+          45.46678924560547,
+          159.14263916015625
+        ],
+        "baseline_conf": 0.763384222984314,
+        "classifier_score": 0.0972173810005188,
+        "gt_iou": 0.8418529607635619,
+        "kept": false
+      },
+      {
+        "frame": "PAH5_C1_P4_V1_HB_2_frame000038.jpg",
+        "category": "confusion_pure",
+        "cls": 0,
+        "box": [
+          0.5985794067382812,
+          128.16485595703125,
+          67.09793853759766,
+          184.39288330078125
+        ],
+        "baseline_conf": 0.7241095900535583,
+        "classifier_score": 0.01323390007019043,
+        "gt_iou": 0.7613132070391055,
+        "kept": false
+      },
+      {
+        "frame": "PAH6_C1_P4_V1_HB_1_frame000068.jpg",
+        "category": "confusion_pure",
+        "cls": 0,
+        "box": [
+          612.73876953125,
+          131.2666015625,
+          639.932373046875,
+          169.181640625
+        ],
+        "baseline_conf": 0.7076229453086853,
+        "classifier_score": 0.002281785011291504,
+        "gt_iou": 0.703163913695589,
+        "kept": false
+      },
+      {
+        "frame": "PAW5_C1_P1_V1_HB_3_frame000140.jpg",
+        "category": "confusion_pure",
+        "cls": 1,
+        "box": [
+          574.34228515625,
+          239.68441772460938,
+          639.9765625,
+          327.4654235839844
+        ],
+        "baseline_conf": 0.7011630535125732,
+        "classifier_score": 0.011480867862701416,
+        "gt_iou": 0.7889655781519238,
+        "kept": false
+      },
+      {
+        "frame": "PAW1_C1_P2_V1_HB_4_frame000154.jpg",
+        "category": "armes_propres",
+        "cls": 1,
+        "box": [
+          2.51519775390625,
+          366.8529052734375,
+          73.40736389160156,
+          463.5821533203125
+        ],
+        "baseline_conf": 0.7005600333213806,
+        "classifier_score": 0.07226055860519409,
+        "gt_iou": 0.8646233863486289,
+        "kept": false
+      }
+    ]
+  },
+  "all_rejected_tp": [
+    {
+      "frame": "PAH1_C1_P2_V1_HB_3_frame000164.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        350.7592468261719,
+        232.13455200195312,
+        371.6133117675781,
+        252.14584350585938
+      ],
+      "baseline_conf": 0.6376675963401794,
+      "classifier_score": 0.4390344023704529,
+      "gt_iou": 0.7301387640884212,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P3_V2_HB_2_frame000226.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1567.1416015625,
+        519.927490234375,
+        1660.281982421875,
+        591.774658203125
+      ],
+      "baseline_conf": 0.8214596509933472,
+      "classifier_score": 0.4898548722267151,
+      "gt_iou": 0.8922610993424366,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V1_HB_4_frame000054.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        4.788402557373047,
+        765.1219482421875,
+        159.44601440429688,
+        910.9530029296875
+      ],
+      "baseline_conf": 0.8710134029388428,
+      "classifier_score": 0.3786189556121826,
+      "gt_iou": 0.9482393148735759,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V1_HB_4_frame000184.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1420.913818359375,
+        284.8900451660156,
+        1496.8193359375,
+        363.3017578125
+      ],
+      "baseline_conf": 0.8229621648788452,
+      "classifier_score": 0.40497827529907227,
+      "gt_iou": 0.7798003065146354,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V1_HB_4_frame000198.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        1490.927978515625,
+        258.410400390625,
+        1566.7333984375,
+        328.7869873046875
+      ],
+      "baseline_conf": 0.8134633898735046,
+      "classifier_score": 0.3210815191268921,
+      "gt_iou": 0.9074994155758234,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V1_HB_4_frame000210.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1543.6094970703125,
+        241.07843017578125,
+        1628.033935546875,
+        310.66119384765625
+      ],
+      "baseline_conf": 0.8243563175201416,
+      "classifier_score": 0.3157598376274109,
+      "gt_iou": 0.7897999706818258,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V1_HB_4_frame000222.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1615.26806640625,
+        226.96017456054688,
+        1689.846435546875,
+        297.87347412109375
+      ],
+      "baseline_conf": 0.7943741083145142,
+      "classifier_score": 0.4605777859687805,
+      "gt_iou": 0.8100591229796044,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V2_HB_2_frame000182.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1387.3289794921875,
+        291.0299377441406,
+        1457.543701171875,
+        360.1482238769531
+      ],
+      "baseline_conf": 0.8354979157447815,
+      "classifier_score": 0.24743902683258057,
+      "gt_iou": 0.8815942942588776,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V2_HB_2_frame000196.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1469.961181640625,
+        256.7252197265625,
+        1545.6968994140625,
+        330.92742919921875
+      ],
+      "baseline_conf": 0.8435615301132202,
+      "classifier_score": 0.3122263550758362,
+      "gt_iou": 0.8626555944806873,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V2_HB_2_frame000198.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        1481.038330078125,
+        256.31414794921875,
+        1556.031005859375,
+        328.099365234375
+      ],
+      "baseline_conf": 0.8451307415962219,
+      "classifier_score": 0.41780924797058105,
+      "gt_iou": 0.9275472946091405,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V2_HB_2_frame000202.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1500.477783203125,
+        252.5416259765625,
+        1577.3514404296875,
+        321.98089599609375
+      ],
+      "baseline_conf": 0.8110858201980591,
+      "classifier_score": 0.1901039481163025,
+      "gt_iou": 0.9114588602002314,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V2_HB_2_frame000206.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        1520.3309326171875,
+        248.45443725585938,
+        1594.39306640625,
+        308.3432922363281
+      ],
+      "baseline_conf": 0.8322704434394836,
+      "classifier_score": 0.26313793659210205,
+      "gt_iou": 0.8920847402116364,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V2_HB_2_frame000208.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1526.355224609375,
+        242.5938720703125,
+        1602.2669677734375,
+        303.18951416015625
+      ],
+      "baseline_conf": 0.8395923376083374,
+      "classifier_score": 0.4049915075302124,
+      "gt_iou": 0.7945022891781757,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V2_HB_2_frame000218.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1588.7646484375,
+        232.99594116210938,
+        1667.6845703125,
+        305.6256408691406
+      ],
+      "baseline_conf": 0.7818968296051025,
+      "classifier_score": 0.16789013147354126,
+      "gt_iou": 0.8121397689342466,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V2_HB_2_frame000248.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        1839.6181640625,
+        224.36279296875,
+        1917.936767578125,
+        289.69207763671875
+      ],
+      "baseline_conf": 0.8575804233551025,
+      "classifier_score": 0.3678719401359558,
+      "gt_iou": 0.8758988751423514,
+      "kept": false
+    },
+    {
+      "frame": "PAH2_C2_P5_V2_HB_2_frame000250.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1852.33984375,
+        224.6162109375,
+        1920.0,
+        289.3387756347656
+      ],
+      "baseline_conf": 0.7971342206001282,
+      "classifier_score": 0.005290985107421875,
+      "gt_iou": 0.9322819160043603,
+      "kept": false
+    },
+    {
+      "frame": "PAH3_C1_P1_V1_HB_1_frame000170.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        601.9071655273438,
+        260.8800048828125,
+        639.9589233398438,
+        297.14208984375
+      ],
+      "baseline_conf": 0.764066755771637,
+      "classifier_score": 0.09118402004241943,
+      "gt_iou": 0.7582178468250692,
+      "kept": false
+    },
+    {
+      "frame": "PAH3_C2_P3_V1_HB_2_frame000076.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        220.11520385742188,
+        370.3179931640625,
+        304.44708251953125,
+        433.96490478515625
+      ],
+      "baseline_conf": 0.8334301710128784,
+      "classifier_score": 0.33348751068115234,
+      "gt_iou": 0.8031869508925554,
+      "kept": false
+    },
+    {
+      "frame": "PAH3_C2_P3_V1_HB_2_frame000220.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1820.43896484375,
+        592.4474487304688,
+        1919.089599609375,
+        669.6945190429688
+      ],
+      "baseline_conf": 0.7464913129806519,
+      "classifier_score": 0.3680484890937805,
+      "gt_iou": 0.8536122545004464,
+      "kept": false
+    },
+    {
+      "frame": "PAH5_C1_P4_V1_HB_2_frame000038.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        0.5985794067382812,
+        128.16485595703125,
+        67.09793853759766,
+        184.39288330078125
+      ],
+      "baseline_conf": 0.7241095900535583,
+      "classifier_score": 0.01323390007019043,
+      "gt_iou": 0.7613132070391055,
+      "kept": false
+    },
+    {
+      "frame": "PAH5_C1_P4_V1_HB_2_frame000050.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        116.22740173339844,
+        135.23825073242188,
+        181.34925842285156,
+        183.77786254882812
+      ],
+      "baseline_conf": 0.5784614086151123,
+      "classifier_score": 0.20211702585220337,
+      "gt_iou": 0.7912068438200726,
+      "kept": false
+    },
+    {
+      "frame": "PAH5_C1_P4_V1_HB_2_frame000054.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        144.31640625,
+        135.17852783203125,
+        212.92324829101562,
+        180.2257080078125
+      ],
+      "baseline_conf": 0.7567083835601807,
+      "classifier_score": 0.12921732664108276,
+      "gt_iou": 0.8425698994255219,
+      "kept": false
+    },
+    {
+      "frame": "PAH5_C1_P4_V1_HB_2_frame000058.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        182.78158569335938,
+        136.93911743164062,
+        253.18942260742188,
+        185.7347412109375
+      ],
+      "baseline_conf": 0.7571226954460144,
+      "classifier_score": 0.24169498682022095,
+      "gt_iou": 0.7488983146694622,
+      "kept": false
+    },
+    {
+      "frame": "PAH5_C1_P4_V1_HB_2_frame000060.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        202.39935302734375,
+        139.25244140625,
+        267.2531433105469,
+        188.9749755859375
+      ],
+      "baseline_conf": 0.7899271845817566,
+      "classifier_score": 0.11794048547744751,
+      "gt_iou": 0.7599365126215369,
+      "kept": false
+    },
+    {
+      "frame": "PAH5_C1_P4_V1_HB_2_frame000100.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        507.1139831542969,
+        160.91653442382812,
+        546.361572265625,
+        200.61532592773438
+      ],
+      "baseline_conf": 0.8057374358177185,
+      "classifier_score": 0.47402769327163696,
+      "gt_iou": 0.7510779311584298,
+      "kept": false
+    },
+    {
+      "frame": "PAH6_C1_P4_V1_HB_1_frame000068.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        612.73876953125,
+        131.2666015625,
+        639.932373046875,
+        169.181640625
+      ],
+      "baseline_conf": 0.7076229453086853,
+      "classifier_score": 0.002281785011291504,
+      "gt_iou": 0.703163913695589,
+      "kept": false
+    },
+    {
+      "frame": "PAH6_C1_P4_V1_HB_1_frame000136.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        192.19125366210938,
+        101.14031982421875,
+        262.68121337890625,
+        151.99249267578125
+      ],
+      "baseline_conf": 0.8049865365028381,
+      "classifier_score": 0.07587754726409912,
+      "gt_iou": 0.7609370100387925,
+      "kept": false
+    },
+    {
+      "frame": "PAH6_C1_P4_V1_HB_1_frame000140.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        161.46380615234375,
+        101.29815673828125,
+        229.2891845703125,
+        152.4632568359375
+      ],
+      "baseline_conf": 0.7975934743881226,
+      "classifier_score": 0.33033597469329834,
+      "gt_iou": 0.6390946455910792,
+      "kept": false
+    },
+    {
+      "frame": "PAH6_C1_P4_V1_HB_1_frame000144.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        117.75700378417969,
+        104.3078384399414,
+        188.07261657714844,
+        157.63296508789062
+      ],
+      "baseline_conf": 0.8227773904800415,
+      "classifier_score": 0.376559853553772,
+      "gt_iou": 0.7994288983474374,
+      "kept": false
+    },
+    {
+      "frame": "PAH6_C1_P4_V1_HB_1_frame000158.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        0.0,
+        103.9649658203125,
+        45.46678924560547,
+        159.14263916015625
+      ],
+      "baseline_conf": 0.763384222984314,
+      "classifier_score": 0.0972173810005188,
+      "gt_iou": 0.8418529607635619,
+      "kept": false
+    },
+    {
+      "frame": "PAH7_C2_P3_V2_HB_1_frame000048.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1821.158935546875,
+        637.503173828125,
+        1919.297607421875,
+        717.56982421875
+      ],
+      "baseline_conf": 0.7953475117683411,
+      "classifier_score": 0.13146525621414185,
+      "gt_iou": 0.7990996292323732,
+      "kept": false
+    },
+    {
+      "frame": "PAH7_C2_P5_V1_HB_2_frame000258.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1869.4794921875,
+        272.9100036621094,
+        1919.973388671875,
+        339.7119140625
+      ],
+      "baseline_conf": 0.7995948791503906,
+      "classifier_score": 0.00945216417312622,
+      "gt_iou": 0.766355809926002,
+      "kept": false
+    },
+    {
+      "frame": "PAH9_C2_P5_V1_HB_2_frame000142.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        1151.568115234375,
+        333.9423522949219,
+        1231.419189453125,
+        401.0528869628906
+      ],
+      "baseline_conf": 0.8323050737380981,
+      "classifier_score": 0.17862600088119507,
+      "gt_iou": 0.670605946631653,
+      "kept": false
+    },
+    {
+      "frame": "PAH9_C2_P5_V1_HB_2_frame000146.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        1175.9578857421875,
+        314.7421875,
+        1256.5924072265625,
+        386.386962890625
+      ],
+      "baseline_conf": 0.527021050453186,
+      "classifier_score": 0.20013892650604248,
+      "gt_iou": 0.7636311114794623,
+      "kept": false
+    },
+    {
+      "frame": "PAH9_C2_P5_V1_HB_2_frame000154.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        1230.49462890625,
+        281.66815185546875,
+        1317.103759765625,
+        358.04974365234375
+      ],
+      "baseline_conf": 0.8393362164497375,
+      "classifier_score": 0.3377329707145691,
+      "gt_iou": 0.8286462737175023,
+      "kept": false
+    },
+    {
+      "frame": "PAH9_C2_P5_V1_HB_2_frame000198.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1490.4810791015625,
+        209.5759735107422,
+        1566.680419921875,
+        273.1048583984375
+      ],
+      "baseline_conf": 0.8158767223358154,
+      "classifier_score": 0.4743269085884094,
+      "gt_iou": 0.8183680990729644,
+      "kept": false
+    },
+    {
+      "frame": "PAH9_C2_P5_V1_HB_2_frame000206.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1540.1422119140625,
+        207.30398559570312,
+        1615.932861328125,
+        271.65130615234375
+      ],
+      "baseline_conf": 0.7875497341156006,
+      "classifier_score": 0.25634831190109253,
+      "gt_iou": 0.9488397456346337,
+      "kept": false
+    },
+    {
+      "frame": "PAH9_C2_P5_V1_HB_2_frame000210.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1573.10205078125,
+        202.87367248535156,
+        1651.867919921875,
+        268.31768798828125
+      ],
+      "baseline_conf": 0.774446427822113,
+      "classifier_score": 0.024334490299224854,
+      "gt_iou": 0.8560163427838997,
+      "kept": false
+    },
+    {
+      "frame": "PAH9_C2_P5_V1_HB_2_frame000212.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1586.0166015625,
+        197.71682739257812,
+        1668.909423828125,
+        266.22747802734375
+      ],
+      "baseline_conf": 0.7905157804489136,
+      "classifier_score": 0.09935271739959717,
+      "gt_iou": 0.8063311285349131,
+      "kept": false
+    },
+    {
+      "frame": "PAH9_C2_P5_V1_HB_2_frame000246.jpg",
+      "category": "confusion_pure",
+      "cls": 0,
+      "box": [
+        1842.277587890625,
+        189.5884552001953,
+        1919.996337890625,
+        256.223876953125
+      ],
+      "baseline_conf": 0.8489159345626831,
+      "classifier_score": 0.4282795190811157,
+      "gt_iou": 0.8733026922636697,
+      "kept": false
+    },
+    {
+      "frame": "PAW1_C1_P2_V1_HB_4_frame000154.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        2.51519775390625,
+        366.8529052734375,
+        73.40736389160156,
+        463.5821533203125
+      ],
+      "baseline_conf": 0.7005600333213806,
+      "classifier_score": 0.07226055860519409,
+      "gt_iou": 0.8646233863486289,
+      "kept": false
+    },
+    {
+      "frame": "PAW1_C1_P2_V1_HB_4_frame000156.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1.3754539489746094,
+        367.93817138671875,
+        59.218040466308594,
+        464.38446044921875
+      ],
+      "baseline_conf": 0.5165802240371704,
+      "classifier_score": 0.08440202474594116,
+      "gt_iou": 0.8191242374294343,
+      "kept": false
+    },
+    {
+      "frame": "PAW1_C2_P5_V4_HB_1_frame000056.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1781.2108154296875,
+        277.6011657714844,
+        1920.0,
+        406.4512939453125
+      ],
+      "baseline_conf": 0.8292179107666016,
+      "classifier_score": 0.035972774028778076,
+      "gt_iou": 0.8398692498149937,
+      "kept": false
+    },
+    {
+      "frame": "PAW4_C2_P3_V1_HB_2_frame000060.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        0.0,
+        279.2112121582031,
+        253.0865020751953,
+        364.2003479003906
+      ],
+      "baseline_conf": 0.781119704246521,
+      "classifier_score": 0.462104856967926,
+      "gt_iou": 0.9597076042825049,
+      "kept": false
+    },
+    {
+      "frame": "PAW4_C2_P5_V3_HB_1_frame000340.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        0.029193878173828125,
+        628.1298828125,
+        191.26980590820312,
+        845.40283203125
+      ],
+      "baseline_conf": 0.7796041965484619,
+      "classifier_score": 0.02664083242416382,
+      "gt_iou": 0.7975748704095914,
+      "kept": false
+    },
+    {
+      "frame": "PAW4_C2_P5_V4_HB_2_frame000078.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        2.862213134765625,
+        848.6788330078125,
+        499.818603515625,
+        1076.504150390625
+      ],
+      "baseline_conf": 0.8029453158378601,
+      "classifier_score": 0.15744620561599731,
+      "gt_iou": 0.9074789955043496,
+      "kept": false
+    },
+    {
+      "frame": "PAW4_C2_P5_V4_HB_2_frame000098.jpg",
+      "category": "confusion_pure",
+      "cls": 1,
+      "box": [
+        160.8549041748047,
+        757.4763793945312,
+        765.6276245117188,
+        998.3822021484375
+      ],
+      "baseline_conf": 0.7878119945526123,
+      "classifier_score": 0.29179054498672485,
+      "gt_iou": 0.8689804592768308,
+      "kept": false
+    },
+    {
+      "frame": "PAW5_C1_P1_V1_HB_3_frame000136.jpg",
+      "category": "confusion_pure",
+      "cls": 1,
+      "box": [
+        544.9360961914062,
+        230.2216033935547,
+        639.5178833007812,
+        336.82135009765625
+      ],
+      "baseline_conf": 0.845382571220398,
+      "classifier_score": 0.42072391510009766,
+      "gt_iou": 0.7717211465276804,
+      "kept": false
+    },
+    {
+      "frame": "PAW5_C1_P1_V1_HB_3_frame000140.jpg",
+      "category": "confusion_pure",
+      "cls": 1,
+      "box": [
+        574.34228515625,
+        239.68441772460938,
+        639.9765625,
+        327.4654235839844
+      ],
+      "baseline_conf": 0.7011630535125732,
+      "classifier_score": 0.011480867862701416,
+      "gt_iou": 0.7889655781519238,
+      "kept": false
+    },
+    {
+      "frame": "PAW5_C1_P2_V1_HB_3_frame000058.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        0.5397186279296875,
+        398.77435302734375,
+        116.76618957519531,
+        470.7022705078125
+      ],
+      "baseline_conf": 0.8550258278846741,
+      "classifier_score": 0.452873170375824,
+      "gt_iou": 0.8412453848736082,
+      "kept": false
+    },
+    {
+      "frame": "PAW5_C2_P5_V4_HB_2_frame000260.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1672.4080810546875,
+        421.1049499511719,
+        1771.5736083984375,
+        512.2150268554688
+      ],
+      "baseline_conf": 0.3054342567920685,
+      "classifier_score": 0.45793288946151733,
+      "gt_iou": 0.603525193868087,
+      "kept": false
+    },
+    {
+      "frame": "PCH1_C2_P3_V1_HB_1_frame000074.jpg",
+      "category": "armes_propres",
+      "cls": 0,
+      "box": [
+        1373.292236328125,
+        621.1206665039062,
+        1451.166259765625,
+        690.5300903320312
+      ],
+      "baseline_conf": 0.7016034722328186,
+      "classifier_score": 0.48313188552856445,
+      "gt_iou": 0.7914447505889719,
+      "kept": false
+    },
+    {
+      "frame": "PCW1_C1_P2_V1_HB_1_frame000050.jpg",
+      "category": "confusion_pure",
+      "cls": 1,
+      "box": [
+        123.94287109375,
+        359.31683349609375,
+        224.39407348632812,
+        459.33685302734375
+      ],
+      "baseline_conf": 0.3670039474964142,
+      "classifier_score": 0.3445684313774109,
+      "gt_iou": 0.6182167165421865,
+      "kept": false
+    },
+    {
+      "frame": "PCW1_C2_P3_V1_HB_4_frame000202.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1244.83642578125,
+        483.10986328125,
+        1295.185791015625,
+        672.7186889648438
+      ],
+      "baseline_conf": 0.2982233464717865,
+      "classifier_score": 0.2661660313606262,
+      "gt_iou": 0.6987283275477688,
+      "kept": false
+    },
+    {
+      "frame": "PCW2_C2_P5_V4_HB_1_frame000066.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1805.2503662109375,
+        292.3863830566406,
+        1919.754638671875,
+        532.0845947265625
+      ],
+      "baseline_conf": 0.7687289714813232,
+      "classifier_score": 0.0031243562698364258,
+      "gt_iou": 0.7147466333756954,
+      "kept": false
+    },
+    {
+      "frame": "PCW2_C2_P5_V4_HB_1_frame000074.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1756.270751953125,
+        282.6890869140625,
+        1900.065673828125,
+        543.6875610351562
+      ],
+      "baseline_conf": 0.8712300658226013,
+      "classifier_score": 0.10582393407821655,
+      "gt_iou": 0.7375190449350354,
+      "kept": false
+    },
+    {
+      "frame": "PCW2_C2_P5_V4_HB_1_frame000196.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1113.150146484375,
+        396.9628601074219,
+        1207.5904541015625,
+        759.651611328125
+      ],
+      "baseline_conf": 0.7664210796356201,
+      "classifier_score": 0.3349352478981018,
+      "gt_iou": 0.7852339718235404,
+      "kept": false
+    },
+    {
+      "frame": "PCW2_C2_P5_V4_HB_1_frame000208.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1029.1087646484375,
+        406.85247802734375,
+        1098.5625,
+        823.0968017578125
+      ],
+      "baseline_conf": 0.7451072335243225,
+      "classifier_score": 0.22523707151412964,
+      "gt_iou": 0.7971178398786756,
+      "kept": false
+    },
+    {
+      "frame": "PCW2_C2_P5_V4_HB_1_frame000212.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        994.598388671875,
+        414.1268005371094,
+        1062.50048828125,
+        839.9998168945312
+      ],
+      "baseline_conf": 0.7720168232917786,
+      "classifier_score": 0.055911481380462646,
+      "gt_iou": 0.8625694592449339,
+      "kept": false
+    },
+    {
+      "frame": "PCW2_C2_P5_V4_HB_1_frame000214.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        979.4752807617188,
+        421.2527160644531,
+        1044.128662109375,
+        854.7974853515625
+      ],
+      "baseline_conf": 0.7817432284355164,
+      "classifier_score": 0.35803961753845215,
+      "gt_iou": 0.8757622390126217,
+      "kept": false
+    },
+    {
+      "frame": "PCW2_C2_P5_V4_HB_1_frame000286.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        0.21553802490234375,
+        713.6417846679688,
+        108.60333251953125,
+        1072.16455078125
+      ],
+      "baseline_conf": 0.7887073159217834,
+      "classifier_score": 0.02687758207321167,
+      "gt_iou": 0.8552016125763475,
+      "kept": false
+    },
+    {
+      "frame": "PCW4_C2_P5_V3_HB_1_frame000072.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1846.4908447265625,
+        305.6075134277344,
+        1920.0,
+        545.302001953125
+      ],
+      "baseline_conf": 0.5401630997657776,
+      "classifier_score": 0.011340916156768799,
+      "gt_iou": 0.7764022763727554,
+      "kept": false
+    },
+    {
+      "frame": "PCW7_C2_P3_V2_HB_2_frame000050.jpg",
+      "category": "confusion_pure",
+      "cls": 1,
+      "box": [
+        0.0,
+        148.25454711914062,
+        117.94315338134766,
+        441.3858947753906
+      ],
+      "baseline_conf": 0.7967675924301147,
+      "classifier_score": 0.42387038469314575,
+      "gt_iou": 0.9475537544519311,
+      "kept": false
+    },
+    {
+      "frame": "PCW7_C2_P3_V2_HB_2_frame000052.jpg",
+      "category": "confusion_pure",
+      "cls": 1,
+      "box": [
+        0.08697509765625,
+        158.2229461669922,
+        140.5399169921875,
+        442.7855529785156
+      ],
+      "baseline_conf": 0.7739062905311584,
+      "classifier_score": 0.38737642765045166,
+      "gt_iou": 0.9442182401472116,
+      "kept": false
+    },
+    {
+      "frame": "PCW7_C2_P3_V2_HB_2_frame000218.jpg",
+      "category": "armes_propres",
+      "cls": 1,
+      "box": [
+        1722.1981201171875,
+        680.3311767578125,
+        1920.0,
+        992.3750610351562
+      ],
+      "baseline_conf": 0.28355541825294495,
+      "classifier_score": 0.2164546251296997,
+      "gt_iou": 0.8194109798009794,
+      "kept": false
+    }
+  ]
+}

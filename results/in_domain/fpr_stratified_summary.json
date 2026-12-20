@@ -1,0 +1,110 @@
+{
+  "map50_test": 0.9272610138365021,
+  "map50_95_test": 0.6147506032451083,
+  "summary": {
+    "confusion_sans_arme": {
+      "n_frames": 471,
+      "0.25": {
+        "fpr": 0.059447983014861996,
+        "n_frames_with_fp": 28,
+        "total_fp": 31,
+        "fp_handgun": 15,
+        "fp_machinegun": 16
+      },
+      "0.1": {
+        "fpr": 0.09978768577494693,
+        "n_frames_with_fp": 47,
+        "total_fp": 52,
+        "fp_handgun": 33,
+        "fp_machinegun": 19
+      },
+      "0.05": {
+        "fpr": 0.11889596602972399,
+        "n_frames_with_fp": 56,
+        "total_fp": 68,
+        "fp_handgun": 43,
+        "fp_machinegun": 25
+      }
+    },
+    "confusion_pure": {
+      "n_frames": 579,
+      "0.25": {
+        "fpr": 0.015544041450777202,
+        "n_frames_with_fp": 9,
+        "total_fp": 9,
+        "fp_handgun": 0,
+        "fp_machinegun": 9
+      },
+      "0.1": {
+        "fpr": 0.03281519861830743,
+        "n_frames_with_fp": 19,
+        "total_fp": 20,
+        "fp_handgun": 1,
+        "fp_machinegun": 19
+      },
+      "0.05": {
+        "fpr": 0.046632124352331605,
+        "n_frames_with_fp": 27,
+        "total_fp": 29,
+        "fp_handgun": 3,
+        "fp_machinegun": 26
+      }
+    },
+    "armes_propres": {
+      "n_frames": 905,
+      "0.25": {
+        "fpr": 0.02430939226519337,
+        "n_frames_with_fp": 22,
+        "total_fp": 24,
+        "fp_handgun": 4,
+        "fp_machinegun": 20
+      },
+      "0.1": {
+        "fpr": 0.04419889502762431,
+        "n_frames_with_fp": 40,
+        "total_fp": 44,
+        "fp_handgun": 9,
+        "fp_machinegun": 35
+      },
+      "0.05": {
+        "fpr": 0.07513812154696133,
+        "n_frames_with_fp": 68,
+        "total_fp": 78,
+        "fp_handgun": 21,
+        "fp_machinegun": 57
+      }
+    },
+    "background_pur": {
+      "n_frames": 403,
+      "0.25": {
+        "fpr": 0.03970223325062035,
+        "n_frames_with_fp": 16,
+        "total_fp": 17,
+        "fp_handgun": 9,
+        "fp_machinegun": 8
+      },
+      "0.1": {
+        "fpr": 0.07196029776674938,
+        "n_frames_with_fp": 29,
+        "total_fp": 33,
+        "fp_handgun": 20,
+        "fp_machinegun": 13
+      },
+      "0.05": {
+        "fpr": 0.09925558312655088,
+        "n_frames_with_fp": 40,
+        "total_fp": 52,
+        "fp_handgun": 24,
+        "fp_machinegun": 28
+      }
+    }
+  },
+  "fp_by_confusable_object_at_0.25": {
+    "book": 3,
+    "remote": 14,
+    "backpack": 9,
+    "handbag": 3,
+    "cell phone": 8,
+    "baseball bat": 4
+  }
+}

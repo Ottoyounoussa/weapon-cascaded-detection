@@ -1,0 +1,25 @@
+# Local data, images and checkpoints (not redistributed)
+workspace/
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.jpg
+*.jpeg
+
+# Ultralytics / training outputs
+runs/
+experiments/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

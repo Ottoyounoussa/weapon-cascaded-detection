@@ -1,0 +1,2396 @@
+{
+  "train": [
+    {
+      "video_name": "PCH6_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH9_C2_P5_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P5_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P5_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCH7_C2_P5_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C2_P5_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C2_P5_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH1_C2_P3_V2_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P3_V2_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P3_V2_HB_3/label.json"
+    },
+    {
+      "video_name": "PAH6_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH2_C1_P2_V1_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAH8_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH2_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH4_C2_P5_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P5_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P5_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH3_C2_P3_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH1_C1_P1_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P1_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P1_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCH6_C2_P5_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C2_P5_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C2_P5_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH2_C2_P3_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH6_C1_P2_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH5_C2_P5_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C2_P5_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C2_P5_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH2_C1_P2_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH4_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH3_C1_P2_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH2_C1_P4_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH6_C2_P5_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C2_P5_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C2_P5_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH2_C2_P3_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCH1_C1_P2_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCH6_C2_P3_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH3_C2_P3_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH1_C2_P3_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH4_C2_P5_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P5_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P5_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH3_C2_P5_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH3_C1_P2_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH5_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH4_C2_P5_V1_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P5_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P5_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAH3_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH5_C1_P2_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH8_C1_P2_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH1_C2_P5_V2_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P5_V2_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P5_V2_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH5_C2_P3_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH4_C2_P5_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P5_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P5_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH5_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH4_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH1_C1_P2_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH7_C2_P3_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH5_C2_P3_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH6_C2_P5_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C2_P5_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C2_P5_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH2_C1_P1_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH4_C2_P5_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C2_P5_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C2_P5_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH6_C1_P1_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH2_C2_P5_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P5_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P5_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH6_C1_P2_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH8_C2_P5_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P5_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P5_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH7_C2_P5_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P5_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P5_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH4_C2_P3_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH1_C1_P2_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH7_C1_P1_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH3_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH9_C2_P3_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH3_C2_P5_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH3_C2_P5_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH1_C1_P4_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH3_C2_P5_V2_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V2_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P5_V2_HB_4/label.json"
+    },
+    {
+      "video_name": "PCH2_C1_P1_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH6_C1_P1_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH1_C2_P3_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH2_C1_P2_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH4_C1_P2_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH7_C1_P1_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH1_C2_P3_V2_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V2_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V2_HB_3/label.json"
+    },
+    {
+      "video_name": "PAH4_C2_P3_V2_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P3_V2_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P3_V2_HB_3/label.json"
+    },
+    {
+      "video_name": "PCH3_C1_P2_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH9_C2_P3_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH3_C1_P1_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH6_C2_P5_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C2_P5_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C2_P5_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH1_C1_P1_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH1_C2_P5_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P5_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P5_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH4_C1_P2_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH9_C2_P5_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P5_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P5_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH5_C1_P1_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH3_C1_P1_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P1_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P1_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCH1_C1_P4_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P4_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P4_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCH6_C2_P3_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH6_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH2_C2_P5_V1_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P5_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P5_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAH8_C1_P1_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH4_C2_P3_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P3_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P3_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH8_C2_P5_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P5_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P5_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH9_C1_P4_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH3_C2_P3_V2_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P3_V2_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P3_V2_HB_3/label.json"
+    },
+    {
+      "video_name": "PCH7_C2_P3_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH1_C2_P5_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH1_C2_P5_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P5_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P5_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH2_C1_P1_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P1_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P1_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH7_C1_P2_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH5_C2_P5_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C2_P5_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C2_P5_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH1_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH3_C1_P4_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P4_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P4_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCH5_C2_P5_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C2_P5_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH5_C2_P5_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH4_C1_P4_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH4_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH1_C2_P5_V2_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V2_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V2_HB_3/label.json"
+    },
+    {
+      "video_name": "PAH4_C2_P3_V2_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P3_V2_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C2_P3_V2_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH1_C2_P5_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW9_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW8_C1_P2_V1_HB_5",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P2_V1_HB_5/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P2_V1_HB_5/label.json"
+    },
+    {
+      "video_name": "PCW9_C2_P5_V3_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P5_V3_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P5_V3_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW2_C1_P1_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P1_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P1_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW9_C1_P4_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P4_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P4_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAW2_C2_P5_V3_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P5_V3_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P5_V3_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW8_C1_P1_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P1_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P1_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW5_C2_P5_V3_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P5_V3_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P5_V3_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW7_C2_P5_V3_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P5_V3_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P5_V3_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW1_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW9_C1_P4_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P4_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P4_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW5_C2_P5_V4_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P5_V4_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P5_V4_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW8_C2_P3_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW1_C1_P1_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P1_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P1_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW5_C1_P2_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW8_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAW5_C1_P4_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW4_C1_P1_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW8_C2_P5_V4_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P5_V4_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P5_V4_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW4_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW1_C1_P4_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW9_C1_P2_V1_HB_5",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P2_V1_HB_5/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P2_V1_HB_5/label.json"
+    },
+    {
+      "video_name": "PAW6_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW2_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P4_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW6_C1_P4_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW5_C1_P2_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW8_C1_P4_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P4_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P4_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P2_V1_HB_7",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P2_V1_HB_7/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P2_V1_HB_7/label.json"
+    },
+    {
+      "video_name": "PAW5_C2_P3_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW4_C2_P3_V2_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW2_C1_P2_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW9_C2_P3_V2_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW8_C2_P3_V2_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P2_V1_HB_8",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P2_V1_HB_8/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P2_V1_HB_8/label.json"
+    },
+    {
+      "video_name": "PCW8_C2_P3_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW8_C1_P2_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW1_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAW8_C2_P5_V4_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V4_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V4_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW8_C2_P3_V2_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V2_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V2_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW1_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAW2_C2_P3_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW4_C1_P2_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAW8_C2_P5_V3_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V3_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V3_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW7_C1_P2_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW8_C2_P5_V4_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V4_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V4_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW8_C2_P3_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW8_C2_P3_V2_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW8_C1_P2_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW4_C1_P2_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW1_C1_P2_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAW5_C2_P5_V3_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C2_P5_V3_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C2_P5_V3_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW1_C2_P3_V2_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V2_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V2_HB_3/label.json"
+    },
+    {
+      "video_name": "PAW6_C2_P3_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW6_C1_P2_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAW1_C1_P4_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW6_C2_P3_V2_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW5_C2_P3_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW4_C2_P5_V4_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P5_V4_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P5_V4_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW2_C2_P5_V4_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P5_V4_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P5_V4_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW6_C2_P5_V3_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P5_V3_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P5_V3_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW5_C2_P3_V2_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW5_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P1_V1_HB_8",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_8/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_8/label.json"
+    },
+    {
+      "video_name": "PCW7_C1_P4_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW2_C2_P3_V2_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW4_C1_P4_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW7_C1_P1_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW4_C1_P1_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P1_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P1_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW5_C1_P1_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P1_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P1_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW1_C2_P5_V4_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P5_V4_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P5_V4_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW4_C1_P1_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW2_C2_P5_V3_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P5_V3_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P5_V3_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW9_C1_P1_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW7_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW9_C1_P2_V1_HB_6",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P2_V1_HB_6/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P2_V1_HB_6/label.json"
+    },
+    {
+      "video_name": "PAW4_C2_P3_V2_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW1_C2_P5_V3_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P5_V3_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P5_V3_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P1_V1_HB_7",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_7/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_7/label.json"
+    },
+    {
+      "video_name": "PCW2_C1_P4_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW2_C2_P3_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW6_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW9_C2_P3_V2_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW2_C1_P1_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P1_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P1_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW5_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAW2_C2_P3_V2_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW1_C1_P4_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P4_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P4_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAW8_C2_P5_V3_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V3_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P5_V3_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW1_C2_P3_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW5_C2_P3_V2_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW8_C2_P5_V3_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P5_V3_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C2_P5_V3_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P1_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW2_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P2_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P2_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P2_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW2_C1_P2_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "N5_C2_P5_V2_HB_4",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V2_HB_4/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N9_C2_P3_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N9_C2_P3_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P5_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P5_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N3_C2_P5_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P5_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N2_C2_P3_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N2_C2_P3_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N11_C2_P5_V3_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P5_V3_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P5_V2_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P5_V2_HB_3/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N7_C1_P2_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N7_C1_P2_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C1_P2_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C1_P2_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N5_C1_P2_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C1_P2_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N1_C1_P4_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N1_C1_P4_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C1_P2_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C1_P2_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N11_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N11_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P5_V2_HB_4",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P5_V2_HB_4/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N3_C1_P2_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N3_C1_P2_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C1_P4_V1_HB_4",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C1_P4_V1_HB_4/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P5_V3_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P5_V3_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N7_C2_P5_V3_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N7_C2_P5_V3_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C2_P5_V3_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C2_P5_V3_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N2_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N2_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N10_C1_P2_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N10_C1_P2_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N1_C2_P3_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N1_C2_P3_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C1_P4_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C1_P4_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N10_C2_P5_V3_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N10_C2_P5_V3_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N1_C2_P5_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N1_C2_P5_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P3_V2_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P3_V2_HB_3/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N9_C2_P5_V4_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N9_C2_P5_V4_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N10_C2_P5_V4_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N10_C2_P5_V4_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N4_C2_P5_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N4_C2_P5_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N3_C2_P5_V3_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P5_V3_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N3_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N3_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N5_C2_P5_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N2_C1_P2_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N2_C1_P2_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N3_C2_P5_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P5_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N3_C2_P3_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P3_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C1_P2_V1_HB_4",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C1_P2_V1_HB_4/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C2_P3_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C2_P3_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N5_C2_P5_V1_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V1_HB_3/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N5_C1_P4_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C1_P4_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P5_V3_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P5_V3_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N4_C2_P5_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N4_C2_P5_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C1_P4_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C1_P4_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N9_C1_P2_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N9_C1_P2_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C2_P5_V2_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C2_P5_V2_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N10_C2_P5_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N10_C2_P5_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C1_P2_V1_HB_4",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C1_P2_V1_HB_4/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N5_C2_P5_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N5_C1_P1_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C1_P1_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N9_C2_P5_V3_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N9_C2_P5_V3_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N2_C2_P5_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N2_C2_P5_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N10_C1_P4_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N10_C1_P4_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P3_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P3_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N5_C2_P5_V4_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V4_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N7_C2_P5_V4_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N7_C2_P5_V4_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N1_C2_P5_V4_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N1_C2_P5_V4_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C2_P5_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C2_P5_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N4_C1_P2_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N4_C1_P2_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N4_C1_P4_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N4_C1_P4_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N2_C1_P4_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N2_C1_P4_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N2_C2_P3_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N2_C2_P3_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N7_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N7_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P3_V1_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P3_V1_HB_3/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N11_C1_P2_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N11_C1_P2_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C1_P1_V1_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C1_P1_V1_HB_3/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N11_C2_P5_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P5_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N4_C2_P3_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N4_C2_P3_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N10_C2_P5_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N10_C2_P5_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N1_C2_P5_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N1_C2_P5_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N2_C2_P5_V3_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N2_C2_P5_V3_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N2_C2_P5_V4_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N2_C2_P5_V4_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N11_C2_P3_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P3_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N3_C2_P3_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P3_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P3_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P3_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P5_V4_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P5_V4_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P3_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P3_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C1_P4_V1_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C1_P4_V1_HB_3/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C1_P2_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C1_P2_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N7_C2_P3_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N7_C2_P3_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N2_C2_P5_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N2_C2_P5_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P3_V2_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P3_V2_HB_3/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C1_P2_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C1_P2_V1_HB_2/video.mp4",
+      "label_path": null
+    }
+  ],
+  "val": [
+    {
+      "video_name": "PAH1_C2_P5_V2_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V2_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P5_V2_HB_4/label.json"
+    },
+    {
+      "video_name": "PCH2_C2_P5_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P5_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P5_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH3_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH2_C2_P5_V2_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P5_V2_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P5_V2_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH2_C1_P4_V1_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P4_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C1_P4_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCH4_C1_P1_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH4_C1_P2_V1_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH4_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAH5_C1_P2_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH4_C2_P5_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C2_P5_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH4_C2_P5_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH2_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH3_C2_P5_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C2_P5_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C2_P5_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH1_C2_P5_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P5_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P5_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH1_C1_P1_V1_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P1_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P1_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCH3_C2_P5_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C2_P5_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C2_P5_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH2_C2_P3_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH2_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PCH7_C1_P2_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH8_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH7_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH7_C2_P5_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C2_P5_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH7_C2_P5_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH5_C1_P1_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH7_C2_P3_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW2_C1_P4_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW2_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW7_C2_P3_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW9_C1_P2_V1_HB_8",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P2_V1_HB_8/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P2_V1_HB_8/label.json"
+    },
+    {
+      "video_name": "PCW9_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW4_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW8_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW6_C2_P5_V4_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P5_V4_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW6_C2_P5_V4_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW8_C2_P3_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW8_C1_P4_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P4_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW8_C1_P4_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAW4_C1_P2_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW7_C2_P5_V4_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P5_V4_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P5_V4_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW5_C1_P4_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW5_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW1_C1_P1_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW7_C1_P1_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P1_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C1_P1_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW9_C2_P3_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW2_C1_P1_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW9_C2_P3_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P3_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW9_C2_P5_V4_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P5_V4_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW9_C2_P5_V4_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW8_C1_P4_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW1_C2_P3_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW4_C2_P3_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "N10_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N10_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N9_C2_P3_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N9_C2_P3_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P5_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P5_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N4_C2_P3_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N4_C2_P3_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N9_C1_P4_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N9_C1_P4_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N3_C2_P5_V4_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N3_C2_P5_V4_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P5_V2_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P5_V2_HB_3/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N7_C1_P4_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N7_C1_P4_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P5_V2_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P5_V2_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N7_C2_P3_V2_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N7_C2_P3_V2_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C2_P5_V2_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C2_P5_V2_HB_3/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C1_P1_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C1_P1_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P3_V1_HB_4",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P3_V1_HB_4/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P3_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P3_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N5_C1_P4_V1_HB_4",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C1_P4_V1_HB_4/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N1_C1_P2_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N1_C1_P2_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N12_C2_P5_V4_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N12_C2_P5_V4_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C2_P5_V1_HB_3",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C2_P5_V1_HB_3/video.mp4",
+      "label_path": null
+    }
+  ],
+  "test": [
+    {
+      "video_name": "PCH1_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH9_C2_P5_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P5_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH9_C2_P5_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH1_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH1_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH2_C2_P5_V1_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P5_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P5_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH7_C2_P5_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P5_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P5_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH1_C1_P2_V1_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAH8_C2_P3_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH8_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH6_C2_P3_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH5_C2_P5_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C2_P5_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C2_P5_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH5_C1_P4_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C1_P4_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C1_P4_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH2_C2_P3_V2_HB_4",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V2_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V2_HB_4/label.json"
+    },
+    {
+      "video_name": "PAH1_C2_P3_V1_HB_3",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P3_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P3_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAH1_C2_P3_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PCH3_C1_P4_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PCH3_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH2_C2_P3_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH2_C2_P5_V2_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P5_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH2_C2_P5_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH3_C2_P3_V1_HB_2",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAH5_C2_P3_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH5_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH6_C1_P4_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH6_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH7_C2_P3_V2_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P3_V2_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH7_C2_P3_V2_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH1_C2_P3_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P3_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH1_C2_P3_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAH3_C1_P1_V1_HB_1",
+      "class": "Handgun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P1_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Handgun/PAH3_C1_P1_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW2_C2_P5_V4_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P5_V4_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C2_P5_V4_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW4_C2_P5_V3_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P5_V3_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW4_C2_P5_V3_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW4_C2_P5_V3_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P5_V3_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P5_V3_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW1_C2_P3_V2_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW1_C1_P2_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P2_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C1_P2_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PCW2_C1_P2_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW2_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW1_C1_P2_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P2_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P2_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW5_C1_P2_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P2_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P2_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "PAW5_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW4_C2_P3_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P3_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P3_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW1_C2_P5_V3_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P5_V3_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P5_V3_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW1_C2_P5_V4_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P5_V4_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P5_V4_HB_1/label.json"
+    },
+    {
+      "video_name": "PCW7_C2_P3_V2_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW7_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW4_C1_P4_V1_HB_1",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P4_V1_HB_1/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C1_P4_V1_HB_1/label.json"
+    },
+    {
+      "video_name": "PAW4_C2_P5_V4_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P5_V4_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW4_C2_P5_V4_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW5_C2_P5_V4_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C2_P5_V4_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C2_P5_V4_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW8_C2_P3_V2_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V2_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW8_C2_P3_V2_HB_3/label.json"
+    },
+    {
+      "video_name": "PCW1_C1_P1_V1_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P1_V1_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C1_P1_V1_HB_2/label.json"
+    },
+    {
+      "video_name": "PCW1_C2_P3_V1_HB_4",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V1_HB_4/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PCW1_C2_P3_V1_HB_4/label.json"
+    },
+    {
+      "video_name": "PAW1_C2_P3_V2_HB_2",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P3_V2_HB_2/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW1_C2_P3_V2_HB_2/label.json"
+    },
+    {
+      "video_name": "PAW5_C1_P1_V1_HB_3",
+      "class": "Machine_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P1_V1_HB_3/video.mp4",
+      "label_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/Machine_Gun/PAW5_C1_P1_V1_HB_3/label.json"
+    },
+    {
+      "video_name": "N9_C2_P5_V2_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N9_C2_P5_V2_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N10_C2_P3_V2_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N10_C2_P3_V2_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N4_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N4_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C1_P4_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C1_P4_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N11_C1_P4_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N11_C1_P4_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N5_C2_P5_V3_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N5_C2_P5_V3_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N9_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N9_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P5_V4_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P5_V4_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N11_C2_P3_V2_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P3_V2_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N9_C2_P5_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N9_C2_P5_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N11_C2_P5_V4_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P5_V4_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N1_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N1_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N1_C2_P3_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N1_C2_P3_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N1_C2_P5_V3_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N1_C2_P5_V3_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N8_C1_P1_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N8_C1_P1_V1_HB_1/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N10_C2_P3_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N10_C2_P3_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N11_C2_P5_V1_HB_2",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N11_C2_P5_V1_HB_2/video.mp4",
+      "label_path": null
+    },
+    {
+      "video_name": "N6_C2_P5_V1_HB_1",
+      "class": "No_Gun",
+      "video_path": "video_temporal/datasets/ruiz_santaquiteria_raw/Gun_Action_Recognition_Dataset/No_Gun/N6_C2_P5_V1_HB_1/video.mp4",
+      "label_path": null
+    }
+  ]
+}

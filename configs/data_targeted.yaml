@@ -1,0 +1,10 @@
+# Set `path` to <JCS_WORKSPACE>/video_temporal/datasets/processed_targeted (see config.py)
+path: /path/to/workspace/video_temporal/datasets/processed_targeted
+train: train/images
+val: val/images
+test: test/images
+
+nc: 2
+names:
+  0: Handgun
+  1: Machine_Gun

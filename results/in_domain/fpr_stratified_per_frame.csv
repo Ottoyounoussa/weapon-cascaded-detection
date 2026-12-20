@@ -1,0 +1,2359 @@
+frame,category,coco_detections_names,n_fp@0.25,fp_handgun@0.25,fp_machinegun@0.25,n_fp@0.1,fp_handgun@0.1,fp_machinegun@0.1,n_fp@0.05,fp_handgun@0.05,fp_machinegun@0.05
+N10_C2_P3_V1_HB_2_frame000144.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000152.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+N10_C2_P3_V1_HB_2_frame000160.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000162.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000166.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000182.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000218.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000220.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000226.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000230.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000238.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000242.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000258.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V1_HB_2_frame000268.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V2_HB_2_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V2_HB_2_frame000032.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+N10_C2_P3_V2_HB_2_frame000036.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V2_HB_2_frame000074.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V2_HB_2_frame000098.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V2_HB_2_frame000118.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V2_HB_2_frame000162.jpg,background_pur,,1,1,0,1,1,0,1,1,0
+N10_C2_P3_V2_HB_2_frame000182.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V2_HB_2_frame000186.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N10_C2_P3_V2_HB_2_frame000192.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000000.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000002.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000004.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000006.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000008.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000010.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000012.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000014.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000016.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000018.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000020.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000022.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000026.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000028.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000030.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000032.jpg,confusion_sans_arme,book,0,0,0,0,0,0,1,1,0
+N11_C1_P4_V1_HB_2_frame000034.jpg,confusion_sans_arme,remote,2,0,2,2,0,2,2,0,2
+N11_C1_P4_V1_HB_2_frame000036.jpg,confusion_sans_arme,book,0,0,0,0,0,0,1,0,1
+N11_C1_P4_V1_HB_2_frame000038.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000046.jpg,confusion_sans_arme,remote;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000050.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000052.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000054.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000056.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000058.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000060.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000062.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000064.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000066.jpg,confusion_sans_arme,book;remote,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000068.jpg,confusion_sans_arme,book,0,0,0,0,0,0,1,1,0
+N11_C1_P4_V1_HB_2_frame000070.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000082.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000098.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000100.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000102.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000104.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000106.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000108.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000110.jpg,confusion_sans_arme,book;backpack,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000112.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000114.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000116.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000120.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000122.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000124.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000126.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000128.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000130.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000132.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000134.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000136.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000138.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000140.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000142.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000144.jpg,confusion_sans_arme,book;book;book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000146.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N11_C1_P4_V1_HB_2_frame000148.jpg,confusion_sans_arme,book;book;book;book,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000000.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000006.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000016.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000030.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000038.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000058.jpg,confusion_sans_arme,remote,1,1,0,1,1,0,1,1,0
+N11_C2_P3_V2_HB_2_frame000060.jpg,confusion_sans_arme,remote,1,1,0,1,1,0,1,1,0
+N11_C2_P3_V2_HB_2_frame000062.jpg,confusion_sans_arme,remote,1,1,0,1,1,0,1,1,0
+N11_C2_P3_V2_HB_2_frame000064.jpg,confusion_sans_arme,remote,1,1,0,1,1,0,1,1,0
+N11_C2_P3_V2_HB_2_frame000066.jpg,confusion_sans_arme,remote,1,1,0,1,1,0,1,1,0
+N11_C2_P3_V2_HB_2_frame000068.jpg,confusion_sans_arme,remote,0,0,0,1,1,0,1,1,0
+N11_C2_P3_V2_HB_2_frame000108.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000118.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000120.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000178.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000186.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000230.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000244.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P3_V2_HB_2_frame000268.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000010.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000022.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000036.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000040.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000076.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000082.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000092.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000094.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000096.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000098.jpg,confusion_sans_arme,remote;remote;remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000100.jpg,confusion_sans_arme,remote;remote;handbag,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000102.jpg,confusion_sans_arme,remote;remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000104.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000106.jpg,confusion_sans_arme,remote;remote;remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000108.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000110.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000112.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000114.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000116.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000118.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000120.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000130.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000152.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000172.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000180.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000188.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000190.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000192.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000198.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000236.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000246.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,1,1,0
+N11_C2_P5_V1_HB_2_frame000252.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V1_HB_2_frame000264.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000014.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000052.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000054.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000056.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000058.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000060.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000074.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000076.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000086.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000092.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000126.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000156.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000168.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000188.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000198.jpg,confusion_sans_arme,remote;remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000200.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000206.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000212.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000216.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000224.jpg,confusion_sans_arme,handbag;remote,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000226.jpg,confusion_sans_arme,handbag,0,0,0,0,0,0,0,0,0
+N11_C2_P5_V4_HB_1_frame000228.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N1_C1_P1_V1_HB_1_frame000000.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C1_P1_V1_HB_1_frame000030.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C1_P1_V1_HB_1_frame000054.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C1_P1_V1_HB_1_frame000058.jpg,confusion_sans_arme,cell phone,0,0,0,1,1,0,1,1,0
+N1_C1_P1_V1_HB_1_frame000060.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,1,1,0
+N1_C1_P1_V1_HB_1_frame000066.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N1_C1_P1_V1_HB_1_frame000068.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N1_C1_P1_V1_HB_1_frame000072.jpg,background_pur,,0,0,0,0,0,0,1,1,0
+N1_C1_P1_V1_HB_1_frame000098.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N1_C1_P1_V1_HB_1_frame000104.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C1_P1_V1_HB_1_frame000124.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C1_P1_V1_HB_1_frame000150.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000032.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000050.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000062.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000112.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000156.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000222.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000226.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000236.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P3_V1_HB_2_frame000238.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000010.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000030.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000062.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000088.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000096.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000110.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000112.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000114.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000116.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000118.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000120.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000122.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000142.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000208.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000248.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000280.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000290.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000292.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000308.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000310.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000326.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N1_C2_P5_V3_HB_2_frame000358.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000008.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000026.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000028.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000030.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000032.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000048.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000050.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000052.jpg,confusion_sans_arme,handbag;cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000058.jpg,confusion_sans_arme,handbag,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000060.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000062.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000064.jpg,confusion_sans_arme,handbag;cell phone,0,0,0,0,0,0,1,1,0
+N4_C1_P1_V1_HB_1_frame000066.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000068.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000070.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000072.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000076.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000086.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000088.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000092.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000128.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000130.jpg,confusion_sans_arme,cell phone,0,0,0,1,1,0,1,1,0
+N4_C1_P1_V1_HB_1_frame000132.jpg,confusion_sans_arme,cell phone,0,0,0,1,1,0,1,1,0
+N4_C1_P1_V1_HB_1_frame000134.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000136.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000140.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000156.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000182.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N4_C1_P1_V1_HB_1_frame000196.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000012.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000026.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000034.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000074.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000078.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000114.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000170.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000178.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000184.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000188.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000190.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000192.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000194.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000202.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000204.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000206.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000210.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000258.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000262.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000292.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N5_C2_P5_V3_HB_1_frame000298.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000006.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000008.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000010.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000012.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000014.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000018.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000020.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000022.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000024.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000028.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000032.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000034.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000036.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000040.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000048.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000050.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000052.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000054.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000056.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000058.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000064.jpg,background_pur,,0,0,0,0,0,0,1,0,1
+N6_C1_P4_V1_HB_1_frame000072.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000074.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000082.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000086.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000092.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000096.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000106.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000114.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000118.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000124.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000144.jpg,confusion_sans_arme,book;book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000146.jpg,confusion_sans_arme,book;book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000148.jpg,confusion_sans_arme,book;book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000150.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000152.jpg,confusion_sans_arme,book;book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000154.jpg,confusion_sans_arme,book;book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000156.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000158.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000160.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000162.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000164.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000166.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000168.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000170.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000172.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C1_P4_V1_HB_1_frame000174.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000004.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000020.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000028.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000032.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000038.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000054.jpg,background_pur,,0,0,0,0,0,0,1,0,1
+N6_C2_P5_V1_HB_1_frame000066.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000072.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000074.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000076.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000078.jpg,confusion_sans_arme,backpack,0,0,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000080.jpg,confusion_sans_arme,backpack,0,0,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000082.jpg,confusion_sans_arme,backpack,0,0,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000084.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000086.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000088.jpg,confusion_sans_arme,backpack,0,0,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000090.jpg,confusion_sans_arme,backpack,0,0,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000094.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000096.jpg,background_pur,,1,1,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000100.jpg,confusion_sans_arme,backpack,1,1,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000102.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000104.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000106.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000108.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000110.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000114.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000118.jpg,confusion_sans_arme,backpack,1,1,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000120.jpg,confusion_sans_arme,backpack,0,0,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000122.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000124.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000132.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000138.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000142.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000144.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000146.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000148.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000150.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000152.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000154.jpg,confusion_sans_arme,backpack;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000156.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000158.jpg,confusion_sans_arme,backpack;cell phone;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000160.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000162.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000164.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000166.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000168.jpg,confusion_sans_arme,cell phone;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000170.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000172.jpg,confusion_sans_arme,cell phone;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000174.jpg,confusion_sans_arme,cell phone;backpack;backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000176.jpg,confusion_sans_arme,backpack;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000178.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000180.jpg,confusion_sans_arme,backpack;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000182.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000184.jpg,confusion_sans_arme,cell phone;backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000186.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000188.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000190.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000192.jpg,confusion_sans_arme,backpack;remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000194.jpg,confusion_sans_arme,backpack;backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000196.jpg,confusion_sans_arme,backpack;cell phone;backpack;backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000198.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000202.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000204.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000206.jpg,confusion_sans_arme,backpack;cell phone;backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000214.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000218.jpg,confusion_sans_arme,backpack;backpack;backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000220.jpg,confusion_sans_arme,backpack;backpack;backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000224.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000226.jpg,confusion_sans_arme,backpack;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000228.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000230.jpg,confusion_sans_arme,remote;backpack,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000232.jpg,confusion_sans_arme,backpack;backpack,0,0,0,1,1,0,1,1,0
+N6_C2_P5_V1_HB_1_frame000258.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V1_HB_1_frame000266.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000014.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000070.jpg,background_pur,,0,0,0,0,0,0,1,0,1
+N6_C2_P5_V4_HB_1_frame000076.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000078.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000080.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000086.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000102.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000116.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000136.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000148.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000166.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000170.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000180.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000182.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000186.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000190.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000192.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000196.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000200.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000202.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000206.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000210.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000212.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000220.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000222.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000224.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000226.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000228.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000236.jpg,confusion_sans_arme,remote;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000238.jpg,confusion_sans_arme,remote;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000240.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000242.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000248.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000250.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000252.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000256.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000258.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000262.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000264.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000266.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000268.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000274.jpg,confusion_sans_arme,remote;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000276.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000280.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000282.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000284.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000286.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000288.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000290.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000292.jpg,confusion_sans_arme,cell phone;cell phone;cell phone,0,0,0,0,0,0,0,0,0
+N6_C2_P5_V4_HB_1_frame000320.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N8_C1_P1_V1_HB_1_frame000040.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N8_C1_P1_V1_HB_1_frame000048.jpg,background_pur,,0,0,0,0,0,0,1,1,0
+N8_C1_P1_V1_HB_1_frame000064.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N8_C1_P1_V1_HB_1_frame000146.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N8_C1_P1_V1_HB_1_frame000158.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N8_C1_P1_V1_HB_1_frame000180.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N8_C1_P1_V1_HB_1_frame000198.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C1_P1_V1_HB_1_frame000006.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C1_P1_V1_HB_1_frame000050.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C1_P1_V1_HB_1_frame000058.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+N9_C1_P1_V1_HB_1_frame000060.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C1_P1_V1_HB_1_frame000070.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C1_P1_V1_HB_1_frame000114.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C1_P1_V1_HB_1_frame000142.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,1,1,0
+N9_C1_P1_V1_HB_1_frame000158.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+N9_C1_P1_V1_HB_1_frame000160.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C1_P1_V1_HB_1_frame000190.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C1_P1_V1_HB_1_frame000200.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000000.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000014.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000034.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000064.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000080.jpg,confusion_sans_arme,remote;cell phone;remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000082.jpg,confusion_sans_arme,remote;cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000084.jpg,confusion_sans_arme,remote;cell phone;remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000086.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000088.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000090.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000092.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000094.jpg,confusion_sans_arme,remote,1,1,0,1,1,0,1,1,0
+N9_C2_P5_V1_HB_2_frame000096.jpg,confusion_sans_arme,remote,1,1,0,1,1,0,1,1,0
+N9_C2_P5_V1_HB_2_frame000098.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000100.jpg,confusion_sans_arme,remote;cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000102.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000106.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000110.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000112.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000114.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000116.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000118.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000120.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000122.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000124.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000130.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000132.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000134.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000136.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000142.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000148.jpg,background_pur,,1,1,0,1,1,0,1,1,0
+N9_C2_P5_V1_HB_2_frame000152.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000156.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000158.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000160.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000162.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000168.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000170.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000186.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000202.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000210.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000228.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+N9_C2_P5_V1_HB_2_frame000232.jpg,background_pur,,1,1,0,1,1,0,1,1,0
+N9_C2_P5_V1_HB_2_frame000242.jpg,confusion_sans_arme,remote,0,0,0,1,1,0,1,1,0
+N9_C2_P5_V1_HB_2_frame000244.jpg,confusion_sans_arme,remote,0,0,0,1,1,0,1,1,0
+N9_C2_P5_V1_HB_2_frame000248.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000250.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000252.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000254.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000256.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000258.jpg,confusion_sans_arme,remote;remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000260.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000262.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000270.jpg,background_pur,,0,0,0,0,0,0,1,1,0
+N9_C2_P5_V1_HB_2_frame000276.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+N9_C2_P5_V1_HB_2_frame000290.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000294.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V1_HB_2_frame000296.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000048.jpg,background_pur,,0,0,0,0,0,0,1,0,1
+N9_C2_P5_V2_HB_1_frame000052.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000056.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000062.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000066.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000090.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000094.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000096.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000098.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000100.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000116.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000130.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000132.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000140.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000158.jpg,confusion_sans_arme,handbag,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000162.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000192.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000216.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000226.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000240.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000244.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000250.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000256.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000260.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000262.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000264.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000266.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000268.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000270.jpg,confusion_sans_arme,remote;cell phone,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000272.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000274.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000288.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000300.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000318.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+N9_C2_P5_V2_HB_1_frame000320.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000038.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000042.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000052.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000060.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000064.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000068.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000070.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000074.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000076.jpg,confusion_pure,cell phone,0,0,0,1,0,1,1,0,1
+PAH1_C1_P2_V1_HB_3_frame000078.jpg,confusion_pure,cell phone,0,0,0,0,0,0,1,0,1
+PAH1_C1_P2_V1_HB_3_frame000080.jpg,confusion_pure,handbag;cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000084.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000088.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000090.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000092.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000100.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000102.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000110.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000114.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000116.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000118.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000138.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000140.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000142.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000144.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000146.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000148.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000150.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000160.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000162.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000164.jpg,confusion_pure,backpack;handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000166.jpg,confusion_sans_arme,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000170.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000176.jpg,confusion_sans_arme,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000178.jpg,confusion_sans_arme,handbag,0,0,0,0,0,0,0,0,0
+PAH1_C1_P2_V1_HB_3_frame000180.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000032.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000036.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000048.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000056.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000092.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000094.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000120.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000130.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000134.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000176.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000180.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000182.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000184.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000186.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000200.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000202.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000204.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000214.jpg,confusion_sans_arme,handbag;backpack,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000218.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+PAH1_C2_P3_V1_HB_1_frame000220.jpg,confusion_sans_arme,backpack,1,1,0,1,1,0,2,2,0
+PAH1_C2_P3_V1_HB_1_frame000222.jpg,background_pur,,1,1,0,1,1,0,2,1,1
+PAH1_C2_P3_V1_HB_1_frame000230.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000236.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_1_frame000256.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000000.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000002.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000004.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000006.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000012.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000014.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000022.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000032.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000052.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000066.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000068.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000072.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000100.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000118.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000136.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000142.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000156.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000166.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000168.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000178.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000180.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000182.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000186.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000190.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000192.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000194.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000202.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000204.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000206.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000208.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000210.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000212.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000218.jpg,confusion_sans_arme,remote,1,1,0,1,1,0,1,1,0
+PAH1_C2_P3_V1_HB_3_frame000228.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000230.jpg,confusion_sans_arme,backpack,1,0,1,1,0,1,3,0,3
+PAH1_C2_P3_V1_HB_3_frame000232.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000234.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V1_HB_3_frame000250.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000046.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000050.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000058.jpg,background_pur,,1,0,1,3,0,3,3,0,3
+PAH1_C2_P3_V2_HB_2_frame000068.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000070.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000094.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000118.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000124.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000128.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000130.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000138.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000140.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000142.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000144.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000148.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000154.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000180.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000184.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000206.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000210.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000212.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000214.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000218.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000226.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000232.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000236.jpg,armes_propres,,0,0,0,0,0,0,1,1,0
+PAH1_C2_P3_V2_HB_2_frame000238.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000242.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000244.jpg,armes_propres,,1,1,0,1,1,0,1,1,0
+PAH1_C2_P3_V2_HB_2_frame000254.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000286.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000302.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH1_C2_P3_V2_HB_2_frame000306.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000000.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000048.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000062.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000074.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000084.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000086.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000088.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000090.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000100.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000106.jpg,armes_propres,,0,0,0,0,0,0,1,1,0
+PAH2_C2_P3_V2_HB_2_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000134.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000138.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000140.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000166.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000168.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000172.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000182.jpg,armes_propres,,0,0,0,0,0,0,1,1,0
+PAH2_C2_P3_V2_HB_2_frame000190.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000194.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000204.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000206.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000214.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000218.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000224.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000226.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000230.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000234.jpg,armes_propres,,0,0,0,0,0,0,1,1,0
+PAH2_C2_P3_V2_HB_2_frame000240.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000264.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000286.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000294.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_2_frame000298.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000004.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000052.jpg,background_pur,,1,1,0,1,1,0,2,1,1
+PAH2_C2_P3_V2_HB_4_frame000062.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000066.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000070.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000120.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000134.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000142.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000156.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000178.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000184.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000194.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000198.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000202.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000206.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000208.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000212.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000218.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000226.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000232.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000234.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000238.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000240.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000244.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000246.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000248.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000258.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P3_V2_HB_4_frame000284.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000010.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000034.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000054.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000056.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000060.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000066.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000072.jpg,confusion_pure,handbag;remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000074.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000078.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000088.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000090.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000106.jpg,confusion_pure,cell phone;backpack;backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000108.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000110.jpg,confusion_pure,backpack;cell phone;backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000114.jpg,confusion_pure,backpack;cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000116.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000118.jpg,confusion_pure,backpack;remote;remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000120.jpg,confusion_pure,backpack;cell phone;backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000122.jpg,confusion_pure,backpack;remote;cell phone;cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000124.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000128.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000130.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000132.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000134.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000140.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000150.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000172.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000184.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000186.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000188.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000190.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000192.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000198.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000204.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000206.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000210.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000222.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000224.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000226.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000232.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000234.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000236.jpg,confusion_pure,backpack;cell phone;cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000238.jpg,confusion_pure,backpack;backpack;cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000240.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000246.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000248.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000250.jpg,confusion_pure,cell phone;backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000252.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000254.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000258.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000266.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000272.jpg,confusion_sans_arme,backpack;backpack,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000286.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000318.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V1_HB_4_frame000322.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000004.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000012.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000028.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000038.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000042.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000050.jpg,background_pur,,1,1,0,1,1,0,1,1,0
+PAH2_C2_P5_V2_HB_2_frame000052.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000056.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000058.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000062.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000064.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000066.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000068.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000074.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000078.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000080.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000082.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000084.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000088.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000090.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000092.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000094.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000096.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000098.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000100.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000102.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000104.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000106.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000108.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000110.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000112.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000114.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000116.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000118.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000120.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000122.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000124.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000126.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000128.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000130.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000132.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000134.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000136.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000140.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000142.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000150.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000158.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000166.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000176.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000178.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000182.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000190.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000192.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000196.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000198.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000202.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000206.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000208.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000218.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000220.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000222.jpg,confusion_pure,remote;cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000224.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000228.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000230.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000232.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000238.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000244.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000246.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000248.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000250.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000276.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH2_C2_P5_V2_HB_2_frame000288.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000006.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000034.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000038.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000054.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000056.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000066.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000070.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000072.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000086.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000090.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000092.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000094.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000100.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000120.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000124.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000130.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000132.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000134.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000148.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000150.jpg,confusion_pure,cell phone;book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000152.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000156.jpg,confusion_pure,cell phone;book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000158.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000160.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000168.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000170.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000172.jpg,confusion_sans_arme,book;remote,1,1,0,2,2,0,2,2,0
+PAH3_C1_P1_V1_HB_1_frame000174.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000176.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000178.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000182.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000184.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000186.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000188.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH3_C1_P1_V1_HB_1_frame000190.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000004.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000028.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000036.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000042.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000058.jpg,armes_propres,,2,0,2,2,0,2,2,0,2
+PAH3_C2_P3_V1_HB_2_frame000070.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000086.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000100.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000116.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000122.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000128.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000140.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000142.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000154.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000160.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000168.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000184.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000190.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000194.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000198.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000202.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000212.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000220.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH3_C2_P3_V1_HB_2_frame000264.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000006.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000008.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000010.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000014.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000038.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000042.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000044.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000046.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000048.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000050.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000054.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000070.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000072.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000074.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000082.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000084.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000086.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000088.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000090.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000092.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000094.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000096.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000098.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000100.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000104.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000110.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000116.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000118.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000122.jpg,confusion_sans_arme,remote;remote;book,0,0,0,1,1,0,2,2,0
+PAH5_C1_P4_V1_HB_2_frame000124.jpg,confusion_sans_arme,book;book,0,0,0,1,1,0,1,1,0
+PAH5_C1_P4_V1_HB_2_frame000126.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000128.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000130.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000134.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000136.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000138.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000144.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000148.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000150.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000156.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000158.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000160.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000162.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000164.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C1_P4_V1_HB_2_frame000166.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000058.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PAH5_C2_P3_V2_HB_1_frame000066.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000076.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PAH5_C2_P3_V2_HB_1_frame000078.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PAH5_C2_P3_V2_HB_1_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000088.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PAH5_C2_P3_V2_HB_1_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000118.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000130.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000134.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000138.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000156.jpg,armes_propres,,0,0,0,0,0,0,1,1,0
+PAH5_C2_P3_V2_HB_1_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000164.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000168.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000194.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000196.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000198.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000200.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000206.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000208.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000210.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000212.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000226.jpg,armes_propres,,0,0,0,1,1,0,1,1,0
+PAH5_C2_P3_V2_HB_1_frame000236.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000240.jpg,background_pur,,0,0,0,0,0,0,1,0,1
+PAH5_C2_P3_V2_HB_1_frame000256.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P3_V2_HB_1_frame000298.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000008.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000020.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000022.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000038.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000046.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000050.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000060.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PAH5_C2_P5_V2_HB_1_frame000062.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000068.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000074.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000076.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000078.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000088.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000090.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000110.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000124.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000142.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000152.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000154.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000156.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000158.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000164.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000166.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000168.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000170.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000172.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000174.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000176.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000178.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000180.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000182.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000184.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000186.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000188.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000190.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000192.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000194.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000196.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000198.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000200.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000202.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000204.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000206.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000208.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000210.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000212.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000214.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000216.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000220.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000222.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000224.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000226.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000230.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000232.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000234.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH5_C2_P5_V2_HB_1_frame000236.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000008.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000012.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000014.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000016.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000026.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000046.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000048.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000050.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000052.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000054.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000056.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000058.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000060.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000064.jpg,confusion_sans_arme,book;book,1,1,0,2,2,0,2,2,0
+PAH6_C1_P4_V1_HB_1_frame000068.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000070.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000072.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000076.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000080.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000082.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000084.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000086.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000092.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000094.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000100.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000102.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000110.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000118.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000120.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000122.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000126.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000128.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000136.jpg,armes_propres,,0,0,0,0,0,0,1,1,0
+PAH6_C1_P4_V1_HB_1_frame000140.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PAH6_C1_P4_V1_HB_1_frame000144.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000146.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000148.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000150.jpg,confusion_pure,cell phone;cell phone,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000152.jpg,confusion_pure,cell phone;cell phone;cell phone,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000154.jpg,confusion_pure,cell phone;cell phone;remote;cell phone,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C1_P4_V1_HB_1_frame000168.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000010.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000030.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000040.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000068.jpg,background_pur,,2,1,1,2,1,1,2,1,1
+PAH6_C2_P3_V2_HB_1_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000122.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000138.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000142.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000160.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000164.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000166.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000184.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000200.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000204.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000208.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000212.jpg,armes_propres,,0,0,0,0,0,0,1,1,0
+PAH6_C2_P3_V2_HB_1_frame000214.jpg,armes_propres,,0,0,0,1,1,0,1,1,0
+PAH6_C2_P3_V2_HB_1_frame000218.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000230.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000240.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000244.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000248.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000250.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000252.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000254.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000256.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000306.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000310.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000316.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000322.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH6_C2_P3_V2_HB_1_frame000328.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000004.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000006.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000008.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000014.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000026.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000032.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000048.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000054.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000064.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000090.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000118.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000172.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000180.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000186.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000192.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000200.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000206.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000208.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000212.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000216.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000218.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000222.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000224.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P3_V2_HB_1_frame000242.jpg,background_pur,,0,0,0,0,0,0,1,1,0
+PAH7_C2_P5_V1_HB_2_frame000006.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000008.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000034.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000036.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000044.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000046.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000048.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000050.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000052.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000054.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000056.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000062.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000064.jpg,confusion_pure,remote;cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000066.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000068.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000070.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000074.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000080.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000082.jpg,confusion_pure,cell phone;cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000084.jpg,confusion_pure,cell phone;cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000086.jpg,confusion_pure,cell phone;cell phone;backpack,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000088.jpg,confusion_pure,cell phone;backpack;cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000090.jpg,confusion_pure,cell phone;cell phone;backpack;backpack;remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000092.jpg,confusion_pure,backpack;remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000094.jpg,confusion_pure,backpack;remote;remote;backpack;cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000096.jpg,confusion_pure,cell phone;cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000098.jpg,confusion_pure,cell phone;cell phone;backpack,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000102.jpg,confusion_pure,cell phone;backpack,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000104.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000106.jpg,confusion_pure,backpack;cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000108.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000110.jpg,confusion_pure,cell phone;backpack;cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000112.jpg,confusion_pure,remote;cell phone;backpack,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000114.jpg,confusion_pure,cell phone;backpack,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000116.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000118.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000120.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000122.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000124.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000132.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000138.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000164.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000166.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000178.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000192.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000194.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000198.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000216.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000220.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000222.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000224.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000226.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000228.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000232.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000234.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000238.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000240.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000242.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000244.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000246.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000248.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000250.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000252.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000254.jpg,confusion_pure,backpack;remote,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000258.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000264.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+PAH7_C2_P5_V1_HB_2_frame000278.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH7_C2_P5_V1_HB_2_frame000288.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000038.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000050.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000056.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000062.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000074.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000100.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000110.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000136.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000138.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000140.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000150.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000156.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000164.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000180.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000204.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000214.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000216.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000218.jpg,confusion_pure,remote,0,0,0,0,0,0,1,1,0
+PAH8_C2_P3_V2_HB_1_frame000220.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000222.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000224.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000226.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000228.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000230.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000232.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000234.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000236.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000238.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000240.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000242.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000244.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000246.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000248.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH8_C2_P3_V2_HB_1_frame000252.jpg,background_pur,,1,1,0,1,1,0,1,1,0
+PAH8_C2_P3_V2_HB_1_frame000294.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000054.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000064.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000066.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000068.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000072.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000082.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000084.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000086.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000088.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000090.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000092.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000094.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000096.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000098.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000100.jpg,confusion_pure,remote;cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000102.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000104.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000106.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000108.jpg,confusion_pure,cell phone;remote;backpack;backpack,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000110.jpg,confusion_pure,cell phone;remote;remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000112.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000114.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000116.jpg,confusion_pure,cell phone;remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000118.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000120.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000122.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000124.jpg,confusion_pure,remote;backpack,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000126.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000128.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000130.jpg,confusion_pure,remote;cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000132.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000134.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000136.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000138.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000140.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000142.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000144.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000146.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000148.jpg,confusion_pure,remote;backpack,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000150.jpg,confusion_pure,remote;remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000152.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000154.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000160.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000170.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000182.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000184.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000198.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000206.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000210.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000212.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000220.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000222.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000226.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000228.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000230.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000232.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000234.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000236.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000238.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000240.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000244.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000246.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAH9_C2_P5_V1_HB_2_frame000248.jpg,confusion_sans_arme,remote,1,1,0,1,1,0,1,1,0
+PAH9_C2_P5_V1_HB_2_frame000250.jpg,confusion_sans_arme,cell phone,1,1,0,1,1,0,1,1,0
+PAH9_C2_P5_V1_HB_2_frame000266.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+PAW1_C1_P2_V1_HB_4_frame000038.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000040.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000044.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000046.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000056.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000058.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000060.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000062.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000064.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000068.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000072.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000116.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000122.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000138.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000154.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000156.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000164.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C1_P2_V1_HB_4_frame000180.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000020.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000034.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000054.jpg,background_pur,,1,0,1,1,0,1,1,0,1
+PAW1_C2_P3_V2_HB_2_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000064.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000086.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000118.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000130.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000134.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000142.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000148.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000186.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000192.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000200.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000204.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000208.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000210.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000212.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000224.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000228.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P3_V2_HB_2_frame000296.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000048.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000052.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000088.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000090.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000122.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000154.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000166.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000180.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000190.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000200.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000210.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000214.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000216.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000230.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000232.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000236.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000238.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000242.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000244.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000252.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000254.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000256.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000266.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000268.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000274.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000276.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PAW1_C2_P5_V3_HB_1_frame000296.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000298.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000302.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V3_HB_1_frame000312.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000002.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000044.jpg,background_pur,,0,0,0,1,0,1,2,0,2
+PAW1_C2_P5_V4_HB_1_frame000056.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000074.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000092.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000100.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000122.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000124.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000128.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000138.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000176.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000184.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000186.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000188.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000190.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000192.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000194.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000196.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000198.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000208.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000210.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000214.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000224.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000234.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000244.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000246.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000252.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000258.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000262.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000264.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000268.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000280.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000282.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000284.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000286.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000288.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000290.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000292.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000294.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000296.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000298.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000300.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000302.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000304.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000306.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000308.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000310.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000312.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000314.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000316.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000318.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000320.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000322.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000334.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000338.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000342.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000344.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000346.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000348.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000350.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000352.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000354.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000356.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000358.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW1_C2_P5_V4_HB_1_frame000370.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PAW1_C2_P5_V4_HB_1_frame000378.jpg,confusion_sans_arme,cell phone,1,0,1,1,0,1,1,0,1
+PAW1_C2_P5_V4_HB_1_frame000432.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000000.jpg,confusion_sans_arme,book;book;book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000008.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000014.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000016.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000018.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000022.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000030.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000032.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000034.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000042.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000048.jpg,confusion_sans_arme,book,0,0,0,1,0,1,1,0,1
+PAW4_C1_P4_V1_HB_1_frame000050.jpg,confusion_sans_arme,book,1,0,1,1,0,1,1,0,1
+PAW4_C1_P4_V1_HB_1_frame000052.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000054.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000056.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000058.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000062.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000064.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000068.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000070.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000074.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000076.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000088.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000108.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000110.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000112.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000114.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000118.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000128.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000144.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C1_P4_V1_HB_1_frame000146.jpg,confusion_sans_arme,handbag;backpack,0,0,0,1,0,1,2,0,2
+PAW4_C1_P4_V1_HB_1_frame000150.jpg,background_pur,,0,0,0,1,0,1,1,0,1
+PAW4_C1_P4_V1_HB_1_frame000164.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000020.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000036.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000062.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000068.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000086.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000120.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000122.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000140.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000142.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000148.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000156.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000160.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000164.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000166.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000178.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000180.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000184.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000212.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000220.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000222.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000226.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000228.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P3_V1_HB_2_frame000248.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000002.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000042.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000062.jpg,background_pur,,0,0,0,1,1,0,1,1,0
+PAW4_C2_P5_V3_HB_1_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000094.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000124.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000148.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000164.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000178.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000180.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000182.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000184.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000186.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000192.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000196.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000198.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000200.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000206.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000214.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000216.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000222.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000226.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000230.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000242.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000244.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000248.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000252.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000254.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000256.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000258.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000278.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000286.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000294.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000308.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000312.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000318.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000330.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000332.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000340.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PAW4_C2_P5_V3_HB_1_frame000352.jpg,background_pur,,0,0,0,0,0,0,3,0,3
+PAW4_C2_P5_V3_HB_1_frame000374.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V3_HB_1_frame000386.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000030.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000050.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000054.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000058.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000068.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000076.jpg,background_pur,,1,0,1,1,0,1,1,0,1
+PAW4_C2_P5_V4_HB_2_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000090.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PAW4_C2_P5_V4_HB_2_frame000092.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000094.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000096.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000098.jpg,confusion_pure,baseball bat,1,0,1,1,0,1,1,0,1
+PAW4_C2_P5_V4_HB_2_frame000100.jpg,confusion_pure,baseball bat,1,0,1,1,0,1,1,0,1
+PAW4_C2_P5_V4_HB_2_frame000102.jpg,confusion_pure,baseball bat,0,0,0,1,0,1,1,0,1
+PAW4_C2_P5_V4_HB_2_frame000104.jpg,confusion_pure,baseball bat,1,0,1,1,0,1,1,0,1
+PAW4_C2_P5_V4_HB_2_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000108.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000110.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000112.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000114.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000116.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000118.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000120.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000122.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000124.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000128.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000130.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000132.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000134.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000136.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000138.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000140.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000142.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000144.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000146.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000148.jpg,confusion_pure,baseball bat;baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000150.jpg,confusion_pure,baseball bat;baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000152.jpg,confusion_pure,baseball bat;baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000154.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000156.jpg,confusion_pure,baseball bat;baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000158.jpg,confusion_pure,baseball bat;baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000160.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000162.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000166.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000168.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000176.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000180.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000188.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000194.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000200.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000202.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000206.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000216.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000220.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000246.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000248.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000250.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000252.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000254.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000262.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000266.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000268.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000270.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000274.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000276.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000286.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000304.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000310.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW4_C2_P5_V4_HB_2_frame000314.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000000.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000010.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000014.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000018.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000020.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000028.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000030.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000048.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000050.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000054.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000062.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000068.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000096.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000100.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000104.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000106.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000108.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000110.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000112.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000114.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000116.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000118.jpg,confusion_sans_arme,cell phone,1,0,1,1,0,1,1,0,1
+PAW5_C1_P1_V1_HB_2_frame000120.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000122.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000124.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000126.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000128.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000130.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000134.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000136.jpg,confusion_sans_arme,cell phone,0,0,0,1,0,1,2,0,2
+PAW5_C1_P1_V1_HB_2_frame000138.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000144.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000148.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000150.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000152.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_2_frame000154.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000012.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000014.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000016.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000018.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000020.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000022.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000024.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000026.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000028.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000030.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000032.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000034.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000038.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000040.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000052.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000054.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000056.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000058.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000070.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000072.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000074.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000076.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000078.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000086.jpg,confusion_pure,cell phone,0,0,0,0,0,0,1,0,1
+PAW5_C1_P1_V1_HB_3_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000116.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000120.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000122.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000124.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000126.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000128.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000130.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000134.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000136.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000140.jpg,confusion_pure,cell phone,0,0,0,0,0,0,1,0,1
+PAW5_C1_P1_V1_HB_3_frame000142.jpg,confusion_sans_arme,cell phone,3,0,3,3,0,3,3,0,3
+PAW5_C1_P1_V1_HB_3_frame000144.jpg,confusion_sans_arme,cell phone,1,0,1,1,0,1,1,0,1
+PAW5_C1_P1_V1_HB_3_frame000146.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000152.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000154.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000156.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000158.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000160.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000162.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000166.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000168.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000170.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000172.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P1_V1_HB_3_frame000174.jpg,confusion_sans_arme,cell phone,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000034.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000036.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000062.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000070.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000088.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000092.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000120.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000122.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000124.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000126.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000138.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000154.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000156.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000168.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000176.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000178.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000188.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000190.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000192.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000194.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000196.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000198.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000200.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000204.jpg,confusion_pure,backpack;backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000206.jpg,confusion_sans_arme,backpack,1,0,1,1,0,1,1,0,1
+PAW5_C1_P2_V1_HB_3_frame000208.jpg,confusion_sans_arme,backpack,1,0,1,1,0,1,1,0,1
+PAW5_C1_P2_V1_HB_3_frame000210.jpg,confusion_sans_arme,backpack,1,0,1,1,0,1,1,0,1
+PAW5_C1_P2_V1_HB_3_frame000214.jpg,confusion_sans_arme,handbag,1,0,1,1,0,1,1,0,1
+PAW5_C1_P2_V1_HB_3_frame000216.jpg,confusion_sans_arme,backpack;backpack,1,0,1,1,0,1,1,0,1
+PAW5_C1_P2_V1_HB_3_frame000218.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000224.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000238.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000248.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C1_P2_V1_HB_3_frame000266.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000028.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000046.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000088.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PAW5_C2_P5_V4_HB_2_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000102.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PAW5_C2_P5_V4_HB_2_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000112.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PAW5_C2_P5_V4_HB_2_frame000134.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000154.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000164.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000174.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000192.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000196.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PAW5_C2_P5_V4_HB_2_frame000202.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PAW5_C2_P5_V4_HB_2_frame000204.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000222.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000228.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000232.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000238.jpg,armes_propres,,1,1,0,1,1,0,1,1,0
+PAW5_C2_P5_V4_HB_2_frame000240.jpg,armes_propres,,1,1,0,2,1,1,2,1,1
+PAW5_C2_P5_V4_HB_2_frame000246.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000248.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000254.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000260.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000264.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000266.jpg,armes_propres,,1,1,0,1,1,0,1,1,0
+PAW5_C2_P5_V4_HB_2_frame000268.jpg,armes_propres,,0,0,0,1,1,0,1,1,0
+PAW5_C2_P5_V4_HB_2_frame000274.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000284.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000292.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000300.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PAW5_C2_P5_V4_HB_2_frame000312.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000318.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000336.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW5_C2_P5_V4_HB_2_frame000348.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000004.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000014.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000038.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000056.jpg,background_pur,,1,0,1,1,0,1,1,0,1
+PAW8_C2_P3_V2_HB_3_frame000058.jpg,background_pur,,1,0,1,1,0,1,1,0,1
+PAW8_C2_P3_V2_HB_3_frame000064.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000066.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000068.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000072.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000086.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000118.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000136.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000156.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000172.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000176.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000180.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000186.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000196.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000210.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000212.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000218.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000220.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000224.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000236.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000238.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000250.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000252.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000256.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000274.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000276.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PAW8_C2_P3_V2_HB_3_frame000278.jpg,confusion_sans_arme,remote,1,0,1,1,0,1,2,0,2
+PAW8_C2_P3_V2_HB_3_frame000280.jpg,background_pur,,1,0,1,2,0,2,3,0,3
+PAW8_C2_P3_V2_HB_3_frame000292.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000032.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000040.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000044.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000048.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000050.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000056.jpg,armes_propres,,0,0,0,1,1,0,1,1,0
+PCH1_C1_P4_V1_HB_2_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000068.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000070.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000094.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000112.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000114.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000118.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C1_P4_V1_HB_2_frame000120.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000012.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000042.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000046.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PCH1_C2_P3_V1_HB_1_frame000048.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000074.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000080.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000096.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000102.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000110.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000208.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000210.jpg,confusion_sans_arme,backpack,0,0,0,1,1,0,1,1,0
+PCH1_C2_P3_V1_HB_1_frame000218.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH1_C2_P3_V1_HB_1_frame000220.jpg,confusion_sans_arme,backpack,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000000.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000002.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000004.jpg,confusion_sans_arme,book;book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000006.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000010.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000020.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000026.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000028.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000030.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000032.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000034.jpg,confusion_sans_arme,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000038.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000044.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000056.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000058.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000060.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000068.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000072.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000074.jpg,confusion_pure,book;book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000076.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000078.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000080.jpg,confusion_pure,book,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCH3_C1_P4_V1_HB_1_frame000104.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000066.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000070.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000072.jpg,confusion_pure,baseball bat,1,0,1,1,0,1,1,0,1
+PCW1_C1_P1_V1_HB_2_frame000074.jpg,armes_propres,,1,0,1,1,0,1,2,1,1
+PCW1_C1_P1_V1_HB_2_frame000078.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000080.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,1,0,1
+PCW1_C1_P1_V1_HB_2_frame000086.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000088.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PCW1_C1_P1_V1_HB_2_frame000090.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000092.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000094.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PCW1_C1_P1_V1_HB_2_frame000100.jpg,armes_propres,,1,0,1,1,0,1,2,0,2
+PCW1_C1_P1_V1_HB_2_frame000102.jpg,armes_propres,,1,0,1,2,0,2,2,0,2
+PCW1_C1_P1_V1_HB_2_frame000106.jpg,armes_propres,,2,0,2,2,0,2,2,0,2
+PCW1_C1_P1_V1_HB_2_frame000110.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000118.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PCW1_C1_P1_V1_HB_2_frame000120.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000124.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000126.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000128.jpg,confusion_pure,cell phone,0,0,0,0,0,0,1,0,1
+PCW1_C1_P1_V1_HB_2_frame000130.jpg,confusion_pure,cell phone,0,0,0,2,0,2,2,0,2
+PCW1_C1_P1_V1_HB_2_frame000134.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PCW1_C1_P1_V1_HB_2_frame000156.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000168.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P1_V1_HB_2_frame000170.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000032.jpg,confusion_sans_arme,handbag,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000034.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000038.jpg,confusion_sans_arme,handbag,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000040.jpg,confusion_sans_arme,handbag,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000042.jpg,confusion_pure,handbag,0,0,0,1,1,0,1,1,0
+PCW1_C1_P2_V1_HB_1_frame000046.jpg,confusion_pure,handbag,0,0,0,1,0,1,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000048.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000050.jpg,confusion_pure,cell phone,0,0,0,1,0,1,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000062.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000068.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000072.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000074.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000078.jpg,confusion_pure,cell phone,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000082.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000096.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000098.jpg,confusion_pure,handbag;handbag,0,0,0,1,0,1,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000108.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000110.jpg,confusion_pure,handbag,0,0,0,1,0,1,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000112.jpg,confusion_pure,handbag,0,0,0,1,0,1,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000116.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000120.jpg,confusion_pure,cell phone,1,0,1,1,0,1,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000122.jpg,confusion_pure,cell phone,0,0,0,0,0,0,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000124.jpg,confusion_pure,backpack;cell phone,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000126.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000128.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000130.jpg,confusion_pure,backpack,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000138.jpg,confusion_pure,backpack,1,0,1,1,0,1,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000140.jpg,confusion_pure,handbag,1,0,1,1,0,1,1,0,1
+PCW1_C1_P2_V1_HB_1_frame000142.jpg,confusion_pure,handbag;handbag;handbag,0,0,0,0,0,0,1,1,0
+PCW1_C1_P2_V1_HB_1_frame000146.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000148.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000150.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000158.jpg,confusion_sans_arme,backpack;handbag,0,0,0,0,0,0,0,0,0
+PCW1_C1_P2_V1_HB_1_frame000198.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000000.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000008.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000038.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000088.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000092.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000100.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000110.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000116.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000120.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000128.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000130.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000134.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000140.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000142.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000150.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000164.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000180.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PCW1_C2_P3_V1_HB_4_frame000182.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000184.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW1_C2_P3_V1_HB_4_frame000186.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW1_C2_P3_V1_HB_4_frame000202.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW1_C2_P3_V1_HB_4_frame000208.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000214.jpg,armes_propres,,0,0,0,0,0,0,2,2,0
+PCW1_C2_P3_V1_HB_4_frame000220.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW1_C2_P3_V1_HB_4_frame000230.jpg,armes_propres,,0,0,0,0,0,0,1,1,0
+PCW1_C2_P3_V1_HB_4_frame000234.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000236.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V1_HB_4_frame000238.jpg,armes_propres,,0,0,0,0,0,0,1,1,0
+PCW1_C2_P3_V2_HB_2_frame000024.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000040.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000080.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000086.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000088.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000092.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000094.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000120.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000136.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000148.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000150.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000154.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000172.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000180.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000186.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000192.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000196.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000200.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PCW1_C2_P3_V2_HB_2_frame000204.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PCW1_C2_P3_V2_HB_2_frame000210.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000212.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000216.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PCW1_C2_P3_V2_HB_2_frame000218.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW1_C2_P3_V2_HB_2_frame000224.jpg,confusion_pure,remote,1,0,1,1,0,1,2,0,2
+PCW1_C2_P3_V2_HB_2_frame000226.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PCW1_C2_P3_V2_HB_2_frame000240.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW1_C2_P3_V2_HB_2_frame000266.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000018.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000052.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000060.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000068.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000072.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000074.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000080.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000082.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000084.jpg,confusion_pure,handbag;handbag;handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000086.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000092.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000104.jpg,confusion_pure,handbag,1,0,1,1,0,1,1,0,1
+PCW2_C1_P2_V1_HB_1_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000110.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000114.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000116.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000118.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000120.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000122.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000124.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000136.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000140.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000142.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000144.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000146.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000148.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000150.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000154.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000156.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000158.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000160.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000162.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000164.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000166.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000168.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000170.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000172.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000174.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000176.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000182.jpg,confusion_pure,handbag;handbag,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000184.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C1_P2_V1_HB_1_frame000200.jpg,background_pur,,1,0,1,1,0,1,1,0,1
+PCW2_C2_P5_V4_HB_1_frame000032.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000066.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000074.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000086.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000096.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000100.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000102.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000104.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000106.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000112.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000118.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000128.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000140.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000144.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000146.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PCW2_C2_P5_V4_HB_1_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000162.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000176.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000196.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000208.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000212.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000214.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000218.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PCW2_C2_P5_V4_HB_1_frame000222.jpg,armes_propres,,1,0,1,1,0,1,1,0,1
+PCW2_C2_P5_V4_HB_1_frame000228.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000230.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000234.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000238.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000240.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000242.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000244.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000246.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000248.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000268.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW2_C2_P5_V4_HB_1_frame000270.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000274.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000286.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW2_C2_P5_V4_HB_1_frame000316.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000014.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000048.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000072.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW4_C2_P5_V3_HB_1_frame000078.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000098.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000106.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000110.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000114.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000152.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000166.jpg,armes_propres,,0,0,0,0,0,0,1,0,1
+PCW4_C2_P5_V3_HB_1_frame000168.jpg,armes_propres,,0,0,0,1,0,1,2,0,2
+PCW4_C2_P5_V3_HB_1_frame000170.jpg,armes_propres,,0,0,0,1,0,1,1,0,1
+PCW4_C2_P5_V3_HB_1_frame000186.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000198.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000202.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000228.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000230.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000238.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000242.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000248.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000254.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000258.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000264.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000274.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000278.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000280.jpg,confusion_pure,remote,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000298.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000314.jpg,armes_propres,,0,0,0,1,1,0,1,1,0
+PCW4_C2_P5_V3_HB_1_frame000330.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000334.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000352.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000356.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000368.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000376.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW4_C2_P5_V3_HB_1_frame000386.jpg,background_pur,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000036.jpg,confusion_sans_arme,remote,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000050.jpg,confusion_pure,baseball bat,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000052.jpg,confusion_pure,baseball bat,0,0,0,1,0,1,1,0,1
+PCW7_C2_P3_V2_HB_2_frame000060.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000062.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000064.jpg,confusion_pure,handbag,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000068.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000072.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000076.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000082.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000084.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000096.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000104.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000108.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000116.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000130.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000132.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000146.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000148.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000150.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000158.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000168.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000170.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000176.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000178.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000196.jpg,armes_propres,,0,0,0,0,0,0,0,0,0
+PCW7_C2_P3_V2_HB_2_frame000218.jpg,armes_propres,,0,0,0,1,0,1,3,0,3
+PCW7_C2_P3_V2_HB_2_frame000220.jpg,background_pur,,0,0,0,0,0,0,3,0,3

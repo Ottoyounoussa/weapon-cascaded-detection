@@ -1,0 +1,54 @@
+{
+  "global": {
+    "0.25": {
+      "baseline_fpr": 0.14453125,
+      "pipeline_fpr": 0.06640625,
+      "n": 256
+    },
+    "0.1": {
+      "baseline_fpr": 0.23046875,
+      "pipeline_fpr": 0.09765625,
+      "n": 256
+    },
+    "0.05": {
+      "baseline_fpr": 0.29296875,
+      "pipeline_fpr": 0.1328125,
+      "n": 256
+    }
+  },
+  "by_class": {
+    "Airsoft Gun": {
+      "n": 117,
+      "0.25": {
+        "baseline_fpr": 0.1623931623931624,
+        "pipeline_fpr": 0.07692307692307693
+      },
+      "0.1": {
+        "baseline_fpr": 0.2564102564102564,
+        "pipeline_fpr": 0.11965811965811966
+      },
+      "0.05": {
+        "baseline_fpr": 0.3076923076923077,
+        "pipeline_fpr": 0.15384615384615385
+      }
+    },
+    "Toy Gun": {
+      "n": 139,
+      "0.25": {
+        "baseline_fpr": 0.12949640287769784,
+        "pipeline_fpr": 0.05755395683453238
+      },
+      "0.1": {
+        "baseline_fpr": 0.20863309352517986,
+        "pipeline_fpr": 0.07913669064748201
+      },
+      "0.05": {
+        "baseline_fpr": 0.2805755395683453,
+        "pipeline_fpr": 0.11510791366906475
+      }
+    }
+  },
+  "total_baseline_detections": 130,
+  "total_pipeline_detections": 61,
+  "n_filtered_by_classifier": 69
+}

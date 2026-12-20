@@ -1,0 +1,125 @@
+{
+  "configs": {
+    "baseline@0.1": {
+      "fpr_by_category": {
+        "confusion_sans_arme": 0.09978768577494693,
+        "confusion_pure": 0.03281519861830743,
+        "armes_propres": 0.04419889502762431,
+        "background_pur": 0.07196029776674938
+      },
+      "map50": 0.899338198956258,
+      "map": 0.6000648746556615,
+      "precision": 0.9599959611241792,
+      "recall": 0.8772058650384773,
+      "n_detections": 1494,
+      "mean_fpr": 0.06219051929690701
+    },
+    "baseline@0.25": {
+      "fpr_by_category": {
+        "confusion_sans_arme": 0.059447983014861996,
+        "confusion_pure": 0.015544041450777202,
+        "armes_propres": 0.02430939226519337,
+        "background_pur": 0.03970223325062035
+      },
+      "map50": 0.8809233218035085,
+      "map": 0.5912335062676127,
+      "precision": 0.9599959611241792,
+      "recall": 0.8772058650384773,
+      "n_detections": 1400,
+      "mean_fpr": 0.03475091249536323
+    },
+    "baseline@0.5": {
+      "fpr_by_category": {
+        "confusion_sans_arme": 0.029723991507430998,
+        "confusion_pure": 0.0051813471502590676,
+        "armes_propres": 0.011049723756906077,
+        "background_pur": 0.022332506203473945
+      },
+      "map50": 0.8570797281178659,
+      "map": 0.582703102330959,
+      "precision": 0.9714804420114671,
+      "recall": 0.8644905061447958,
+      "n_detections": 1324,
+      "mean_fpr": 0.017071892154517522
+    },
+    "baseline@0.75": {
+      "fpr_by_category": {
+        "confusion_sans_arme": 0.012738853503184714,
+        "confusion_pure": 0.0,
+        "armes_propres": 0.0011049723756906078,
+        "background_pur": 0.01240694789081886
+      },
+      "map50": 0.7930831672139991,
+      "map": 0.5451837416313419,
+      "precision": 0.9900207693183112,
+      "recall": 0.7970506436018405,
+      "n_detections": 1201,
+      "mean_fpr": 0.006562693442423545
+    },
+    "pipeline CONFIG-A (baseline@0.25+classifier)": {
+      "fpr_by_category": {
+        "confusion_sans_arme": 0.021231422505307854,
+        "confusion_pure": 0.0069084628670120895,
+        "armes_propres": 0.019889502762430938,
+        "background_pur": 0.01240694789081886
+      },
+      "map50": 0.8375944938226417,
+      "map": 0.5646137125293474,
+      "precision": 0.9735950463327594,
+      "recall": 0.8394466546239099,
+      "n_detections": 1293,
+      "mean_fpr": 0.015109084006392435
+    },
+    "pipeline CONFIG-B (baseline@0.10+classifier)": {
+      "fpr_by_category": {
+        "confusion_sans_arme": 0.040339702760084924,
+        "confusion_pure": 0.012089810017271158,
+        "armes_propres": 0.030939226519337018,
+        "background_pur": 0.019851116625310174
+      },
+      "map50": 0.8519901064497151,
+      "map": 0.5724910552230307,
+      "precision": 0.9626689317545812,
+      "recall": 0.8485838343526866,
+      "n_detections": 1342,
+      "mean_fpr": 0.02580496398050082
+    },
+    "pipeline CONFIG-C / Model B seul (baseline@0.05+classifier)": {
+      "fpr_by_category": {
+        "confusion_sans_arme": 0.050955414012738856,
+        "confusion_pure": 0.018998272884283247,
+        "armes_propres": 0.04861878453038674,
+        "background_pur": 0.02481389578163772
+      },
+      "map50": 0.8613472043204402,
+      "map": 0.5748015976740926,
+      "precision": 0.9626689317545812,
+      "recall": 0.8485838343526866,
+      "n_detections": 1381,
+      "mean_fpr": 0.03584659180226164
+    }
+  },
+  "pareto_front": [
+    "baseline@0.25",
+    "baseline@0.5",
+    "baseline@0.75",
+    "pipeline CONFIG-A (baseline@0.25+classifier)"
+  ],
+  "dominance": {
+    "baseline@0.1": [],
+    "baseline@0.25": [
+      "baseline@0.1",
+      "pipeline CONFIG-C / Model B seul (baseline@0.05+classifier)"
+    ],
+    "baseline@0.5": [
+      "pipeline CONFIG-B (baseline@0.10+classifier)",
+      "pipeline CONFIG-C / Model B seul (baseline@0.05+classifier)"
+    ],
+    "baseline@0.75": [],
+    "pipeline CONFIG-A (baseline@0.25+classifier)": [],
+    "pipeline CONFIG-B (baseline@0.10+classifier)": [
+      "pipeline CONFIG-C / Model B seul (baseline@0.05+classifier)"
+    ],
+    "pipeline CONFIG-C / Model B seul (baseline@0.05+classifier)": []
+  }
+}

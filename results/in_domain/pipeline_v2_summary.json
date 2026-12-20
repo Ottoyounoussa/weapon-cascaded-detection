@@ -1,0 +1,81 @@
+{
+  "categories": {
+    "confusion_sans_arme": {
+      "n_frames": 471,
+      "0.25": {
+        "baseline_fpr": 0.059447983014861996,
+        "pipeline_fpr": 0.027600849256900213
+      },
+      "0.1": {
+        "baseline_fpr": 0.09978768577494693,
+        "pipeline_fpr": 0.050955414012738856
+      },
+      "0.05": {
+        "baseline_fpr": 0.11889596602972399,
+        "pipeline_fpr": 0.06581740976645435
+      }
+    },
+    "confusion_pure": {
+      "n_frames": 579,
+      "0.25": {
+        "baseline_fpr": 0.015544041450777202,
+        "pipeline_fpr": 0.013816925734024179
+      },
+      "0.1": {
+        "baseline_fpr": 0.03281519861830743,
+        "pipeline_fpr": 0.027633851468048358
+      },
+      "0.05": {
+        "baseline_fpr": 0.046632124352331605,
+        "pipeline_fpr": 0.039723661485319514
+      }
+    },
+    "armes_propres": {
+      "n_frames": 905,
+      "0.25": {
+        "baseline_fpr": 0.02430939226519337,
+        "pipeline_fpr": 0.022099447513812154
+      },
+      "0.1": {
+        "baseline_fpr": 0.04419889502762431,
+        "pipeline_fpr": 0.03535911602209945
+      },
+      "0.05": {
+        "baseline_fpr": 0.07513812154696133,
+        "pipeline_fpr": 0.057458563535911604
+      }
+    },
+    "background_pur": {
+      "n_frames": 403,
+      "0.25": {
+        "baseline_fpr": 0.03970223325062035,
+        "pipeline_fpr": 0.007444168734491315
+      },
+      "0.1": {
+        "baseline_fpr": 0.07196029776674938,
+        "pipeline_fpr": 0.01240694789081886
+      },
+      "0.05": {
+        "baseline_fpr": 0.09925558312655088,
+        "pipeline_fpr": 0.01488833746898263
+      }
+    }
+  },
+  "map": {
+    "baseline": {
+      "map50": 0.903478501569738,
+      "map": 0.601828460799894,
+      "precision": 0.9599959611241792,
+      "recall": 0.8772058650384773
+    },
+    "pipeline": {
+      "map50": 0.8360563299789139,
+      "map": 0.5574887738964607,
+      "precision": 0.9703764563994248,
+      "recall": 0.8151501252256974
+    }
+  },
+  "n_baseline_detections_total": 1582,
+  "n_pipeline_detections_total": 1369,
+  "n_filtered_by_classifier": 213
+}
