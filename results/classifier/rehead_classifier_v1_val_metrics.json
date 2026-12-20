@@ -1,0 +1,10 @@
+{
+  "model": "v1",
+  "source": "Transcribed from the archived training report COMPARISON_v1_v2_v3.md (table 'Metriques val', argmax 0.5). The original v1 metrics file is not available.",
+  "validation_split": {"false_positive": 201, "true_gun": 1005},
+  "decision_threshold": 0.5,
+  "recall_false_positive": 0.418,
+  "precision_false_positive": 0.656,
+  "macro_f1": 0.7167,
+  "accuracy": 0.8665
+}
