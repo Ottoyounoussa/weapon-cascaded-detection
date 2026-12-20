@@ -1,19 +1,19 @@
-"""Intervalles de confiance a 95% (bootstrap, 1000 echantillons, seed=42)
-recalcules avec CONFIG-A (baseline conf>=0.25 ET classifier Model B @ 0.50),
-la configuration retenue suite a l'investigation PIPELINE_FINAL_DECISION.md.
-Remplace CONFIDENCE_INTERVALS.md (calcule par erreur avec CONFIG-B).
+"""95% confidence intervals (bootstrap, 1000 samples, seed=42)
+recomputed with CONFIG-A (baseline conf>=0.25 AND classifier Model B @ 0.50),
+the configuration selected after the PIPELINE_FINAL_DECISION.md analysis.
+Replaces CONFIDENCE_INTERVALS.md (computed by mistake with CONFIG-B).
 
-Reutilise les caches existants (aucune nouvelle inference GPU, aucun
-retrain) :
-- experiments/pipeline_raw_cache.json (test set in-domain, baseline Model B
-  a conf=0.05 floor + probabilites classifier deja calculees)
+Reuses the existing caches (no new GPU inference, no
+retraining):
+- experiments/pipeline_raw_cache.json (in-domain test set, baseline Model B
+  at conf=0.05 floor + precomputed classifier probabilities)
 - experiments/crossdomain_ai_weapons_model_b_per_image.csv (AI Weapons,
-  deja calcule avec CONFIG-A : colonnes pipeline_hit@thr = cf>=thr ET
-  classifier, confirme dans PIPELINE_DEFINITIONS_AUDIT.md)
+  already computed with CONFIG-A: columns pipeline_hit@thr = cf>=thr AND
+  classifier, confirmed in PIPELINE_DEFINITIONS_AUDIT.md)
 
-Test de significativite : une difference baseline vs pipeline est
-consideree statistiquement significative a 95% si les intervalles de
-confiance ne se chevauchent PAS.
+Significance test: a baseline vs pipeline difference is
+considered statistically significant at 95% if the confidence
+intervals do NOT overlap.
 """
 import sys as _sys
 from pathlib import Path as _Path

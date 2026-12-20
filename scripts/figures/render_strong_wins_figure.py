@@ -1,8 +1,8 @@
-"""Rend figures/classifier_strengths.png : 6 cas ou le classifier corrige
-le baseline (FP rejetes correctement), grille 6 colonnes x 2 rangees.
-Reutilise le layout explicite valide dans render_qualitative_figure.py
-(v3) : positionnement d'axes explicite + set_aspect("auto") pour eviter le
-letterboxing/l'espace vertical excessif.
+"""Renders figures/classifier_strengths.png: 6 cases where the classifier
+corrects the baseline (FPs correctly rejected), 6-column x 2-row grid.
+Reuses the explicit layout validated in render_qualitative_figure.py
+(v3): explicit axes positioning + set_aspect("auto") to avoid
+letterboxing/excessive vertical space.
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -58,10 +58,10 @@ def draw_panel(ax, img, item, panel):
     else:
         ax.add_patch(Rectangle((x1, y1), x2 - x1, y2 - y1, linewidth=3, edgecolor="#d62728",
                                 facecolor="none", linestyle="--"))
-        # Le label "Rejected" doit rester dans les bornes de l'image : si la
-        # box est proche du bord droit, ancrer le texte a droite (se
-        # terminant a x2) plutot qu'a gauche (partant de x1), pour eviter
-        # qu'il ne soit tronque par la limite de l'axe.
+        # The "Rejected" label must stay within the image bounds: if the
+        # box is close to the right edge, anchor the text on the right
+        # (ending at x2) rather than on the left (starting at x1), so that
+        # it is not truncated by the axes limit.
         if x1 > img.width * 0.7:
             ax.text(x2, y1 - 4, "Rejected", color="#d62728", fontsize=7.5, fontweight="bold", ha="right", va="bottom")
         else:

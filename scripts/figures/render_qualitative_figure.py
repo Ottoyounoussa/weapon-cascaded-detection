@@ -1,15 +1,15 @@
-"""Rend figures/qualitative_examples_v3.png : grille 6 colonnes x 2 rangees
-(6 exemples x 2 panneaux baseline|pipeline), a partir de la selection
-purement automatique de data/qualitative_selection.json (reutilisee telle
-quelle, aucune re-selection).
+"""Renders figures/qualitative_examples_v3.png: a 6-column x 2-row grid
+(6 examples x 2 panels baseline|pipeline), from the fully automatic
+selection in data/qualitative_selection.json (reused as is,
+no re-selection).
 
-Positionnement explicite des axes (pas de gridspec/tight_layout automatique)
-pour garantir : pas de texte tronque, pas d'espace vide massif entre les
-rangees, marges maitrisees. v3 corrige par rapport a v2 : visibilite de la
-GT manquee (FAILURE 1), zoom + visualisation du rejet (FAILURE 2), labels
-FAILURE clarifies, et l'espace vertical entre rangees (cause reelle :
-letterboxing imshow du a l'aspect ratio, corrige par set_aspect("auto")).
-Les 4 premiers exemples (SUCCESS x2, PRESERVED x2) sont inchanges.
+Explicit axes positioning (no automatic gridspec/tight_layout) to
+guarantee: no truncated text, no large empty space between rows,
+controlled margins. Changes in v3 relative to v2: visibility of the
+missed GT (FAILURE 1), zoom + visualization of the rejection (FAILURE 2),
+clarified FAILURE labels, and the vertical space between rows (actual
+cause: imshow letterboxing due to aspect ratio, fixed by set_aspect("auto")).
+The first 4 examples (SUCCESS x2, PRESERVED x2) are unchanged.
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -29,7 +29,7 @@ SELECTION_JSON = VIDEO_TEMPORAL_ROOT / "data" / "qualitative_selection.json"
 TEST_IMAGES_DIR = VIDEO_TEMPORAL_ROOT / "datasets" / "processed_targeted" / "test" / "images"
 OUT_PNG = VIDEO_TEMPORAL_ROOT / "figures" / "qualitative_examples_v3.png"
 
-ZOOM_PAD_FRAC = 1.50  # correction 2 : padding autour de la box baseline pour le zoom
+ZOOM_PAD_FRAC = 1.50  # fix 2: padding around the baseline box for the zoom
 
 CLASS_NAMES = {0: "Handgun", 1: "Machine_Gun"}
 CM_TO_INCH = 1 / 2.54
@@ -101,14 +101,14 @@ def draw_panel(ax, img, item, panel, kind=None, idx_in_kind=None):
     crop_origin = (0, 0)
     display_img = img
     if reject_case:
-        # Correction 2 : zoom identique sur les deux panneaux, centre sur la
-        # box baseline avec 150% de padding.
+        # Fix 2: identical zoom on both panels, centered on the
+        # baseline box with 150% padding.
         cx1, cy1, cx2, cy2 = crop_box_with_padding(item["box"], img.width, img.height, ZOOM_PAD_FRAC)
         display_img = img.crop((cx1, cy1, cx2, cy2))
         crop_origin = (cx1, cy1)
 
     ax.imshow(display_img)
-    ax.set_aspect("auto")  # remplit le panneau sans letterboxing (cause du grand espace vertical)
+    ax.set_aspect("auto")  # fills the panel without letterboxing (cause of the large vertical gap)
 
     ox, oy = crop_origin
 
@@ -139,8 +139,8 @@ def draw_panel(ax, img, item, panel, kind=None, idx_in_kind=None):
                 ax.add_patch(Rectangle((x1, y1), x2 - x1, y2 - y1, linewidth=3, edgecolor=color, facecolor="none"))
         else:
             if reject_case:
-                # Correction 2 : montrer visuellement ce qui a ete rejete
-                # (pointilles rouges + label), plutot que l'absence de box.
+                # Fix 2: visually show what was rejected
+                # (dashed red box + label), rather than an absent box.
                 ax.add_patch(Rectangle((x1, y1), x2 - x1, y2 - y1, linewidth=3, edgecolor="#d62728",
                                         facecolor="none", linestyle="--"))
                 ax.text(x1, y1 - 4, "Rejected", color="#d62728", fontsize=7.5, fontweight="bold",
@@ -177,7 +177,7 @@ def main():
     panel_w = (block_w - panel_gap) / 2
 
     main_title_h = 0.065
-    row_gap = 0.010  # correction 4 : layout resserre (etait 0.015 + letterboxing image, cf. set_aspect("auto") ci-dessus)
+    row_gap = 0.010  # fix 4: tighter layout (was 0.015 + image letterboxing, see set_aspect("auto") above)
     row_h = (1 - main_title_h - row_gap) / 2
     title_h = 0.058
     label_h = 0.045
@@ -199,10 +199,10 @@ def main():
         img_path = TEST_IMAGES_DIR / item["frame"]
         img = Image.open(img_path).convert("RGB")
 
-        # Le libelle du cas "valid detection rejected" tient sur 2 lignes
-        # (texte plus long, cf. correction 3) : on lui reserve une zone de
-        # label plus haute, avec une image legerement plus basse en
-        # contrepartie, pour ce bloc uniquement.
+        # The label of the "valid detection rejected" case spans 2 lines
+        # (longer text, see fix 3): it gets a taller label area,
+        # with a slightly shorter image in exchange,
+        # for this block only.
         this_label_h = label_h * 1.8 if is_reject_example(kind, idx_in_kind) else label_h
         this_img_h = row_h - title_h - this_label_h
         label_fontsize = 9

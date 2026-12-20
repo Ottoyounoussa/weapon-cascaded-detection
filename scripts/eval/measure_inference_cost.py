@@ -1,6 +1,6 @@
-"""Mesure le cout d'inference du pipeline (baseline YOLOv8s + classifier
-ResNet18 Model B) vs baseline seul, sur 100 frames du test set, en GPU
-(RTX 3050 Ti) et CPU.
+"""Measures the inference cost of the pipeline (baseline YOLOv8s + classifier
+ResNet18 Model B) vs baseline alone, on 100 test set frames, on GPU
+(RTX 3050 Ti) and CPU.
 """
 import sys as _sys
 from pathlib import Path as _Path

@@ -1,9 +1,9 @@
-"""Comparaison definitive a 7 configurations (4 baseline seuille + CONFIG-A/B/C
-du pipeline) sur le test set complet, pour trancher si le framework de
-re-verification domine (au moins partiellement) un point du baseline
-seuille, et identifier le veritable front de Pareto FP-R vs recall.
+"""Definitive comparison of 7 configurations (4 thresholded baselines + pipeline
+CONFIG-A/B/C) on the full test set, to determine whether the verification
+framework dominates (at least partially) a point of the thresholded
+baseline, and to identify the actual FP-R vs recall Pareto front.
 
-Reutilise experiments/pipeline_raw_cache.json (aucune nouvelle inference).
+Reuses experiments/pipeline_raw_cache.json (no new inference).
 """
 import sys as _sys
 from pathlib import Path as _Path

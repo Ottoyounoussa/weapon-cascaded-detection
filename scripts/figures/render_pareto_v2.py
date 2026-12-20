@@ -1,10 +1,10 @@
-"""Figure Pareto mise a jour (Partie C) : 5 configurations, incluant
-CONFIG-A-CONSERVATIVE, reutilisant les points deja calcules (aucune
-nouvelle inference) :
-- baseline@0.25/0.50/0.75 et CONFIG-A : depuis
-  docs/definitive_comparison_q2_raw.json (calcul point, deja etabli)
-- CONFIG-A-CONSERVATIVE : depuis data/conservative_metrics.json
-  (point_estimates, meme methode de calcul que les autres pour rester
+"""Updated Pareto figure: 5 configurations, including
+CONFIG-A-CONSERVATIVE, reusing the already computed points (no
+new inference):
+- baseline@0.25/0.50/0.75 and CONFIG-A: from
+  docs/definitive_comparison_q2_raw.json (point estimates, already computed)
+- CONFIG-A-CONSERVATIVE: from data/conservative_metrics.json
+  (point_estimates, same computation method as the others to remain
   comparable)
 """
 import sys as _sys

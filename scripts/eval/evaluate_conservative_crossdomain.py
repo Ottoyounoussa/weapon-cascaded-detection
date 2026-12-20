@@ -1,10 +1,10 @@
-"""Evalue CONFIG-A vs CONFIG-A-CONSERVATIVE sur AI Weapons (256 images,
-cross-domain). Toute detection est un FP par construction (pas de vraie
-arme dans ce dataset) : le bypass a conf>=0.75 ne peut donc QUE degrader
-le FP-R ici (aucun TP a proteger, contrairement a l'in-domain), ce qui est
-documente honnetement plutot que suppose.
+"""Evaluates CONFIG-A vs CONFIG-A-CONSERVATIVE on AI Weapons (256 images,
+cross-domain). Every detection is an FP by construction (no real
+firearm in this dataset): the bypass at conf>=0.75 can therefore ONLY degrade
+the FP-R here (no TP to protect, unlike in-domain); this is measured
+and reported rather than assumed.
 
-Reutilise experiments/crossdomain_raw_cache.json (aucune nouvelle
+Reuses experiments/crossdomain_raw_cache.json (no new
 inference).
 """
 import sys as _sys
@@ -24,7 +24,7 @@ OUT_JSON = VIDEO_TEMPORAL_ROOT / "data" / "conservative_crossdomain.json"
 N_BOOTSTRAP = 1000
 SEED = 42
 BYPASS_THRESHOLD = 0.75
-ENTRY_THRESHOLD = 0.25  # CONFIG-A / CONFIG-A-CONSERVATIVE partagent le meme seuil d'entree bas
+ENTRY_THRESHOLD = 0.25  # CONFIG-A / CONFIG-A-CONSERVATIVE share the same low entry threshold
 CLASSIFIER_DECISION_THRESHOLD = 0.50
 THRESHOLDS = ["0.25", "0.1", "0.05"]
 THRESHOLD_VALUES = {"0.25": 0.25, "0.1": 0.10, "0.05": 0.05}

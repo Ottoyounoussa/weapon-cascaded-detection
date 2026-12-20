@@ -1,12 +1,12 @@
-"""Construit un cache brut par-detection pour AI Weapons (256 images),
-analogue a experiments/pipeline_raw_cache.json pour le test set in-domain :
-detections baseline (conf=0.05 floor) + probabilite classifier Model B par
-detection. Necessaire pour evaluer CONFIG-A-CONSERVATIVE (regle asymetrique
-avec bypass a conf>=0.75), qui ne peut pas etre derivee des seuls flags
-pipeline_hit@thr agreges deja sauvegardes par
+"""Builds a raw per-detection cache for AI Weapons (256 images),
+analogous to experiments/pipeline_raw_cache.json for the in-domain test set:
+baseline detections (conf=0.05 floor) + Model B classifier probability per
+detection. Required to evaluate CONFIG-A-CONSERVATIVE (asymmetric rule
+with a bypass at conf>=0.75), which cannot be derived from the aggregated
+pipeline_hit@thr flags alone that were already saved by
 test_pipeline_crossdomain_model_b.py.
 
-Une seule passe d'inference (baseline + classifier), pas de retrain.
+A single inference pass (baseline + classifier), no retraining.
 """
 import sys as _sys
 from pathlib import Path as _Path

@@ -1,7 +1,7 @@
-"""Genere 6 exemples qualitatifs representatifs du test set (SUCCESS,
-PRESERVED, FAILURE recall classifier, FAILURE recall baseline), avec
-visualisation 2 panneaux (baseline vs pipeline) par exemple, assembles en
-grille 3x4 (6 exemples x 2 panneaux)."""
+"""Generates 6 representative qualitative examples from the test set (SUCCESS,
+PRESERVED, FAILURE classifier recall, FAILURE baseline recall), with a
+2-panel visualization (baseline vs pipeline) per example, assembled into a
+3x4 grid (6 examples x 2 panels)."""
 import sys as _sys
 from pathlib import Path as _Path
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[2]))
@@ -81,7 +81,7 @@ def pad_and_clip(box, img_w, img_h, pad_frac=0.20):
 
 
 def match_detections(dets, gt_boxes):
-    """Retourne pour chaque det (cls,box,conf) si TP (True) ou FP (False), IoU>=0.5 meme classe, glouton par conf desc."""
+    """Returns for each det (cls,box,conf) whether TP (True) or FP (False), IoU>=0.5 same class, greedy by conf desc."""
     used = [False] * len(gt_boxes)
     order = sorted(range(len(dets)), key=lambda i: -dets[i][2])
     is_tp = [False] * len(dets)

@@ -1,22 +1,22 @@
-"""Selection purement automatique de 6 exemples qualitatifs convaincants
-pour la figure de l'article, sur le test set complet (2358 frames).
+"""Fully automatic selection of 6 convincing qualitative examples
+for the paper figure, over the full test set (2358 frames).
 
-Reutilise :
-- experiments/pipeline_raw_cache.json (baseline conf=0.05 floor + probas
-  classifier Model B deja calculees, aucune nouvelle inference)
-- experiments/confusable_frames_inference.csv (objets COCO deja identifies
-  par un YOLOv8s COCO pre-entraine lors de la phase d'extraction ciblee du
-  projet ; reutilise plutot que rerun, mêmes frames, meme modele COCO)
+Reuses:
+- experiments/pipeline_raw_cache.json (baseline conf=0.05 floor + Model B
+  classifier probabilities already computed, no new inference)
+- experiments/confusable_frames_inference.csv (COCO objects already found
+  by a pretrained COCO YOLOv8s during the targeted extraction phase of the
+  project; reused rather than rerun, same frames, same COCO model)
 
-Config : baseline conf>=0.25 + classifier @ 0.50 (CONFIG-A, la config
-retenue, cf. PIPELINE_FINAL_DECISION.md).
+Config: baseline conf>=0.25 + classifier @ 0.50 (CONFIG-A, the selected
+config, see PIPELINE_FINAL_DECISION.md).
 
-Categories (noms internes du projet) :
-- confusion_sans_arme : objet(s) confusable(s) COCO, pas d'arme reelle
-- confusion_pure : objet(s) confusable(s) COCO ET arme reelle
-- armes_propres ("clean_firearms" dans la consigne) : arme reelle, pas
-  d'objet confusable
-- background_pur : rien
+Categories (internal project names):
+- confusion_sans_arme: confusable COCO object(s), no real firearm
+- confusion_pure: confusable COCO object(s) AND a real firearm
+- armes_propres ("clean_firearms"): real firearm, no
+  confusable object
+- background_pur: nothing
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -218,7 +218,7 @@ def main():
             if len(preserved_selected) == 2:
                 break
 
-    # --- FAILURE : meme principe, preferer une video source non deja utilisee ---
+    # --- FAILURE: same principle, prefer a source video not already used ---
     miss_candidates.sort(key=lambda x: -x["score"])
     overreject_candidates.sort(key=lambda x: -x["score"])
     failure_selected = []

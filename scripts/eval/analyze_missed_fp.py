@@ -1,12 +1,12 @@
-"""Analyse d'erreurs : les faux positifs (FP) du val set que Model B (seed=42)
-ne parvient pas à filtrer (prédit true_gun alors que le crop est un vrai FP
-du baseline).
+"""Error analysis: the val set false positives (FP) that Model B (seed=42)
+fails to filter (predicts true_gun although the crop is a genuine baseline
+FP).
 
-Ce script produit uniquement la catégorisation factuelle (comptages par
-catégorie source, classe, bin de confidence, objet COCO associé) et les
-crops correspondants. L'interprétation des patterns est volontairement
-laissée à l'utilisateur dans docs/ERROR_ANALYSIS.md (ce script ne conclut
-pas à un "pattern dominant").
+This script only produces the factual categorization (counts by
+source category, class, confidence bin, associated COCO object) and the
+corresponding crops. Interpretation of the patterns is deliberately
+left to the user in docs/ERROR_ANALYSIS.md (this script does not
+conclude on a "dominant pattern").
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -81,11 +81,11 @@ def conf_bin(c):
 def main():
     OUT_CROPS_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Jointure par nom de fichier : confusable_frames_inference.csv indexe les
-    # frames sous datasets/processed/{split}/images/ (dataset complet, 49901
-    # frames), alors que les crops FP référencent datasets/processed_targeted/
-    # (copie du sous-ensemble ciblé) -- mêmes noms de fichiers, dossiers parents
-    # différents.
+    # Join on file name: confusable_frames_inference.csv indexes the
+    # frames under datasets/processed/{split}/images/ (full dataset, 49901
+    # frames), whereas the FP crops reference datasets/processed_targeted/
+    # (copy of the targeted subset) -- same file names, different parent
+    # directories.
     frame_info = {}
     with CONFUSABLE_CSV.open() as f:
         for row in csv.DictReader(f):

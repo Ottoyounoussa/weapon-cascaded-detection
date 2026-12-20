@@ -1,17 +1,17 @@
-"""Extraction élargie de faux positifs pour le classifier de re-vérification v3.
+"""Extended extraction of false positives for the v3 verification classifier.
 
-Le classifier v2 (weapon-detection-cross-domain/experiments/rehead_classifier_v2)
-est limité par le faible volume de crops false_positive (330 train / 201 val,
-extraits à conf=0.10). Ce script ré-infère le baseline à un seuil plus bas
-(conf=0.05) sur les mêmes frames train+val du dataset ciblé (y compris les
-frames background_pur, qui font déjà partie de train/val/images) et n'extrait
-que les détections NOUVELLES par rapport au dataset v1 :
-- conf >= 0.10 : déjà couvert par v1 (generate_rehead_dataset.py), ignoré ici
-  pour éviter toute duplication.
-- conf dans [0.05, 0.10) : zone non couverte par v1 -> nouveaux candidats.
-  - IoU > 0.5 avec une bbox GT -> true_gun, déjà abondant côté v1, non
-    sauvegardé ici (l'objectif est spécifiquement d'étendre le pool FP).
-  - sinon -> false_positive, NOUVEAU, sauvegardé.
+The v2 classifier (weapon-detection-cross-domain/experiments/rehead_classifier_v2)
+is limited by the small number of false_positive crops (330 train / 201 val,
+extracted at conf=0.10). This script re-runs the baseline at a lower threshold
+(conf=0.05) on the same train+val frames of the targeted dataset (including the
+background_pur frames, which are already part of train/val/images) and extracts
+only the detections that are NEW with respect to the v1 dataset:
+- conf >= 0.10: already covered by v1 (generate_rehead_dataset.py), skipped here
+  to avoid any duplication.
+- conf in [0.05, 0.10): range not covered by v1 -> new candidates.
+  - IoU > 0.5 with a GT bbox -> true_gun, already plentiful in v1, not
+    saved here (the goal is specifically to extend the FP pool).
+  - otherwise -> false_positive, NEW, saved.
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -33,14 +33,14 @@ MANIFEST_CATEGORIES = TARGETED_DIR / "selection_manifest.csv"
 OUT_ROOT = PROJECT_ROOT / "datasets" / "rehead_extended"
 OUT_CSV = OUT_ROOT / "metadata_new_fp.csv"
 
-# Partie B : augmentations synthétiques (train uniquement, pas de val)
+# Synthetic augmentations (train only, no val)
 REHEAD_V1_ROOT = (_cfg.CROSS_DOMAIN_ROOT / "datasets/rehead")
 AUGMENTED_DIR = OUT_ROOT / "train" / "false_positive_augmented"
-AUGMENTATIONS_PER_SOURCE = 2  # 495 sources x2 = 990 -> pool total train x3.0
+AUGMENTATIONS_PER_SOURCE = 2  # 495 sources x2 = 990 -> total train pool x3.0
 AUG_SEED = 42
 
 CONF_LOW = 0.05
-CONF_HIGH_ALREADY_COVERED = 0.10  # seuil utilisé par v1 (generate_rehead_dataset.py)
+CONF_HIGH_ALREADY_COVERED = 0.10  # threshold used by v1 (generate_rehead_dataset.py)
 IOU_LABEL_THRESHOLD = 0.5
 PAD_FRAC = 0.20
 BATCH_SIZE = 32
@@ -102,11 +102,11 @@ def load_categories():
 
 
 def augment_false_positives():
-    """Partie B : génère AUGMENTATIONS_PER_SOURCE copies augmentées par crop
-    false_positive du pool train combiné (v1 + nouveaux extraits ci-dessus),
-    dans datasets/rehead_extended/train/false_positive_augmented/. Val n'est
-    volontairement pas augmenté (métriques d'évaluation doivent rester sur
-    données réelles non synthétiques)."""
+    """Generate AUGMENTATIONS_PER_SOURCE augmented copies of each
+    false_positive crop in the combined train pool (v1 + new crops above),
+    in datasets/rehead_extended/train/false_positive_augmented/. Val is
+    deliberately not augmented (evaluation metrics must stay on real,
+    non-synthetic data)."""
     random.seed(AUG_SEED)
     AUGMENTED_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -185,7 +185,7 @@ def main():
                     conf = float(box.conf.item())
                     if conf >= CONF_HIGH_ALREADY_COVERED:
                         counts[split]["skipped_already_covered"] += 1
-                        continue  # déjà dans le dataset v1
+                        continue  # already in the v1 dataset
 
                     cls_id = int(box.cls.item())
                     xyxy = tuple(box.xyxy[0].tolist())
@@ -193,7 +193,7 @@ def main():
 
                     if gt_iou > IOU_LABEL_THRESHOLD:
                         counts[split]["skipped_true_gun"] += 1
-                        continue  # true_gun déjà abondant côté v1, pas dupliqué
+                        continue  # true_gun already plentiful in v1, not duplicated
 
                     if pil_img is None:
                         pil_img = Image.open(img_path).convert("RGB")

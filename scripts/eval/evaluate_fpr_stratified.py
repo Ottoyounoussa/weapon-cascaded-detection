@@ -1,17 +1,17 @@
-"""FP-R évaluation stratifiée du baseline YOLOv8s targeted sur le split test.
+"""Stratified FP-R evaluation of the targeted YOLOv8s baseline on the test split.
 
-Pour chaque frame du split test (2358 images), on utilise la catégorie déjà
-calculée dans datasets/processed_targeted/selection_manifest.csv
-(confusion_pure / confusion_sans_arme / armes_propres / background_pur) et
-on compte les faux positifs du modèle fine-tuné à 3 seuils de confiance.
+For each frame of the test split (2358 images), we use the category already
+computed in datasets/processed_targeted/selection_manifest.csv
+(confusion_pure / confusion_sans_arme / armes_propres / background_pur) and
+count the false positives of the fine-tuned model at 3 confidence thresholds.
 
-Règles de comptage FP (par frame) :
-- confusion_sans_arme / background_pur : aucune arme GT attendue -> toute
-  détection du modèle est un FP.
-- confusion_pure / armes_propres : arme(s) GT présente(s) -> une détection
-  est un FP si elle ne matche aucune bbox GT de même classe avec IoU >= 0.5
-  (appariement glouton par confiance décroissante, un GT ne peut être
-  apparié qu'une fois).
+FP counting rules (per frame):
+- confusion_sans_arme / background_pur: no GT weapon expected -> every
+  detection from the model is an FP.
+- confusion_pure / armes_propres: GT weapon(s) present -> a detection
+  is an FP if it matches no GT bbox of the same class with IoU >= 0.5
+  (greedy matching by decreasing confidence; a GT box can only be
+  matched once).
 """
 import sys as _sys
 from pathlib import Path as _Path

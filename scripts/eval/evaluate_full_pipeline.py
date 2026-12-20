@@ -1,26 +1,26 @@
-"""Évaluation du pipeline complet (baseline YOLOv8s + classifier de
-re-vérification v2) sur le split test du dataset ciblé, en comparaison avec
-le baseline seul (déjà évalué dans experiments/BASELINE_TARGETED_FPR_REPORT.md
-du côté weapon-video-temporal).
+"""Evaluation of the full pipeline (YOLOv8s baseline + v2 verification
+classifier) on the test split of the targeted dataset, compared with the
+baseline alone (already evaluated in experiments/BASELINE_TARGETED_FPR_REPORT.md
+on the weapon-video-temporal side).
 
-Méthodologie :
-- Le baseline est inféré une seule fois à conf=0.05 (le seuil le plus bas des
-  3 requis pour l'analyse stratifiée @0.25/@0.10/@0.05) : conf=0.10 seul
-  empêcherait de calculer la ligne "@0.05" demandée en Partie B, donc on
-  infère large puis on filtre par seuil en post-traitement pour les 3 lignes,
-  exactement comme dans evaluate_fpr_stratified.py (méthodologie identique
-  pour rester comparable).
-- Chaque détection (quel que soit son seuil final) est passée au classifier
-  v2 (crop + padding 20%, seuil de décision 0.50 sur P(false_positive), le
-  seuil optimal identifié en Étape 2bis). Une détection est retenue par le
-  pipeline si le classifier prédit true_gun.
-- FP-R stratifié : réutilise la logique de evaluate_fpr_stratified.py (IoU
-  >= 0.5, même classe, appariement glouton par confiance décroissante).
-- mAP50 / mAP50-95 : calculées manuellement via ultralytics.utils.metrics
-  (box_iou + ap_per_class), sur 10 seuils IoU (0.50:0.05:0.95) pour rester
-  cohérent avec la méthodologie mAP standard COCO/Ultralytics, appliquée à
-  l'ensemble de prédictions du baseline (non filtré) vs du pipeline (filtré
-  par le classifier).
+Methodology:
+- The baseline is run once at conf=0.05 (the lowest of the 3 thresholds
+  required for the stratified analysis @0.25/@0.10/@0.05): conf=0.10 alone
+  would make it impossible to compute the "@0.05" row, so we run inference
+  with a low threshold and then filter by threshold in post-processing for
+  the 3 rows, exactly as in evaluate_fpr_stratified.py (identical
+  methodology, to keep results comparable).
+- Every detection (whatever its final threshold) is passed to the v2
+  classifier (crop + 20% padding, decision threshold 0.50 on
+  P(false_positive), the previously identified optimal threshold). A
+  detection is kept by the pipeline if the classifier predicts true_gun.
+- Stratified FP-R: reuses the logic of evaluate_fpr_stratified.py (IoU
+  >= 0.5, same class, greedy matching by decreasing confidence).
+- mAP50 / mAP50-95: computed manually via ultralytics.utils.metrics
+  (box_iou + ap_per_class), over 10 IoU thresholds (0.50:0.05:0.95) to stay
+  consistent with the standard COCO/Ultralytics mAP methodology, applied to
+  the set of baseline predictions (unfiltered) vs pipeline predictions
+  (filtered by the classifier).
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -52,10 +52,10 @@ OUT_DIR = VIDEO_TEMPORAL_ROOT / "experiments"
 OUT_PER_FRAME_CSV = OUT_DIR / "full_pipeline_per_frame.csv"
 OUT_SUMMARY_JSON = OUT_DIR / "full_pipeline_summary.json"
 
-CONF_INFERENCE = 0.05  # seuil bas d'inférence baseline, filtré ensuite par seuil
+CONF_INFERENCE = 0.05  # low baseline inference threshold, then filtered per threshold
 THRESHOLDS = [0.25, 0.10, 0.05]
 IOU_MATCH = 0.5
-CLASSIFIER_DECISION_THRESHOLD = 0.50  # P(false_positive) >= 0.50 -> filtré
+CLASSIFIER_DECISION_THRESHOLD = 0.50  # P(false_positive) >= 0.50 -> filtered
 PAD_FRAC = 0.20
 BATCH_SIZE = 32
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"

@@ -1,7 +1,7 @@
-"""Baseline YOLOv8s vanilla sur dataset ciblé (frames avec objets confusables).
+"""Vanilla YOLOv8s baseline on the targeted dataset (frames with confusable objects).
 
-Ce baseline sert de référence pour évaluer le framework de re-vérification (Phase future).
-Frame-par-frame, aucune modification architecture.
+This baseline serves as the reference for evaluating the verification framework.
+Frame-by-frame, no architectural modification.
 """
 
 import sys as _sys
@@ -18,17 +18,17 @@ from ultralytics import YOLO
 
 
 def main():
-    # Chemins absolus : l'environnement conda partagé "yolovit" a un
-    # settings.json Ultralytics global (~/.config/Ultralytics/settings.json)
-    # dont le runs_dir pointe vers un AUTRE projet (pollué par une session
-    # tierce). Avec des chemins relatifs, project="experiments" se retrouve
-    # imbriqué sous ce runs_dir étranger au lieu du cwd de ce projet. Des
-    # chemins absolus contournent ce problème sans toucher au fichier de
-    # settings global partagé (qui pourrait être utilisé par d'autres
-    # sessions en parallèle).
+    # Absolute paths: a shared conda environment has a global
+    # Ultralytics settings.json (~/.config/Ultralytics/settings.json)
+    # whose runs_dir points to ANOTHER project (modified by a different
+    # session). With relative paths, project="experiments" ends up
+    # nested under that foreign runs_dir instead of this project's cwd.
+    # Absolute paths work around the issue without touching the shared
+    # global settings file (which may be used by other sessions
+    # running in parallel).
     project_root = _cfg.VIDEO_TEMPORAL_ROOT
 
-    model = YOLO(str(_cfg.COCO_YOLOV8S_WEIGHTS))  # Pré-entraîné COCO comme point de départ
+    model = YOLO(str(_cfg.COCO_YOLOV8S_WEIGHTS))  # COCO-pretrained weights as starting point
 
     results = model.train(
         data=str(_cfg.REPO_ROOT / "configs" / "data_targeted.yaml"),

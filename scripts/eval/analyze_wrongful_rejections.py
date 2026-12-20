@@ -1,11 +1,11 @@
-"""Quantifie les vrais positifs (TP) du baseline rejetes a tort par le
-classifier de re-verification Model B, sur le test set complet (2358
-frames), config CONFIG-A (baseline conf>=0.25 + classifier @ 0.50, la
-configuration retenue, cf. PIPELINE_FINAL_DECISION.md).
+"""Quantifies the baseline true positives (TP) wrongly rejected by the
+Model B verification classifier, on the full test set (2358
+frames), config CONFIG-A (baseline conf>=0.25 + classifier @ 0.50, the
+selected configuration, see PIPELINE_FINAL_DECISION.md).
 
-Reutilise experiments/pipeline_raw_cache.json (baseline conf=0.05 floor +
-probabilites classifier Model B deja calculees, crops 20% padding) :
-aucune nouvelle inference GPU, aucun retrain.
+Reuses experiments/pipeline_raw_cache.json (baseline conf=0.05 floor +
+precomputed Model B classifier probabilities, crops with 20% padding):
+no new GPU inference, no retraining.
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -39,9 +39,9 @@ def iou(a, b):
 
 
 def match_tp_fp(dets, gt_boxes):
-    """Appariement glouton par confiance decroissante (IoU>=0.5, meme
-    classe). Retourne une liste [(cls,box,conf,pfp,is_tp,gt_iou), ...]
-    alignee sur dets (ordre d'entree preserve)."""
+    """Greedy matching by decreasing confidence (IoU>=0.5, same
+    class). Returns a list [(cls,box,conf,pfp,is_tp,gt_iou), ...]
+    aligned with dets (input order preserved)."""
     order = sorted(range(len(dets)), key=lambda i: -dets[i][2])
     used_gt = [False] * len(gt_boxes)
     result = [None] * len(dets)
@@ -70,8 +70,8 @@ def conf_bin(c):
 
 
 def score_bin(pfp):
-    """pfp = P(false_positive) ; classifier score (true_firearm) = 1-pfp.
-    Bins demandes sur le score classifier (true_firearm)."""
+    """pfp = P(false_positive); classifier score (true_firearm) = 1-pfp.
+    Bins are defined on the classifier score (true_firearm)."""
     score = 1 - pfp
     if score < 0.10:
         return "0.00-0.10"

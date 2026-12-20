@@ -1,11 +1,11 @@
-"""Selection purement automatique de 6 cas illustrant les points forts du
-classifier de re-verification (config CONFIG-A : baseline conf>=0.25 +
-classifier Model B @ 0.50), sur le test set complet.
+"""Fully automatic selection of 6 cases illustrating the strengths of the
+verification classifier (config CONFIG-A: baseline conf>=0.25 +
+Model B classifier @ 0.50), over the full test set.
 
-Reutilise experiments/pipeline_raw_cache.json (aucune nouvelle inference)
-et experiments/confusable_frames_inference.csv pour les objets COCO
-(deja identifies par un YOLOv8s COCO pre-entraine lors d'une etape
-anterieure du projet, reutilise plutot que reruns).
+Reuses experiments/pipeline_raw_cache.json (no new inference)
+and experiments/confusable_frames_inference.csv for the COCO objects
+(already found by a pretrained COCO YOLOv8s during an earlier
+stage of the project, reused rather than rerun).
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -54,7 +54,7 @@ def main():
                 continue
             classifier_score = 1 - pfp  # P(true_firearm)
 
-            # Categorie 1
+            # Category 1
             if cat == "confusion_sans_arme" and cf >= 0.60 and classifier_score <= 0.10:
                 score = cf * (1 - classifier_score)
                 cat1_candidates.append({
@@ -63,7 +63,7 @@ def main():
                     "score": score, "coco_objects": objects,
                 })
 
-            # Categorie 2
+            # Category 2
             if (cat == "confusion_sans_arme" and any(o in DOMINANT_OBJECTS for o in objects)
                     and 0.30 <= cf < 0.60 and classifier_score < 0.30):
                 score = cf * (1 - classifier_score)
@@ -73,7 +73,7 @@ def main():
                     "score": score, "coco_objects": objects,
                 })
 
-            # Categorie 3
+            # Category 3
             if (cat in ("background_pur", "confusion_sans_arme") and 0.25 <= cf < 0.50
                     and classifier_score < 0.20):
                 score = cf * (1 - classifier_score)

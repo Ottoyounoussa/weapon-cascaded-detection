@@ -1,16 +1,16 @@
-"""Test cross-domain du pipeline complet (baseline Ruiz-Santaquiteria +
-classifier de re-vérification Modèle B, seed=42, classifier retenu après
-figeage) sur AI Weapons (256 photos de répliques airsoft/jouet, jamais
-vues à l'entraînement ni du baseline ni du classifier). Aucune vraie arme
-n'est attendue dans ce dataset : toute détection du baseline est par
-construction un faux positif. Copie de test_pipeline_crossdomain.py
-(Étape 5, exécuté avec v2) avec uniquement le classifier changé, pour
-re-vérifier la généralisation cross-domain avec le classifier final.
+"""Cross-domain test of the full pipeline (Ruiz-Santaquiteria baseline +
+Model B verification classifier, seed=42, the classifier retained after
+freezing) on AI Weapons (256 photos of airsoft/toy replicas, never seen
+during training by either the baseline or the classifier). No real weapon
+is expected in this dataset: every baseline detection is by
+construction a false positive. Copy of test_pipeline_crossdomain.py
+(previously run with v2) with only the classifier changed, to check
+cross-domain generalization again with the final classifier.
 
-Méthodologie identique à evaluate_full_pipeline.py : inférence baseline à
-conf=0.05 (le seuil le plus bas requis pour les 3 lignes @0.25/@0.10/@0.05),
-filtrage par seuil en post-traitement, classification de chaque détection
-(crop + padding 20%, seuil de décision 0.50 sur P(false_positive)).
+Same methodology as evaluate_full_pipeline.py: baseline inference at
+conf=0.05 (the lowest threshold required for the 3 rows @0.25/@0.10/@0.05),
+threshold filtering in post-processing, classification of each detection
+(crop + 20% padding, decision threshold 0.50 on P(false_positive)).
 """
 import sys as _sys
 from pathlib import Path as _Path

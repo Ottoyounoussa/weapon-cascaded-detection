@@ -1,17 +1,17 @@
-"""Implemente et evalue CONFIG-A-CONSERVATIVE (regle asymetrique) sur le
-test set in-domain complet (2358 frames) :
+"""Implements and evaluates CONFIG-A-CONSERVATIVE (asymmetric rule) on the
+full in-domain test set (2358 frames):
 
-keep(d) = 1 si (baseline_conf(d) >= 0.75) OU (classifier_score(d) >= 0.50)
-keep(d) = 0 sinon
+keep(d) = 1 if (baseline_conf(d) >= 0.75) OR (classifier_score(d) >= 0.50)
+keep(d) = 0 otherwise
 
-ou classifier_score = P(true_firearm) = 1 - P(false_positive). Bypass du
-classifier pour toute detection a confidence baseline >= 0.75 (conserve
-toujours), sinon regle classifier standard (CONFIG-A).
+where classifier_score = P(true_firearm) = 1 - P(false_positive). The
+classifier is bypassed for any detection with baseline confidence >= 0.75
+(always kept); otherwise the standard classifier rule applies (CONFIG-A).
 
-Reutilise experiments/pipeline_raw_cache.json (baseline conf=0.05 floor +
-probas classifier Model B deja calculees) : aucune nouvelle inference GPU,
-aucun retrain. Reutilise aussi data/ci_metrics_config_a.json (CONFIG-A deja
-bootstrappe) pour la comparaison, sans le recalculer.
+Reuses experiments/pipeline_raw_cache.json (baseline conf=0.05 floor +
+Model B classifier probabilities already computed): no new GPU inference,
+no retraining. Also reuses data/ci_metrics_config_a.json (CONFIG-A already
+bootstrapped) for the comparison, without recomputing it.
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -34,7 +34,7 @@ N_BOOTSTRAP = 1000
 SEED = 42
 CATEGORIES = ["confusion_sans_arme", "confusion_pure", "armes_propres", "background_pur"]
 BYPASS_THRESHOLD = 0.75
-ENTRY_THRESHOLD = 0.25  # seuil d'entree CONFIG-A pour la branche non-bypass
+ENTRY_THRESHOLD = 0.25  # CONFIG-A entry threshold for the non-bypass branch
 CLASSIFIER_DECISION_THRESHOLD = 0.50
 IOU_THRESHOLDS_MAP = np.linspace(0.5, 0.95, 10)
 CLASS_NAMES = {0: "Handgun", 1: "Machine_Gun"}

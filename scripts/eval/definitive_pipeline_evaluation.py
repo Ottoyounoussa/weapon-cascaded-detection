@@ -1,13 +1,13 @@
-"""Evaluation definitive de CONFIG-A (baseline conf>=0.25 + classifier@0.50)
-et CONFIG-B (baseline conf>=0.10 + classifier@0.50) sur le test set complet
-(2358 frames), pour resoudre l'incoherence entre PIPELINE_MODEL_B_COMPARISON.md
-(CONFIG-A, 2.12%) et CONCURRENT_BASELINE_COMPARISON.md/CONFIDENCE_INTERVALS.md
-(CONFIG-B, 4.00-4.03%) sur confusion_sans_arme.
+"""Definitive evaluation of CONFIG-A (baseline conf>=0.25 + classifier@0.50)
+and CONFIG-B (baseline conf>=0.10 + classifier@0.50) on the full test set
+(2358 frames), to resolve the inconsistency between PIPELINE_MODEL_B_COMPARISON.md
+(CONFIG-A, 2.12%) and CONCURRENT_BASELINE_COMPARISON.md/CONFIDENCE_INTERVALS.md
+(CONFIG-B, 4.00-4.03%) on confusion_sans_arme.
 
-Reutilise experiments/pipeline_raw_cache.json (baseline Model B inference a
-conf=0.05 floor + probabilites classifier deja calculees par
-compare_thresholded_baseline.py) : aucune nouvelle inference GPU, aucun
-retrain, checkpoints deja utilises pour produire ce cache.
+Reuses experiments/pipeline_raw_cache.json (baseline Model B inference at
+conf=0.05 floor + classifier probabilities already computed by
+compare_thresholded_baseline.py): no new GPU inference, no
+retraining, same checkpoints as those used to produce this cache.
 """
 import sys as _sys
 from pathlib import Path as _Path
@@ -104,8 +104,8 @@ def compute_map(all_preds, all_targets):
 
 
 def evaluate_config(frames, entry_threshold):
-    """entry_threshold: seuil de confiance baseline applique EN PLUS du
-    classifier (definit CONFIG-A si 0.25, CONFIG-B si 0.10)."""
+    """entry_threshold: baseline confidence threshold applied IN ADDITION to
+    the classifier (defines CONFIG-A if 0.25, CONFIG-B if 0.10)."""
     def keep(det):
         c, b, cf, pfp = det
         return cf >= entry_threshold and pfp < CLASSIFIER_DECISION_THRESHOLD
@@ -152,7 +152,7 @@ def main():
 
     config_a = evaluate_config(frames, 0.25)
     config_b = evaluate_config(frames, 0.10)
-    config_c = evaluate_config(frames, 0.05)  # = plancher d'inference, aucun seuil supplementaire
+    config_c = evaluate_config(frames, 0.05)  # = inference floor, no additional threshold
 
     print("=== CONFIG-A (baseline>=0.25 + classifier@0.50) ===")
     print(json.dumps(config_a, indent=2))
@@ -161,7 +161,7 @@ def main():
     print("\n=== CONFIG-C (baseline>=0.05 plancher + classifier@0.50, = 'Model B seul') ===")
     print(json.dumps(config_c, indent=2))
 
-    # Cross-check : precision/recall coherence (recall = TP/(TP+FN), doit etre <= 1, >0)
+    # Cross-check: precision/recall consistency (recall = TP/(TP+FN), must be <= 1, >0)
     for name, cfg in [("CONFIG-A", config_a), ("CONFIG-B", config_b), ("CONFIG-C", config_c)]:
         assert 0 <= cfg["precision"] <= 1, f"{name} precision hors bornes"
         assert 0 <= cfg["recall"] <= 1, f"{name} recall hors bornes"
