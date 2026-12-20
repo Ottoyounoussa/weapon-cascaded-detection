@@ -1,0 +1,43 @@
+{
+  "epochs_run": 10,
+  "stopped_early_at": 10,
+  "class_weights": [
+    5.0,
+    1.0
+  ],
+  "train_counts": {
+    "true_gun": 1650,
+    "false_positive": 417
+  },
+  "val_counts": {
+    "true_gun": 1005,
+    "false_positive": 201
+  },
+  "best_epoch_macro_f1": 0.7104162267497631,
+  "best_val_accuracy": 0.8349917081260365,
+  "best_val_precision": {
+    "false_positive": 0.5046728971962616,
+    "true_gun": 0.90625
+  },
+  "best_val_recall": {
+    "false_positive": 0.5373134328358209,
+    "true_gun": 0.8945273631840795
+  },
+  "best_val_f1": {
+    "false_positive": 0.5204819277108433,
+    "true_gun": 0.900350525788683
+  },
+  "best_val_confusion_matrix": [
+    [
+      108,
+      93
+    ],
+    [
+      106,
+      899
+    ]
+  ],
+  "roc_auc_false_positive_detection": 0.8275686245389967,
+  "n_train": 2067,
+  "n_val": 1206
+}

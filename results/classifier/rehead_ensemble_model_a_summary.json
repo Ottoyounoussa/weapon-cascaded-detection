@@ -1,0 +1,32 @@
+{
+  "seed": 0,
+  "epochs_run": 6,
+  "stopped_early_at": 6,
+  "best_epoch_macro_f1": 0.7285853848160443,
+  "best_val_accuracy": 0.8540630182421227,
+  "best_val_precision": {
+    "false_positive": 0.5675675675675675,
+    "true_gun": 0.9059745347698335
+  },
+  "best_val_recall": {
+    "false_positive": 0.5223880597014925,
+    "true_gun": 0.9203980099502488
+  },
+  "best_val_f1": {
+    "false_positive": 0.5440414507772021,
+    "true_gun": 0.9131293188548865
+  },
+  "best_val_confusion_matrix": [
+    [
+      105,
+      96
+    ],
+    [
+      80,
+      925
+    ]
+  ],
+  "roc_auc_false_positive_detection": 0.8020643053389768,
+  "n_train": 1980,
+  "n_val": 1206
+}

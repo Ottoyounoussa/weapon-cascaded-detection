@@ -51,35 +51,56 @@ The fourth decimal of mAP can change slightly between Ultralytics versions; a re
 
 ## 3. Verification classifier (stage 2)
 
-**The training script of the classifier was lost.** The values below were recovered from the
-archived training report (`docs/COMPARISON_ENSEMBLE.md`), the training summaries
-(`results/classifier/`) and an inspection of the checkpoints. The confidence column says how
-firmly each value is established.
+All values below are read directly from the original training scripts
+`scripts/train/train_rehead_ensemble.py` (Models A, B, C) and
+`scripts/train/train_rehead_classifier_v2.py` (variant v2), released in this repository, and
+cross-checked against the training summaries (`results/classifier/`) and the checkpoints.
 
 | Setting | Value | Evidence | Confidence |
 |---|---|---|---|
 | Backbone | ResNet18, ImageNet initialisation, all layers fine-tuned | checkpoint (`state_dict`, 122 tensors) | High |
 | Head | `Dropout(0.5)` + `Linear(512, 2)` | checkpoint keys `fc.1.*` | High |
 | Classes | index 0 = `false_positive`, index 1 = `true_gun` | evaluation code | High |
-| Loss | cross-entropy with class weights [5.0, 1.0] (false_positive, true_gun) | classifier reports | High |
+| Loss | cross-entropy with class weights [5.0, 1.0] (false_positive, true_gun) | training scripts (`CLASS_WEIGHTS`) | High |
 | Input | crop with 20 % context padding, 224 × 224, ImageNet normalisation | evaluation code | High |
 | Training pool | `data/classifier/metadata_balanced.csv`: 1,980 train crops (330 FP + 1,650 TP) and 1,206 val crops (201 FP + 1,005 TP) | `results/classifier/rehead_ensemble_model_b_summary.json` (`n_train = 1980`); exact rebuild by `verification/reproduce_balanced_pool.py` | High |
 | Balancing | all FP crops kept; TP crops subsampled to 5 × FP per split with `DataFrame.sample(random_state=42)` | exact rebuild | High |
-| Batch size | 32 | BatchNorm `num_batches_tracked` = 248 = 4 epochs × ⌈1,980 / 32⌉ (and 434 = 7 × 62 for v2) | High |
-| Optimizer / lr | Adam-family, lr ≈ 1e-4 | per-step weight displacement ≈ 1e-4 across layers | Medium |
-| Weight decay | 1e-3 | classifier reports | High |
-| Augmentation | ColorJitter, RandomAffine, RandomErasing (parameters not recorded) | classifier reports | High (presence) |
-| Horizontal flip, LR schedule | not recorded | — | Unknown |
-| Early stopping / selection | patience 5 on validation loss; checkpoint with best validation macro-F1 | summaries and history | High |
-| Seed / epochs (Model B) | 42; 6 epochs run, best at epoch 4 | `rehead_ensemble_model_b_summary.json` | High |
+| Batch size | 32 | training scripts; BatchNorm `num_batches_tracked` = 248 = 4 epochs × ⌈1,980 / 32⌉ (and 434 = 7 × 62 for v2) | High |
+| Optimizer / lr | AdamW, lr 1e-4 | `train_rehead_ensemble.py`, `train_rehead_classifier_v2.py` | High |
+| Weight decay | 1e-3 (AdamW, decoupled) | training scripts | High |
+| LR schedule | cosine annealing (`CosineAnnealingLR`, stepped once per epoch) over 25 epochs (T_max = 25); 20 for v2 | `train_rehead_ensemble.py`, `train_rehead_classifier_v2.py`; the lr logged in `rehead_classifier_v2_metrics.json` matches 1e-4 · ½(1 + cos(π t / 20)) | High |
+| Augmentation | RandomHorizontalFlip (p = 0.5), ColorJitter (0.3 / 0.3 / 0.2), RandomAffine (±10°, translation 10 %), RandomErasing (p = 0.3); validation: resize + normalisation only | training scripts | High |
+| Seed (Model B) | 42 (`random`, NumPy, PyTorch, CUDA and the DataLoader generator) | `train_rehead_ensemble.py` | High |
+| Seed (v2) | not fixed; cuDNN determinism not enabled in either script, so re-training is not bit-reproducible | `train_rehead_classifier_v2.py` | High |
+| Early stopping / selection | patience 5 on validation loss (min. improvement 1e-4); checkpoint with highest validation macro-F1 | training scripts | High |
+| Epochs scheduled / run (Model B) | 25 scheduled; 6 run (early stopping), best at epoch 4 | script + `rehead_ensemble_model_b_summary.json` | High |
+| Epochs scheduled / run (v2) | 20 scheduled; 8 run (early stopping), best at epoch 7 | script + `rehead_classifier_v2_summary.json` | High |
 
 **Ablation variants.** The classifier variants compared in the reports differ in pool and weighting.
-v1 used inverted class weights (5.0 on `true_gun`), no dropout, weight decay 1e-4, lighter
-augmentation and 30 epochs without early stopping. v2 introduced the setting above. v3 adds the
-`rehead_extended` crops. **v4 and v5 add 87 false-positive crops cut from 59 AI Weapons images**
+v1 (`train_rehead_classifier.py`) used the same class weights [5.0, 1.0] (5.0 on `false_positive`),
+no dropout, weight decay 1e-4, lighter augmentation (horizontal flip and ColorJitter 0.2 / 0.2 only)
+and cosine annealing over 30 epochs without early stopping. v2 introduced the setting above. v3 adds
+the `rehead_extended` crops (full true-firearm pool, class weights [4.15, 1.0]). v4 recomputes the
+false-positive class weight as the true_gun / false_positive ratio of its training pool; v5 restores
+the fixed weights [5.0, 1.0]. **v4 and v5 add 87 false-positive crops cut from 59 AI Weapons images**
 (`data/classifier/rehead_v4_metadata_ai_weapons_fp.csv`), so these two variants are not
 cross-domain clean. Model B and v2, which are the variants used for every reported cross-domain
 number, never saw AI Weapons images.
+
+#### Script availability
+
+All classifier training scripts are included in this repository under `scripts/train/`:
+- `train_rehead_ensemble.py` — trained Models A, B and C (seeds 0, 42, 123)
+- `train_rehead_classifier_v2.py` — trained variant v2 (no seed fixed)
+- `train_rehead_classifier.py` (v1) and `train_rehead_classifier_v{3,4,5}.py` — the other ablation variants
+
+In the original runs one epoch took roughly one minute on a single RTX 3050 Ti Laptop GPU
+(estimated from file timestamps); Model B stopped after 6 epochs. Bit-for-bit reproduction of the
+released Model B checkpoint would require cuDNN determinism, which the original script does not set;
+the released checkpoint is therefore the reference for every evaluation number in the paper. As a
+check, evaluating the released Model B checkpoint with the dataset and `evaluate()` code of
+`train_rehead_ensemble.py` reproduces its validation confusion matrix [[123, 78], [144, 861]]
+(macro-F1 0.7057) exactly.
 
 ## 4. Pipeline and evaluation
 
