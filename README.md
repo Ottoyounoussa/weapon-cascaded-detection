@@ -57,7 +57,7 @@ verification/          independent checks (video-disjoint splits, balanced crop 
 verification/logs/     result logs of the verification scripts (e.g., verify_video_split.log ending with "ALL ASSERTIONS PASSED")
 data/                  split definition, targeted-subset manifest, classifier crop metadata, AI Weapons manifest (relative paths)
 results/               reference outputs: statistics, per-frame/per-image results, raw inference caches, detector training log, classifier summaries
-docs/                  archived training report of the final classifier (Model B, ensemble comparison)
+docs/                  archived training report of the final classifier (Model B, ensemble comparison) and the crop-dataset generation report (REHEAD_DATASET_REPORT.md)
 figures/               Fig. 1 pipeline diagram, Fig. 2 classifier ablation, Fig. 3 stratified FPR,
                        Fig. 4 cross-domain FPR, Fig. 5 Pareto trade-off, Fig. 6 qualitative examples
 ```
