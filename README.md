@@ -54,6 +54,7 @@ scripts/eval/          stratified FPR, full pipeline, CONFIG-A/B/C, conservative
                        classifier threshold sweep and ensemble evaluation
 scripts/figures/       Pareto/trade-off figure, qualitative figure (selection + rendering)
 verification/          independent checks (video-disjoint splits, balanced crop pool, cross-domain counts, classifier fit)
+verification/logs/     result logs of the verification scripts (e.g., verify_video_split.log ending with "ALL ASSERTIONS PASSED")
 data/                  split definition, targeted-subset manifest, classifier crop metadata, AI Weapons manifest (relative paths)
 results/               reference outputs: statistics, per-frame/per-image results, raw inference caches, detector training log, classifier summaries
 docs/                  archived training report of the final classifier (Model B, ensemble comparison)
