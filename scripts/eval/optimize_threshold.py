@@ -158,10 +158,10 @@ def main():
     OUT_JSON.write_text(json.dumps(result, indent=2))
     print(f"\nSaved optimal threshold analysis to {OUT_JSON}")
 
-    print("\n=== Seuil optimal (macro F1) ===")
+    print("\n=== Optimal threshold (macro F1) ===")
     print(json.dumps(best_macro_f1_entry, indent=2))
-    print("\n=== Seuil optimal (recall FP, precision FP > 0.6) ===")
-    print(json.dumps(best_recall_fp_entry, indent=2) if best_recall_fp_entry else "Aucun seuil ne satisfait precision_FP > 0.6")
+    print("\n=== Optimal threshold (FP recall, FP precision > 0.6) ===")
+    print(json.dumps(best_recall_fp_entry, indent=2) if best_recall_fp_entry else "No threshold satisfies precision_FP > 0.6")
 
     # Plot
     fig, ax = plt.subplots(figsize=(7, 5))
@@ -170,9 +170,9 @@ def main():
     ax.plot(thr_x, [s["precision"][0] for s in sweep], label="precision false_positive", marker="s")
     ax.plot(thr_x, [s["recall"][0] for s in sweep], label="recall false_positive", marker="^")
     ax.axhline(MIN_PRECISION_FP, color="gray", linestyle="--", linewidth=1, label=f"precision_FP = {MIN_PRECISION_FP}")
-    ax.set_xlabel("Seuil de décision (P(false_positive) >= seuil)")
+    ax.set_xlabel("Decision threshold (P(false_positive) >= threshold)")
     ax.set_ylabel("Score")
-    ax.set_title("v2 : balayage du seuil de décision (val)")
+    ax.set_title("v2: decision threshold sweep (val)")
     ax.legend()
     fig.tight_layout()
     fig.savefig(OUT_PLOT, dpi=150)

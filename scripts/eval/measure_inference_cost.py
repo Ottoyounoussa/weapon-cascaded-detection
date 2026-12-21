@@ -135,9 +135,9 @@ def main():
         print(f"CPU measurement failed: {e}")
 
     rows = ["device,config,mean_time_s,fps"]
-    lines = ["# Cout d'inference : baseline seul vs pipeline complet\n"]
-    lines.append(f"Mesure sur {len(img_paths)} frames du test set, conf inference=0.10, padding crop=20%.\n")
-    lines.append("| Config | Temps/frame (GPU) | FPS GPU | Temps/frame (CPU) | FPS CPU |")
+    lines = ["# Inference cost: baseline alone vs full pipeline\n"]
+    lines.append(f"Measured on {len(img_paths)} test-set frames, inference conf=0.10, crop padding=20%.\n")
+    lines.append("| Config | Time/frame (GPU) | FPS GPU | Time/frame (CPU) | FPS CPU |")
     lines.append("|---|---|---|---|---|")
 
     for cfg_name, key_baseline, key_pipeline in [("Baseline seul", "baseline_mean_s", None), ("Pipeline (Baseline + Model B)", None, "pipeline_mean_s")]:
@@ -162,13 +162,13 @@ def main():
 
     if "gpu" in results and "error" not in results["gpu"]:
         overhead_pct = (results["gpu"]["pipeline_mean_s"] - results["gpu"]["baseline_mean_s"]) / results["gpu"]["baseline_mean_s"] * 100
-        lines.append(f"\nOverhead relatif du classifier (GPU) : +{overhead_pct:.1f}% de temps par frame vs baseline seul.")
-        lines.append(f"\nNombre moyen de crops par frame (test set, conf=0.10) : {results['gpu']['mean_crops_per_frame']:.3f} ({results['gpu']['total_crops']} crops / {results['gpu']['n_frames']} frames).")
-        lines.append(f"\nTemps classifier par crop (GPU) : {results['gpu']['classifier_mean_s_per_crop']*1000:.3f} ms.")
+        lines.append(f"\nRelative classifier overhead (GPU): +{overhead_pct:.1f}% time per frame vs baseline alone.")
+        lines.append(f"\nMean number of crops per frame (test set, conf=0.10): {results['gpu']['mean_crops_per_frame']:.3f} ({results['gpu']['total_crops']} crops / {results['gpu']['n_frames']} frames).")
+        lines.append(f"\nClassifier time per crop (GPU): {results['gpu']['classifier_mean_s_per_crop']*1000:.3f} ms.")
 
     if "cpu" in results and "error" not in results["cpu"]:
         overhead_pct_cpu = (results["cpu"]["pipeline_mean_s"] - results["cpu"]["baseline_mean_s"]) / results["cpu"]["baseline_mean_s"] * 100
-        lines.append(f"\nOverhead relatif du classifier (CPU) : +{overhead_pct_cpu:.1f}% de temps par frame vs baseline seul.")
+        lines.append(f"\nRelative classifier overhead (CPU): +{overhead_pct_cpu:.1f}% time per frame vs baseline alone.")
 
     OUT_MD.write_text("\n".join(lines))
     OUT_CSV.write_text("\n".join(rows))

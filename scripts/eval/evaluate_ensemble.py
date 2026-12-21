@@ -129,7 +129,7 @@ def main():
         votes.append(1 if sum(model_votes) >= 2 else 0)
     results["ensemble"]["majority_vote"] = metrics_from_preds(labels, votes)
     print(
-        f"Vote majoritaire: recall_FP={results['ensemble']['majority_vote']['recall'][0]:.4f} "
+        f"Majority vote: recall_FP={results['ensemble']['majority_vote']['recall'][0]:.4f} "
         f"precision_FP={results['ensemble']['majority_vote']['precision'][0]:.4f} "
         f"macro_f1={results['ensemble']['majority_vote']['macro_f1']:.4f}"
     )
@@ -141,7 +141,7 @@ def main():
         avg_preds.append(0 if avg_prob_fp >= 0.5 else 1)
     results["ensemble"]["weighted_average"] = metrics_from_preds(labels, avg_preds)
     print(
-        f"Moyenne pondérée: recall_FP={results['ensemble']['weighted_average']['recall'][0]:.4f} "
+        f"Weighted average: recall_FP={results['ensemble']['weighted_average']['recall'][0]:.4f} "
         f"precision_FP={results['ensemble']['weighted_average']['precision'][0]:.4f} "
         f"macro_f1={results['ensemble']['weighted_average']['macro_f1']:.4f}"
     )

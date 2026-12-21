@@ -247,15 +247,15 @@ def main():
     OUT_JSON.write_text(json.dumps(all_results, indent=2))
     print(f"JSON: {OUT_JSON}")
 
-    lines = ["# Intervalles de confiance a 95% - CONFIG-A (bootstrap, 1000 echantillons)\n"]
-    lines.append(f"Configuration : baseline conf>=0.25 ET classifier Model B (seuil de decision 0.50). "
-                 f"Remplace CONFIDENCE_INTERVALS.md, calcule par erreur avec CONFIG-B (baseline>=0.10). "
-                 f"Methode : bootstrap avec remplacement, {N_BOOTSTRAP} echantillons, seed={SEED}. "
-                 "Significativite : une difference baseline vs pipeline est consideree statistiquement "
-                 "significative a 95% si les IC95% ne se chevauchent PAS.\n")
+    lines = ["# 95% confidence intervals - CONFIG-A (bootstrap, 1000 resamples)\n"]
+    lines.append(f"Configuration: baseline conf>=0.25 AND classifier Model B (decision threshold 0.50). "
+                 f"Replaces CONFIDENCE_INTERVALS.md, which was computed by mistake with CONFIG-B (baseline>=0.10). "
+                 f"Method: bootstrap with replacement, {N_BOOTSTRAP} resamples, seed={SEED}. "
+                 "Significance: a baseline vs pipeline difference is considered statistically "
+                 "significant at 95% if the 95% CIs do NOT overlap.\n")
 
-    lines.append("## FP-R par categorie @0.25, in-domain (test set, 2358 frames)\n")
-    lines.append("| Categorie | Baseline (moyenne, IC95%) | Pipeline CONFIG-A (moyenne, IC95%) | Difference significative ? |")
+    lines.append("## FP-R by category @0.25, in-domain (test set, 2358 frames)\n")
+    lines.append("| Category | Baseline (mean, 95% CI) | Pipeline CONFIG-A (mean, 95% CI) | Significant difference? |")
     lines.append("|---|---|---|---|")
     for cat in CATEGORIES:
         b = baseline_id["fpr_by_category"][cat]["0.25"]
@@ -264,11 +264,11 @@ def main():
         lines.append(
             f"| {cat} | {b['mean']*100:.2f}% [{b['ci95_low']*100:.2f}%, {b['ci95_high']*100:.2f}%] "
             f"| {p['mean']*100:.2f}% [{p['ci95_low']*100:.2f}%, {p['ci95_high']*100:.2f}%] "
-            f"| {'**Oui**' if sig else 'Non'} |"
+            f"| {'**Yes**' if sig else 'No'} |"
         )
 
-    lines.append("\n## FP-R par categorie, tous seuils (@0.25/@0.10/@0.05), pipeline CONFIG-A seul\n")
-    lines.append("| Categorie | @0.25 | @0.10 | @0.05 |")
+    lines.append("\n## FP-R by category, all thresholds (@0.25/@0.10/@0.05), pipeline CONFIG-A only\n")
+    lines.append("| Category | @0.25 | @0.10 | @0.05 |")
     lines.append("|---|---|---|---|")
     for cat in CATEGORIES:
         row = [cat]
@@ -277,8 +277,8 @@ def main():
             row.append(f"{d['mean']*100:.2f}% [{d['ci95_low']*100:.2f}%, {d['ci95_high']*100:.2f}%]")
         lines.append("| " + " | ".join(row) + " |")
 
-    lines.append("\n## Metriques globales, in-domain\n")
-    lines.append("| Metrique | Baseline (moyenne, IC95%) | Pipeline CONFIG-A (moyenne, IC95%) | Difference significative ? |")
+    lines.append("\n## Global metrics, in-domain\n")
+    lines.append("| Metric | Baseline (mean, 95% CI) | Pipeline CONFIG-A (mean, 95% CI) | Significant difference? |")
     lines.append("|---|---|---|---|")
     for name, label in [("map50", "mAP50"), ("map5095", "mAP50-95"), ("precision", "Precision"), ("recall", "Recall")]:
         b = baseline_id["global"][name]
@@ -286,10 +286,10 @@ def main():
         sig = not overlap(b["ci95_low"], b["ci95_high"], p["ci95_low"], p["ci95_high"])
         lines.append(f"| {label} | {b['mean']:.4f} [{b['ci95_low']:.4f}, {b['ci95_high']:.4f}] "
                       f"| {p['mean']:.4f} [{p['ci95_low']:.4f}, {p['ci95_high']:.4f}] "
-                      f"| {'**Oui**' if sig else 'Non'} |")
+                      f"| {'**Yes**' if sig else 'No'} |")
 
     lines.append("\n## Cross-domain (AI Weapons, 256 images), baseline vs pipeline CONFIG-A\n")
-    lines.append("| Seuil | Baseline (moyenne, IC95%) | Pipeline CONFIG-A (moyenne, IC95%) | Difference significative ? |")
+    lines.append("| Threshold | Baseline (mean, 95% CI) | Pipeline CONFIG-A (mean, 95% CI) | Significant difference? |")
     lines.append("|---|---|---|---|")
     for thr, label in [("0.25", "0.25"), ("0.1", "0.10"), ("0.05", "0.05")]:
         b = cross_domain["baseline"][thr]
@@ -297,9 +297,9 @@ def main():
         sig = not overlap(b["ci95_low"], b["ci95_high"], p["ci95_low"], p["ci95_high"])
         lines.append(f"| @{label} | {b['mean']*100:.2f}% [{b['ci95_low']*100:.2f}%, {b['ci95_high']*100:.2f}%] "
                       f"| {p['mean']*100:.2f}% [{p['ci95_low']*100:.2f}%, {p['ci95_high']*100:.2f}%] "
-                      f"| {'**Oui**' if sig else 'Non'} |")
+                      f"| {'**Yes**' if sig else 'No'} |")
 
-    lines.append("\n## Cross-domain, stratification Airsoft vs Toy Gun, pipeline CONFIG-A\n")
+    lines.append("\n## Cross-domain, Airsoft vs Toy Gun stratification, pipeline CONFIG-A\n")
     lines.append("| Type | @0.25 | @0.10 | @0.05 |")
     lines.append("|---|---|---|---|")
     for key, label in [("airsoft_pipeline", "Airsoft Gun"), ("toy_pipeline", "Toy Gun")]:
@@ -309,12 +309,12 @@ def main():
             row.append(f"{d['mean']*100:.2f}% [{d['ci95_low']*100:.2f}%, {d['ci95_high']*100:.2f}%]")
         lines.append("| " + " | ".join(row) + " |")
 
-    lines.append("\n## Note sur la significativite\n")
+    lines.append("\n## Note on significance\n")
     lines.append(
-        "Les tests de significativite ci-dessus sont bases sur le non-chevauchement des IC95%, "
-        "un critere conservateur (equivalent approximatif a un test a un seuil plus strict que 0.05 "
-        "pour deux echantillons independants). Une non-significativite ne signifie pas absence d'effet, "
-        "seulement que l'incertitude d'echantillonnage ne permet pas de l'affirmer avec ce critere."
+        "The significance tests above are based on non-overlap of the 95% CIs, "
+        "a conservative criterion (roughly equivalent to a test at a stricter level than 0.05 "
+        "for two independent samples). Non-significance does not mean absence of effect, "
+        "only that sampling uncertainty does not allow it to be asserted with this criterion."
     )
 
     OUT_MD.write_text("\n".join(lines))

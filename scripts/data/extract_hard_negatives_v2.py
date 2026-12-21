@@ -112,7 +112,7 @@ def augment_false_positives():
 
     sources = sorted((REHEAD_V1_ROOT / "train" / "false_positive").glob("*.jpg"))
     sources += sorted((OUT_ROOT / "train" / "false_positive").glob("*.jpg"))
-    print(f"\n[augment] {len(sources)} source false_positive crops (v1 + nouveaux) to augment")
+    print(f"\n[augment] {len(sources)} source false_positive crops (v1 + new) to augment")
 
     aug_tfm = transforms.Compose(
         [

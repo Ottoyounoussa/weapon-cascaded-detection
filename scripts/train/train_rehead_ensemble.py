@@ -224,8 +224,8 @@ def train_one_model(name: str, seed: int):
     ax.set_xticks([0, 1]); ax.set_yticks([0, 1])
     ax.set_xticklabels([CLASS_NAMES[0], CLASS_NAMES[1]])
     ax.set_yticklabels([CLASS_NAMES[0], CLASS_NAMES[1]])
-    ax.set_xlabel("Prédiction"); ax.set_ylabel("Vérité terrain")
-    ax.set_title(f"{name} (seed={seed}) - matrice de confusion (val)")
+    ax.set_xlabel("Predicted"); ax.set_ylabel("Ground truth")
+    ax.set_title(f"{name} (seed={seed}) - confusion matrix (val)")
     for i in range(2):
         for j in range(2):
             ax.text(j, i, str(cm[i][j]), ha="center", va="center", color="black")

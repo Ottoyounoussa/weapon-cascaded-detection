@@ -179,7 +179,7 @@ def main():
             ax.imshow(img)
             ax.set_title(f"{missed[idx]['predicted_class'][:2]} {missed[idx]['baseline_confidence']:.2f}",
                          fontsize=7)
-    fig.suptitle(f"Grille des {n_missed} FP ratés par Model B (val set, argmax 0.5)", fontsize=14)
+    fig.suptitle(f"Grid of the {n_missed} FP missed by Model B (val set, argmax 0.5)", fontsize=14)
     fig.tight_layout()
     fig.savefig(OUT_GRID, dpi=300, bbox_inches="tight")
     plt.close(fig)

@@ -154,7 +154,7 @@ def main():
 
     # Aggregate per category / threshold
     categories = ["confusion_sans_arme", "confusion_pure", "armes_propres", "background_pur"]
-    print("\n=== FP-R par catégorie ===")
+    print("\n=== FP-R by category ===")
     summary = {}
     for cat in categories:
         cat_records = [r for r in per_frame_records if r["category"] == cat]
@@ -182,7 +182,7 @@ def main():
             )
 
     # Confusable object breakdown @0.25
-    print("\n=== FP par objet COCO confusable @0.25 (frames confusion_*) ===")
+    print("\n=== FP by confusable COCO object @0.25 (confusion_* frames) ===")
     obj_fp = defaultdict(int)
     for r in per_frame_records:
         if r["category"] not in ("confusion_pure", "confusion_sans_arme"):
@@ -194,7 +194,7 @@ def main():
         print(f"  {name}: {fp}")
 
     # Overall mAP on the targeted test set (for the report header)
-    print("\n=== val() sur test set (mAP) ===")
+    print("\n=== val() on test set (mAP) ===")
     metrics = model.val(data=str(DATA_YAML), split="test", device=0, verbose=False)
     print(f"mAP50: {metrics.box.map50:.4f}  mAP50-95: {metrics.box.map:.4f}")
 

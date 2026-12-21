@@ -158,14 +158,14 @@ def main():
     print(json.dumps(config_a, indent=2))
     print("\n=== CONFIG-B (baseline>=0.10 + classifier@0.50) ===")
     print(json.dumps(config_b, indent=2))
-    print("\n=== CONFIG-C (baseline>=0.05 plancher + classifier@0.50, = 'Model B seul') ===")
+    print("\n=== CONFIG-C (baseline>=0.05 floor + classifier@0.50, = 'Model B seul' configuration) ===")
     print(json.dumps(config_c, indent=2))
 
     # Cross-check: precision/recall consistency (recall = TP/(TP+FN), must be <= 1, >0)
     for name, cfg in [("CONFIG-A", config_a), ("CONFIG-B", config_b), ("CONFIG-C", config_c)]:
-        assert 0 <= cfg["precision"] <= 1, f"{name} precision hors bornes"
-        assert 0 <= cfg["recall"] <= 1, f"{name} recall hors bornes"
-        assert cfg["n_detections"] > 0, f"{name} sans detections"
+        assert 0 <= cfg["precision"] <= 1, f"{name} precision out of bounds"
+        assert 0 <= cfg["recall"] <= 1, f"{name} recall out of bounds"
+        assert cfg["n_detections"] > 0, f"{name} has no detections"
     print("\nCross-checks passed (precision/recall in [0,1], detections > 0)")
 
     OUT_JSON.write_text(json.dumps({"CONFIG-A": config_a, "CONFIG-B": config_b, "CONFIG-C": config_c}, indent=2))

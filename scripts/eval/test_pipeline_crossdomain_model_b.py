@@ -165,7 +165,7 @@ def main():
         summary["global"][str(thr)] = {"baseline_fpr": b_fpr, "pipeline_fpr": p_fpr, "n": n_total}
         print(f"@{thr}: baseline={b_fpr:.4f} pipeline={p_fpr:.4f}")
 
-    print("\n=== FP-R par type de réplique ===")
+    print("\n=== FP-R by replica type ===")
     for ai_class in ["Airsoft Gun", "Toy Gun"]:
         class_records = [r for r in per_image_records if r["ai_weapons_class"] == ai_class]
         n = len(class_records)

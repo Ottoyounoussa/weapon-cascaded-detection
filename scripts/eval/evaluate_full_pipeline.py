@@ -281,7 +281,7 @@ def main():
         writer.writerows(per_frame_records)
     print(f"Per-frame results: {OUT_PER_FRAME_CSV}")
 
-    print("\n=== FP-R stratifié : baseline vs pipeline ===")
+    print("\n=== Stratified FP-R: baseline vs pipeline ===")
     summary = {"categories": {}, "map": {}}
     for cat in CATEGORIES:
         cat_records = [r for r in per_frame_records if r["category"] == cat]

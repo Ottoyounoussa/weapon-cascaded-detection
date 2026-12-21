@@ -179,7 +179,7 @@ def main():
         if len(success_selected) == 2:
             break
     if len(success_selected) < 2:
-        relaxations.append("SUCCESS: critere de diversite d'objet COCO relache (pas assez de candidats avec objets distincts)")
+        relaxations.append("SUCCESS: COCO object diversity criterion relaxed (not enough candidates with distinct objects)")
         for cand in success_candidates:
             if cand not in success_selected:
                 success_selected.append(cand)
@@ -187,7 +187,7 @@ def main():
             if len(success_selected) == 2:
                 break
     if len(success_selected) < 2:
-        relaxations.append(f"SUCCESS: seuils stricts relaches (seulement {len(success_candidates)} candidats pour 2 places)")
+        relaxations.append(f"SUCCESS: strict thresholds relaxed (only {len(success_candidates)} candidates for 2 slots)")
 
     # --- PRESERVED: 2 highest score, ideally 1 handgun + 1 machine_gun,
     # secondary tiebreaker on distinct video source (same principle as SUCCESS) ---
@@ -210,7 +210,7 @@ def main():
         if len(preserved_selected) == 2:
             break
     if len(preserved_selected) < 2 or len(seen_classes) < 2:
-        relaxations.append("PRESERVED: critere de diversite de classe (Handgun/Machine_Gun) et/ou de source video relache")
+        relaxations.append("PRESERVED: class (Handgun/Machine_Gun) and/or source-video diversity criterion relaxed")
         for cand in preserved_candidates:
             if cand not in preserved_selected:
                 preserved_selected.append(cand)
@@ -225,22 +225,22 @@ def main():
     miss_pick = next((c for c in miss_candidates if video_prefix(c["frame"]) not in used_video_prefixes), None)
     if miss_pick is None and miss_candidates:
         miss_pick = miss_candidates[0]
-        relaxations.append("FAILURE 3a (baseline miss) : source video deja utilisee ailleurs, reprise faute de mieux")
+        relaxations.append("FAILURE 3a (baseline miss): source video already used elsewhere, reused for lack of alternatives")
     if miss_pick:
         failure_selected.append(miss_pick)
         used_video_prefixes.add(video_prefix(miss_pick["frame"]))
     else:
-        relaxations.append("FAILURE 3a (baseline miss) : aucun candidat trouve avec les criteres definis")
+        relaxations.append("FAILURE 3a (baseline miss): no candidate found with the defined criteria")
 
     overreject_pick = next((c for c in overreject_candidates if video_prefix(c["frame"]) not in used_video_prefixes), None)
     if overreject_pick is None and overreject_candidates:
         overreject_pick = overreject_candidates[0]
-        relaxations.append("FAILURE 3b (classifier over-reject) : source video deja utilisee ailleurs, reprise faute de mieux")
+        relaxations.append("FAILURE 3b (classifier over-reject): source video already used elsewhere, reused for lack of alternatives")
     if overreject_pick:
         failure_selected.append(overreject_pick)
         used_video_prefixes.add(video_prefix(overreject_pick["frame"]))
     else:
-        relaxations.append("FAILURE 3b (classifier over-reject) : aucun candidat trouve avec les criteres definis")
+        relaxations.append("FAILURE 3b (classifier over-reject): no candidate found with the defined criteria")
 
     all_selected = {
         "SUCCESS_STRONG_FP": success_selected[:2],
@@ -254,7 +254,7 @@ def main():
             print(f"  {it['frame']} score={it.get('score', 'n/a')}")
 
     if relaxations:
-        print("\nRelaxations appliquees:")
+        print("\nRelaxations applied:")
         for r in relaxations:
             print(f"  - {r}")
 

@@ -1,0 +1,5 @@
+train false_positive: full pool   330 -> balanced   330  (identical to archived file)
+train true_firearm  : full pool  6170 -> balanced  1650  (identical to archived file)
+val   false_positive: full pool   201 -> balanced   201  (identical to archived file)
+val   true_firearm  : full pool  1263 -> balanced  1005  (identical to archived file)
+OK: metadata_balanced.csv is exactly reproduced (TP subsampled to 5:1, random_state=42).

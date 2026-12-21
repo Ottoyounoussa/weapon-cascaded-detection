@@ -1,0 +1,10 @@
+thr   system       count  point % boot mean %           CI95 %
+0.25  baseline    37/256    14.45       14.48   [10.16, 19.14]
+0.25  pipeline    17/256     6.64        6.71   [3.52, 9.77]
+      relative reduction (point estimates): -54.1%
+0.1   baseline    59/256    23.05       23.09   [18.36, 28.52]
+0.1   pipeline    25/256     9.77        9.81   [6.25, 13.67]
+      relative reduction (point estimates): -57.6%
+0.05  baseline    75/256    29.30       29.37   [23.83, 34.77]
+0.05  pipeline    34/256    13.28       13.33   [9.76, 17.58]
+      relative reduction (point estimates): -54.7%

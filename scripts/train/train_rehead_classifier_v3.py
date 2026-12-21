@@ -260,7 +260,7 @@ def main():
             if epochs_no_improve >= EARLY_STOP_PATIENCE:
                 stopped_early_at = epoch
                 print(
-                    f"  -> early stopping (val_loss sans amélioration depuis "
+                    f"  -> early stopping (no val_loss improvement for "
                     f"{EARLY_STOP_PATIENCE} epochs, best_val_loss={best_val_loss:.4f})"
                 )
                 break
@@ -274,9 +274,9 @@ def main():
     ax.set_yticks([0, 1])
     ax.set_xticklabels([CLASS_NAMES[0], CLASS_NAMES[1]])
     ax.set_yticklabels([CLASS_NAMES[0], CLASS_NAMES[1]])
-    ax.set_xlabel("Prédiction")
-    ax.set_ylabel("Vérité terrain")
-    ax.set_title("Matrice de confusion (best.pt, val, argmax 0.5)")
+    ax.set_xlabel("Predicted")
+    ax.set_ylabel("Ground truth")
+    ax.set_title("Confusion matrix (best.pt, val, argmax 0.5)")
     for i in range(2):
         for j in range(2):
             ax.text(j, i, str(cm[i][j]), ha="center", va="center", color="black")
@@ -303,9 +303,9 @@ def main():
     fig, ax = plt.subplots(figsize=(5, 4.5))
     ax.plot(fpr, tpr, label=f"AUC = {roc_auc:.3f}")
     ax.plot([0, 1], [0, 1], linestyle="--", color="gray")
-    ax.set_xlabel("Taux de faux positifs (sur la tâche binaire du classifier)")
-    ax.set_ylabel("Taux de vrais positifs")
-    ax.set_title("ROC - détection false_positive (best.pt, val)")
+    ax.set_xlabel("False positive rate (classifier binary task)")
+    ax.set_ylabel("True positive rate")
+    ax.set_title("ROC - false_positive detection (best.pt, val)")
     ax.legend()
     fig.tight_layout()
     fig.savefig(OUTPUT_DIR / "roc_curve.png", dpi=150)

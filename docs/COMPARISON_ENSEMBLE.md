@@ -1,86 +1,90 @@
-# Comparaison ensemble vs v2
+# Ensemble vs v2 comparison
+
+> Historical working note, written when the three-seed ensemble was evaluated. Its conclusion
+> ("keep v2") predates the final choice: the published pipeline uses **Model B** (seed 42) as the
+> verifier; see `REPRODUCIBILITY.md`. Script paths below are those of the original project; in this
+> repository they are `scripts/train/train_rehead_ensemble.py` and `scripts/eval/evaluate_ensemble.py`.
 
 ## Configuration
 
-3 modèles ResNet18 identiques à v2 (dataset `datasets/rehead/metadata_balanced.csv`
-inchangé, `class_weights` fixes [5.0, 1.0], régularisation/augmentation
-identiques), ne différant que par le seed (0/42/123, contrôlant
-initialisation des poids de la tête + ordre de mélange des batches).
-`scripts/train_rehead_ensemble.py` (entraînement des 3 modèles),
-`scripts/evaluate_ensemble.py` (vote majoritaire + moyenne pondérée).
+3 ResNet18 models identical to v2 (dataset `datasets/rehead/metadata_balanced.csv`
+unchanged, fixed `class_weights` [5.0, 1.0], identical regularisation/augmentation),
+differing only by seed (0/42/123, which controls the initialisation of the head
+weights and the batch shuffling order).
+`scripts/train_rehead_ensemble.py` (training of the 3 models),
+`scripts/evaluate_ensemble.py` (majority vote + weighted average).
 
-## Val set identique (1005 true_gun + 201 FP)
+## Identical val set (1005 true_gun + 201 FP)
 
 | Configuration | Recall FP | Precision FP | Macro F1 | Δ recall vs v2 |
 |---|---|---|---|---|
-| v2 (référence) | 0.552 | 0.541 | 0.7275 | - |
-| Modèle A seul (seed 0) | 0.522 | 0.568 | 0.7286 | -5.4% |
-| Modèle B seul (seed 42) | **0.612** | 0.461 | 0.7057 | **+10.9%** |
-| Modèle C seul (seed 123) | 0.517 | 0.528 | 0.7141 | -6.3% |
-| Vote majoritaire | 0.537 | 0.568 | **0.7329** | -2.7% |
-| Moyenne pondérée | 0.527 | 0.570 | 0.7307 | -4.5% |
+| v2 (reference) | 0.552 | 0.541 | 0.7275 | - |
+| Model A alone (seed 0) | 0.522 | 0.568 | 0.7286 | -5.4% |
+| Model B alone (seed 42) | **0.612** | 0.461 | 0.7057 | **+10.9%** |
+| Model C alone (seed 123) | 0.517 | 0.528 | 0.7141 | -6.3% |
+| Majority vote | 0.537 | 0.568 | **0.7329** | -2.7% |
+| Weighted average | 0.527 | 0.570 | 0.7307 | -4.5% |
 
-## Analyse
+## Analysis
 
-**Variance entre modèles individuels : réelle et non négligeable.** Recall
-FP varie de 0.517 (seed 123) à 0.612 (seed 42) selon le seed seul, à
-configuration strictement identique par ailleurs — un écart-type de 0.043
-et une étendue de 0.095 (9.5 points) sur seulement 3 tirages. Cela confirme
-que la performance de v2 (0.552) se situe elle-même dans cette même bande
-de variance liée au seed, plutôt que d'être une valeur "stable" — un
-constat important pour l'interprétation de tous les résultats précédents
-(v2 à v5) : une partie des écarts de quelques points de pourcentage observés
-d'une version à l'autre peut simplement refléter cette variance
-d'entraînement, pas un effet réel de la modification testée.
+**Variance between individual models: real and not negligible.** FP recall
+ranges from 0.517 (seed 123) to 0.612 (seed 42) with the seed alone, all
+other settings being strictly identical: a standard deviation of 0.043
+and a range of 0.095 (9.5 points) over only 3 draws. This confirms
+that the performance of v2 (0.552) itself lies within this same seed-related
+variance band, rather than being a "stable" value. This matters for the
+interpretation of all earlier results (v2 to v5): part of the differences of a
+few percentage points observed from one version to the next may simply reflect
+this training variance rather than a real effect of the change tested.
 
-**Gain apporté par l'ensemble : mitigé, dépend de la métrique priorisée.**
-Les deux stratégies d'agrégation (vote majoritaire, moyenne pondérée)
-améliorent legèrement le macro F1 par rapport à v2 (+0.7% et +0.4%) et la
-precision FP (+5.1% et +5.3%), mais **dégradent le recall FP** (-2.7% et
--4.5%) — la métrique jusqu'ici traitée comme prioritaire dans ce projet.
-Ceci s'explique mécaniquement : le modèle B (seed 42), qui est le seul à
-dépasser v2 sur le recall (+10.9%), se fait "voter contre" par A et C
-(tous deux plus conservateurs) dans le vote majoritaire, et tiré vers le
-bas dans la moyenne — l'ensemble converge vers le comportement médian/
-consensuel des 3 modèles, pas vers celui du modèle le plus agressif sur les
+**Gain from the ensemble: mixed, depending on the metric prioritised.**
+Both aggregation strategies (majority vote, weighted average) slightly
+improve macro F1 over v2 (+0.7% and +0.4%) and FP precision
+(+5.1% and +5.3%), but **reduce FP recall** (-2.7% and
+-4.5%), the metric treated as the priority in this project so far.
+The mechanism is straightforward: Model B (seed 42), the only one to
+exceed v2 on recall (+10.9%), is outvoted by A and C
+(both more conservative) in the majority vote, and pulled
+down in the average. The ensemble converges towards the median/consensus
+behaviour of the 3 models, not towards that of the model most aggressive on
 FP.
 
-**Meilleure stratégie de vote** : le vote majoritaire obtient le meilleur
-macro F1 de toute l'expérience (0.7329, y compris au-delà de v2), et une
-precision FP légèrement supérieure à la moyenne pondérée. Si le critère de
-sélection était le macro F1, le vote majoritaire serait la meilleure
-configuration testée à ce jour. Mais sur le recall FP, aucune des deux
-stratégies d'ensemble ne dépasse v2, et le modèle B seul (sans ensemble)
-reste la meilleure option isolée sur cette métrique spécifique — au prix
-d'une precision nettement dégradée (0.461, la plus faible de toute
-l'expérience).
+**Best voting strategy**: the majority vote achieves the best
+macro F1 of the whole experiment (0.7329, above v2 as well), and an
+FP precision slightly higher than the weighted average. If the selection
+criterion were macro F1, the majority vote would be the best
+configuration tested so far. On FP recall, however, neither ensemble
+strategy exceeds v2, and Model B alone (without an ensemble)
+remains the best single option on this specific metric, at the cost
+of a clearly lower precision (0.461, the lowest of the whole
+experiment).
 
 ## Verdict
 
-### Ensemble équivalent à v2 → garder v2 (plus simple)
+### Ensemble equivalent to v2 → keep v2 (simpler)
 
-Ni le vote majoritaire ni la moyenne pondérée ne dépassent v2 sur la
-métrique prioritaire (recall FP) — les deux sont légèrement inférieurs
-(-2.7% et -4.5%), dans un écart comparable à la variance de seed observée
-entre modèles individuels (jusqu'à 10.9 points). Le gain sur macro F1 et
-precision est réel mais marginal (<1% pour le macro F1). Compte tenu du
-coût opérationnel de maintenir et faire tourner 3 modèles pour un ensemble
-plutôt qu'un seul, sans gain net sur le recall FP, **v2 reste la version
-retenue** pour le pipeline de re-vérification.
+Neither the majority vote nor the weighted average exceeds v2 on the
+priority metric (FP recall); both are slightly lower
+(-2.7% and -4.5%), within a gap comparable to the seed variance observed
+between individual models (up to 10.9 points). The gain in macro F1 and
+precision is real but marginal (<1% for macro F1). Given the
+operational cost of maintaining and running 3 models as an ensemble
+rather than a single one, with no net gain in FP recall, **v2 remains the
+retained version** for the re-verification pipeline.
 
-## Prochaine étape
+## Next step
 
-Ne pas déployer l'ensemble en l'état. Deux pistes potentielles, hors
-périmètre de cette étape :
-1. La variance observée (0.517-0.612 selon le seed) suggère qu'un
-   ré-entraînement de v2 avec un seed différent pourrait, par chance,
-   atteindre un recall FP proche de celui du modèle B (0.612) — mais ce
-   serait un résultat non reproductible/non maîtrisé plutôt qu'une
-   amélioration méthodique.
-2. Un ensemble pondéré vers le modèle le plus agressif sur le recall
-   (plutôt qu'un vote à parts égales) pourrait capter le bénéfice du
-   modèle B sans le diluer — non testé ici, à explorer si cette piste
-   était reprise.
+Do not deploy the ensemble as it stands. Two possible directions, outside
+the scope of this step:
+1. The observed variance (0.517-0.612 depending on the seed) suggests that
+   retraining v2 with a different seed could, by chance,
+   reach an FP recall close to that of Model B (0.612), but this
+   would be a non-reproducible, uncontrolled result rather than a
+   methodical improvement.
+2. An ensemble weighted towards the model most aggressive on recall
+   (rather than an equal-share vote) could capture the benefit of
+   Model B without diluting it. Not tested here; to be explored if this direction
+   were pursued.
 
-Le pipeline complet (Étape 4/5) continue de s'appuyer sur **v2**, seule
-version modifiée par aucune des expériences v3/v4/v5/ensemble.
+The full pipeline (Stage 4/5) continues to rely on **v2**, the only
+version not modified by any of the v3/v4/v5/ensemble experiments.

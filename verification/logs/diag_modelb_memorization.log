@@ -1,0 +1,10 @@
+== v2 ==
+  rehead/train/false_positive (Ruiz, TRAIN): n=330  P(FP)>=0.5: 98.5%  median P(FP)=0.995
+  rehead/val/false_positive (Ruiz, VAL): n=201  P(FP)>=0.5: 55.2%  median P(FP)=0.591
+  rehead/val/true_gun (Ruiz, VAL): n=1263  P(FP)>=0.5: 10.0%  median P(FP)=0.015
+  rehead_v4 false_positive_ai_weapons (87 crops from AI Weapons TEST imgs): n=87  P(FP)>=0.5: 58.6%  median P(FP)=0.629
+== model_b ==
+  rehead/train/false_positive (Ruiz, TRAIN): n=330  P(FP)>=0.5: 98.2%  median P(FP)=0.992
+  rehead/val/false_positive (Ruiz, VAL): n=201  P(FP)>=0.5: 61.2%  median P(FP)=0.665
+  rehead/val/true_gun (Ruiz, VAL): n=1263  P(FP)>=0.5: 14.3%  median P(FP)=0.038
+  rehead_v4 false_positive_ai_weapons (87 crops from AI Weapons TEST imgs): n=87  P(FP)>=0.5: 57.5%  median P(FP)=0.658

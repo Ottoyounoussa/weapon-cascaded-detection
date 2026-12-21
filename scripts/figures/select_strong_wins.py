@@ -109,7 +109,7 @@ def main():
             if len(selected) == 2:
                 break
         if len(selected) < 2:
-            relaxations.append(f"{label}: critere de diversite relache")
+            relaxations.append(f"{label}: diversity criterion relaxed")
             for cand in candidates:
                 if cand not in selected:
                     selected.append(cand)
@@ -117,7 +117,7 @@ def main():
                 if len(selected) == 2:
                     break
         if len(selected) < 2:
-            relaxations.append(f"{label}: seulement {len(candidates)} candidats pour 2 places")
+            relaxations.append(f"{label}: only {len(candidates)} candidates for 2 slots")
         return selected
 
     def obj_key(cand):

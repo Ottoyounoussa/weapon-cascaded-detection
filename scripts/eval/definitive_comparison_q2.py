@@ -176,11 +176,11 @@ def main():
         (configs[other]["mean_fpr"] < configs[n]["mean_fpr"] or configs[other]["recall"] > configs[n]["recall"])
         for other in names if other != n
     )]
-    print("\nPareto front (configs non dominees):", pareto_front)
-    print("\nDominance (config -> configs qu'elle domine strictement):")
+    print("\nPareto front (non-dominated configs):", pareto_front)
+    print("\nDominance (config -> configs it strictly dominates):")
     for a, dominated in dominance_matrix.items():
         if dominated:
-            print(f"  {a} domine: {dominated}")
+            print(f"  {a} dominates: {dominated}")
 
     # Figure
     fig, ax = plt.subplots(figsize=(9, 7))
@@ -200,9 +200,9 @@ def main():
         edge = "gold" if name in pareto_front else "black"
         ax.scatter(cfg["recall"], cfg["mean_fpr"] * 100, s=size, marker=marker, color=color,
                    edgecolor=edge, linewidth=2 if name in pareto_front else 1, label=name, zorder=3 if name in pareto_front else 2)
-    ax.set_xlabel("Recall global")
-    ax.set_ylabel("FP-R moyen (4 categories, %)")
-    ax.set_title("Front de Pareto : 7 configurations (bord dore = non dominee)")
+    ax.set_xlabel("Global recall")
+    ax.set_ylabel("Mean FP-R (4 categories, %)")
+    ax.set_title("Pareto front: 7 configurations (gold edge = non-dominated)")
     ax.legend(fontsize=7.5, loc="upper left")
     ax.grid(True, alpha=0.4)
     fig.tight_layout()
@@ -211,18 +211,18 @@ def main():
     print(f"Figure: {OUT_FIG}")
 
     # Report
-    lines = ["# Comparaison definitive a 7 configurations (Q2)\n"]
-    lines.append("## Tableau comparatif\n")
-    lines.append("| Configuration | FP-R moyen (4 cat.) | FP-R confusion_sans_arme | Recall global | mAP50 | Sur le front de Pareto |")
+    lines = ["# Definitive comparison of 7 configurations (Q2)\n"]
+    lines.append("## Comparison table\n")
+    lines.append("| Configuration | Mean FP-R (4 cat.) | FP-R confusion_sans_arme | Global recall | mAP50 | On the Pareto front |")
     lines.append("|---|---|---|---|---|---|")
     for name, cfg in configs.items():
-        on_pareto = "Oui" if name in pareto_front else "Non"
+        on_pareto = "Yes" if name in pareto_front else "No"
         lines.append(f"| {name} | {cfg['mean_fpr']*100:.3f}% | {cfg['fpr_by_category']['confusion_sans_arme']*100:.3f}% | {cfg['recall']:.4f} | {cfg['map50']:.4f} | {on_pareto} |")
 
-    lines.append("\n## Front de Pareto\n")
-    lines.append(f"Configurations non dominees (aucune autre config n'est simultanement meilleure sur FP-R moyen ET recall) : {', '.join(pareto_front)}\n")
+    lines.append("\n## Pareto front\n")
+    lines.append(f"Non-dominated configurations (no other config is simultaneously better on mean FP-R AND recall): {', '.join(pareto_front)}\n")
 
-    lines.append("## Le pipeline domine-t-il un point du baseline seuille ?\n")
+    lines.append("## Does the pipeline dominate any thresholded baseline point?\n")
     pipeline_names = [n for n in names if "pipeline" in n]
     baseline_names = [n for n in names if n.startswith("baseline@")]
     any_pipeline_dominates_baseline = False
@@ -230,16 +230,16 @@ def main():
         dominated_baselines = [b for b in dominance_matrix[p] if b in baseline_names]
         if dominated_baselines:
             any_pipeline_dominates_baseline = True
-            lines.append(f"- **{p}** domine strictement : {', '.join(dominated_baselines)}")
+            lines.append(f"- **{p}** strictly dominates: {', '.join(dominated_baselines)}")
     if not any_pipeline_dominates_baseline:
-        lines.append("- **Aucune configuration pipeline ne domine strictement aucune configuration baseline seuillee.**")
+        lines.append("- **No pipeline configuration strictly dominates any thresholded baseline configuration.**")
 
-    lines.append("\n## Configurations pipeline sur le front de Pareto\n")
+    lines.append("\n## Pipeline configurations on the Pareto front\n")
     pipeline_on_pareto = [p for p in pipeline_names if p in pareto_front]
     if pipeline_on_pareto:
-        lines.append(f"Oui : {', '.join(pipeline_on_pareto)} atteignent un point de fonctionnement non domine (par aucune autre configuration testee, baseline ou pipeline).")
+        lines.append(f"Yes: {', '.join(pipeline_on_pareto)} reach an operating point not dominated by any other tested configuration, baseline or pipeline.")
     else:
-        lines.append("Non : aucune configuration pipeline n'atteint un point non domine ; toutes sont dominees par au moins une configuration baseline seuillee ou une autre configuration pipeline.")
+        lines.append("No: no pipeline configuration reaches a non-dominated point; all are dominated by at least one thresholded baseline configuration or another pipeline configuration.")
 
     OUT_MD.write_text("\n".join(lines))
     print(f"Report: {OUT_MD}")

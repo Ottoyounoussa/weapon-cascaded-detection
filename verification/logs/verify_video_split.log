@@ -1,0 +1,57 @@
+splits.json videos: {'train': 277, 'val': 60, 'test': 61}
+splits.json per class: {'train': {'Handgun': 98, 'Machine_Gun': 97, 'No_Gun': 82}, 'val': {'Handgun': 21, 'Machine_Gun': 21, 'No_Gun': 18}, 'test': {'Handgun': 22, 'Machine_Gun': 21, 'No_Gun': 18}}
+dup names: []
+
+== processed(YOLO full) ==
+  train: 277 videos, origin per splits.json: {'train': 277}
+  val: 60 videos, origin per splits.json: {'val': 60}
+  test: 61 videos, origin per splits.json: {'test': 61}
+  overlap train∩val: 0
+  overlap train∩test: 0
+  overlap val∩test: 0
+
+== processed_targeted(YOLO used) ==
+  train: 277 videos, origin per splits.json: {'train': 277}
+  val: 60 videos, origin per splits.json: {'val': 60}
+  test: 61 videos, origin per splits.json: {'test': 61}
+  overlap train∩val: 0
+  overlap train∩test: 0
+  overlap val∩test: 0
+
+== rehead (classifier crops, local) ==
+  train: 215 videos, origin per splits.json: {'train': 215}
+  val: 55 videos, origin per splits.json: {'val': 55}
+  overlap train∩val: 0
+
+== rehead_extended ==
+  train: 169 videos, origin per splits.json: {'train': 169}
+  val: 39 videos, origin per splits.json: {'val': 39}
+  overlap train∩val: 0
+
+20-video sample (splits it appears in, frame-level folders):
+   PCW1_C1_P4_V1_HB_4 ['train']
+   N4_C2_P3_V1_HB_2 ['val']
+   N11_C2_P3_V1_HB_2 ['train']
+   PCW8_C2_P3_V1_HB_4 ['train']
+   PAH2_C2_P3_V2_HB_2 ['test']
+   PAH1_C2_P3_V1_HB_3 ['test']
+   N9_C2_P5_V1_HB_2 ['test']
+   N6_C1_P1_V1_HB_2 ['val']
+   PCW8_C1_P4_V1_HB_4 ['train']
+   N3_C2_P5_V3_HB_1 ['train']
+   PCW4_C1_P2_V1_HB_4 ['train']
+   PCH2_C1_P1_V1_HB_1 ['train']
+   N2_C2_P5_V3_HB_2 ['train']
+   PCH5_C1_P4_V1_HB_2 ['train']
+   PAW2_C1_P2_V1_HB_3 ['train']
+   N11_C2_P5_V3_HB_1 ['train']
+   N11_C2_P5_V2_HB_1 ['train']
+   N3_C1_P2_V1_HB_2 ['train']
+   N9_C1_P4_V1_HB_2 ['val']
+   PAH1_C1_P1_V1_HB_4 ['train']
+
+Scene keys (name with camera wildcarded): 398, spanning >1 split: 0
+examples: []
+persons per split: {'train': ['P1', 'P2', 'P3', 'P4', 'P5'], 'val': ['P1', 'P2', 'P3', 'P4', 'P5'], 'test': ['P1', 'P2', 'P3', 'P4', 'P5']}
+
+ALL ASSERTIONS PASSED: no video contributes frames/crops to more than one split.

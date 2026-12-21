@@ -155,95 +155,94 @@ def main():
     print(f"Saved: {OUT_JSON}")
 
     # --- Report ---
-    lines = ["# Analyse des rejets a tort de vrais positifs (TP) par le classifier\n"]
-    lines.append(f"Configuration : CONFIG-A (baseline conf>=0.25 ET classifier Model B @ 0.50). "
-                 f"Test set complet, 2358 frames. Appariement TP/FP : IoU>=0.5, meme classe, "
-                 f"appariement glouton par confiance decroissante.\n")
+    lines = ["# Analysis of true positives (TP) wrongly rejected by the classifier\n"]
+    lines.append(f"Configuration: CONFIG-A (baseline conf>=0.25 AND classifier Model B @ 0.50). "
+                 f"Full test set, 2358 frames. TP/FP matching: IoU>=0.5, same class, "
+                 f"greedy matching by decreasing confidence.\n")
 
-    lines.append("## Chiffres principaux\n")
-    lines.append(f"- **TP baseline total** : {n_tp_total}")
-    lines.append(f"- **TP rejetes a tort par le classifier** : {n_rejected}")
-    lines.append(f"- **Taux de rejet TP** : **{rejection_rate*100:.2f}%**\n")
+    lines.append("## Key figures\n")
+    lines.append(f"- **Baseline TP total**: {n_tp_total}")
+    lines.append(f"- **TP wrongly rejected by the classifier**: {n_rejected}")
+    lines.append(f"- **TP rejection rate**: **{rejection_rate*100:.2f}%**\n")
 
-    lines.append("## Distribution par bin de confidence baseline\n")
-    lines.append("| Bin confidence | TP total | TP rejetes | Taux de rejet |")
+    lines.append("## Distribution by baseline confidence bin\n")
+    lines.append("| Confidence bin | TP total | TP rejected | Rejection rate |")
     lines.append("|---|---|---|---|")
     for b in conf_bins:
         d = by_conf[b]
         rate = d["rejected"] / d["total"] * 100 if d["total"] else 0.0
         lines.append(f"| {b} | {d['total']} | {d['rejected']} | {rate:.2f}% |")
 
-    lines.append("\n## Distribution par classe\n")
-    lines.append("| Classe | TP total | TP rejetes | Taux de rejet |")
+    lines.append("\n## Distribution by class\n")
+    lines.append("| Class | TP total | TP rejected | Rejection rate |")
     lines.append("|---|---|---|---|")
     for name in CLASS_NAMES.values():
         d = by_class[name]
         rate = d["rejected"] / d["total"] * 100 if d["total"] else 0.0
         lines.append(f"| {name} | {d['total']} | {d['rejected']} | {rate:.2f}% |")
 
-    lines.append("\n## Distribution du score classifier sur les TP rejetes\n")
-    lines.append("| Bin score classifier (true_firearm) | Nombre de TP rejetes |")
+    lines.append("\n## Classifier score distribution over rejected TP\n")
+    lines.append("| Classifier score bin (true_firearm) | Number of rejected TP |")
     lines.append("|---|---|")
     for b in score_bins:
         lines.append(f"| {b} | {by_score[b]} |")
 
-    lines.append(f"\n## Cas preoccupants (confidence baseline >= 0.70 ET score classifier < 0.10)\n")
-    lines.append(f"Nombre de cas : **{len(concerning)}**\n")
+    lines.append(f"\n## Concerning cases (baseline confidence >= 0.70 AND classifier score < 0.10)\n")
+    lines.append(f"Number of cases: **{len(concerning)}**\n")
     if concerning:
-        lines.append("| Frame | Classe | Confidence baseline | Score classifier | IoU GT |")
+        lines.append("| Frame | Class | Baseline confidence | Classifier score | IoU GT |")
         lines.append("|---|---|---|---|---|")
         for t in concerning[:10]:
             lines.append(f"| {t['frame']} | {CLASS_NAMES.get(t['cls'], t['cls'])} | {t['baseline_conf']:.3f} | {t['classifier_score']:.4f} | {t['gt_iou']:.3f} |")
         if len(concerning) > 10:
-            lines.append(f"\n(+{len(concerning) - 10} autres cas, voir `data/wrongful_rejections.json`)")
+            lines.append(f"\n(+{len(concerning) - 10} more cases, see `data/wrongful_rejections.json`)")
 
-    lines.append("\n## Interpretation honnete\n")
+    lines.append("\n## Interpretation\n")
     lines.append(
-        f"Le classifier rejette a tort {rejection_rate*100:.2f}% des vrais positifs du baseline "
-        "(config CONFIG-A). Ce chiffre est directement coherent avec le recall global mesure en "
-        "Section 5.3 : recall pipeline (0.8394-0.8486 selon la source) contre recall baseline seul "
-        "(0.8394 CONFIG-A / 0.877 baseline seul, cf. PIPELINE_FINAL_DECISION.md) -- l'ecart de "
-        "recall global observe au niveau agrege est directement explique par ce taux de rejet TP "
-        "mesure ici au niveau detection. Ce n'est pas un effet de bord inattendu, c'est la "
-        "manifestation directe et attendue du trade-off deja documente (reduction FP-R contre cout "
-        "en recall).\n"
+        f"The classifier wrongly rejects {rejection_rate*100:.2f}% of the baseline true positives "
+        "(CONFIG-A). This figure is directly consistent with the global recall measured in "
+        "Section 5.3: pipeline recall (0.8394-0.8486 depending on the source) vs baseline-only recall "
+        "(0.8394 CONFIG-A / 0.877 baseline only, cf. PIPELINE_FINAL_DECISION.md) -- the gap in "
+        "global recall observed at the aggregate level is directly explained by this TP rejection rate "
+        "measured here at the detection level. It is not an unexpected side effect but the "
+        "direct and expected expression of the already documented trade-off (FP-R reduction vs cost "
+        "in recall).\n"
     )
     rate_low = by_conf["0.25-0.50"]["rejected"] / by_conf["0.25-0.50"]["total"] * 100 if by_conf["0.25-0.50"]["total"] else 0.0
     rate_high = by_conf["0.75-1.00"]["rejected"] / by_conf["0.75-1.00"]["total"] * 100 if by_conf["0.75-1.00"]["total"] else 0.0
     lines.append(
-        f"Le taux de rejet DIMINUE avec la confidence baseline ({rate_low:.1f}% en 0.25-0.50 contre "
-        f"{rate_high:.1f}% en 0.75-1.00) : le classifier n'est donc pas totalement independant de la "
-        "confidence baseline, il corrobore davantage les detections a confiance elevee, en "
-        "proportion. Cela dit, en valeur ABSOLUE, la majorite des TP rejetes (49 sur 65, soit "
-        f"{by_conf['0.75-1.00']['rejected']/n_rejected*100:.1f}%) se trouvent dans le bin de confidence "
-        "la plus elevee (>=0.75), simplement parce que ce bin concentre l'immense majorite des TP "
-        "(1189 sur 1319). C'est ce nombre absolu qui est le plus preoccupant pour la soutenance : "
-        f"{by_conf['0.75-1.00']['rejected']} cas ou le baseline etait tres confiant et avait raison, "
-        "mais ou le classifier a neanmoins rejete la detection."
+        f"The rejection rate DECREASES with baseline confidence ({rate_low:.1f}% in 0.25-0.50 vs "
+        f"{rate_high:.1f}% in 0.75-1.00): the classifier is therefore not fully independent of the "
+        "baseline confidence; proportionally, it corroborates high-confidence detections more often. "
+        "That said, in ABSOLUTE terms, most rejected TP (49 of 65, i.e. "
+        f"{by_conf['0.75-1.00']['rejected']/n_rejected*100:.1f}%) fall in the highest confidence bin "
+        "(>=0.75), simply because this bin holds the vast majority of TP "
+        "(1189 of 1319). This absolute number is the most concerning one: "
+        f"{by_conf['0.75-1.00']['rejected']} cases where the baseline was highly confident and correct, "
+        "but the classifier nevertheless rejected the detection."
     )
     lines.append(
-        "\nLe classifier est-il trop agressif ? Le taux de rejet TP global "
-        f"({rejection_rate*100:.2f}%) doit etre mis en regard du gain obtenu : reduction du FP-R "
-        "confusion_sans_arme de -64.3% (5.94% -> 2.12%, cf. PIPELINE_FINAL_DECISION.md). Le "
-        "compromis est reel mais pas necessairement disqualifiant -- il depend du cout relatif "
-        "attribue a un FP manque vs un TP rejete dans le contexte operationnel vise (une alerte "
-        "manquee sur une vraie arme peut avoir un cout tres different d'une fausse alerte sur un "
-        "telephone, selon le contexte de deploiement -- ce n'est pas un jugement que ce document "
-        "peut trancher a la place de l'utilisateur final du systeme)."
+        "\nIs the classifier too aggressive? The global TP rejection rate "
+        f"({rejection_rate*100:.2f}%) must be weighed against the gain obtained: FP-R reduction on "
+        "confusion_sans_arme of -64.3% (5.94% -> 2.12%, cf. PIPELINE_FINAL_DECISION.md). The "
+        "trade-off is real but not necessarily disqualifying -- it depends on the relative cost "
+        "assigned to a missed FP vs a rejected TP in the target operational context (a missed alert "
+        "on a real firearm may have a very different cost from a false alarm on a "
+        "phone, depending on the deployment context -- this document cannot make that judgement "
+        "on behalf of the system's end user)."
     )
 
-    lines.append("\n## Recommandation operationnelle\n")
+    lines.append("\n## Operational recommendation\n")
     lines.append(
-        "Un seuil de decision classifier plus conservateur que 0.50 (par exemple 0.30, acceptant "
-        "plus de crops comme true_firearm) reduirait mecaniquement le taux de rejet TP, au prix "
-        "d'un recall FP degrade en retour (cf. le balayage de seuil deja documente pour v2 dans "
-        "`optimal_threshold.json` -- ce compromis a deja ete explore pour une version anterieure du "
-        "classifier, pas encore reevalue avec Model B specifiquement). Une reevaluation du seuil "
-        "optimal pour Model B, ou l'introduction d'un mode d'operation asymetrique (seuil different "
-        "selon la classe ou la confidence baseline, par exemple ne jamais rejeter un TP a confidence "
-        "baseline >=0.75), sont des pistes concretes a chiffrer avant toute decision -- non "
-        "quantifiees dans le cadre de cette analyse (hors perimetre demande ici, qui est la "
-        "quantification, pas la re-optimisation)."
+        "A more conservative classifier decision threshold than 0.50 (e.g. 0.30, accepting "
+        "more crops as true_firearm) would mechanically reduce the TP rejection rate, at the cost "
+        "of a lower FP recall (cf. the threshold sweep already documented for v2 in "
+        "`optimal_threshold.json` -- this trade-off was explored for an earlier version of the "
+        "classifier and has not yet been re-evaluated for Model B specifically). Re-tuning the "
+        "threshold for Model B, or introducing an asymmetric operating mode (a different threshold "
+        "per class or per baseline confidence, e.g. never rejecting a TP with baseline confidence "
+        ">=0.75), are concrete options to quantify before any decision -- they are not "
+        "quantified in this analysis, whose scope is quantification, not re-optimisation."
     )
 
     OUT_MD.write_text("\n".join(lines))

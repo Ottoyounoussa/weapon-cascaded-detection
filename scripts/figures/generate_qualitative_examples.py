@@ -239,7 +239,7 @@ def main():
         draw_panel(ax_left, img, ex["baseline_dets"], ex["baseline_colors"], f"[{label}] Baseline")
         draw_panel(ax_right, img, ex["pipeline_dets"], ex["pipeline_colors"], f"[{label}] Pipeline (post-classifier)")
 
-    fig.suptitle("Exemples qualitatifs : baseline vs pipeline (vert = TP, rouge = FP)", fontsize=13)
+    fig.suptitle("Qualitative examples: baseline vs pipeline (green = TP, red = FP)", fontsize=13)
     fig.tight_layout()
     fig.savefig(OUT_PNG, dpi=300, bbox_inches="tight")
     plt.close(fig)

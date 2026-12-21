@@ -62,7 +62,7 @@ def main():
         amp=True,
     )
 
-    print(f"\n=== Baseline targeted terminé ===")
+    print(f"\n=== Baseline targeted finished ===")
     print(f"mAP50 : {results.box.map50:.4f}")
     print(f"mAP50-95 : {results.box.map:.4f}")
 

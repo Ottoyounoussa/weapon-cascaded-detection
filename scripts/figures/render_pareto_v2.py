@@ -76,9 +76,9 @@ def main():
                    edgecolor=edge, linewidth=2.2 if on_pareto else 1, label=name,
                    zorder=3 if on_pareto else 2)
 
-    ax.set_xlabel("Recall global")
-    ax.set_ylabel("FP-R moyen (4 categories, %)")
-    ax.set_title("Front de Pareto v2 : baseline seuille vs CONFIG-A vs CONFIG-A-CONSERVATIVE\n(bord dore = non dominee)")
+    ax.set_xlabel("Global recall")
+    ax.set_ylabel("Mean FP-R (4 categories, %)")
+    ax.set_title("Pareto front v2: thresholded baseline vs CONFIG-A vs CONFIG-A-CONSERVATIVE\n(gold edge = non-dominated)")
     ax.legend(fontsize=7.5, loc="upper left")
     ax.grid(True, alpha=0.4)
     fig.tight_layout()

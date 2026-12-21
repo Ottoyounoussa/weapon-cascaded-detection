@@ -42,7 +42,7 @@ def example_title(kind, item):
     if kind == "CAT1_HIGH_CONF_REJECTED":
         return f"High-conf FP rejected: {obj}"
     if kind == "CAT2_DOMINANT_OBJECT_HANDLED":
-        return f"Trompeur handled: {obj}"
+        return f"Distractor handled: {obj}"
     if kind == "CAT3_DIFFICULT_SCENE_HANDLED":
         return "Complex scene: FP rejected"
     return ""
