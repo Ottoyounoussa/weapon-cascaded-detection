@@ -39,7 +39,7 @@
 
 ## 4. Public availability
 
-- `https://github.com/Ottoyounoussa/weapon-video-temporal` answers HTTP 200 without authentication.
+- `https://github.com/Ottoyounoussa/weapon-cascaded-detection` answers HTTP 200 without authentication (checked under the repository's previous name, `weapon-video-temporal`; see `AUDIT_TRAIL.md`).
 - The `main` branch resolves to `36835b4`.
 - The raw `figures/fig5_pareto_tradeoff.png` served at that commit has MD5 `d7ce1e67b5619d2b49a5e6c5bd9782d5`.
 

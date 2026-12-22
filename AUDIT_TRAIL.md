@@ -6,6 +6,8 @@ This document records the chain of custody and the reproducibility of the six fi
 
 The detailed audits, with commands and results, are in [`verification/audit_trail/`](verification/audit_trail/).
 
+**Repository name.** Previously named `weapon-video-temporal`; renamed in December 2026 to better reflect the cascaded architecture that is the paper's main contribution. GitHub redirects the old URL to the new one.
+
 ## Summary of verdicts (audits of 2026-12-22)
 
 | Audit | Subject | Verdict |
@@ -17,6 +19,7 @@ The detailed audits, with commands and results, are in [`verification/audit_trai
 | 30 | Companion repository finalisation: audit trail, cache-producing script, matplotlib pin, contamination checks | PASS |
 | 31 | Published results of prior work quoted verbatim for the positioning table (Table 6) | PASS |
 | 32 | All 33 references verified against Crossref/DataCite; 6 entries corrected, 14 completed | PASS after correction |
+| 34 | Revised manuscript v7.4.1: figures byte-identical, bibliography and Table 6 corrections complete, no numerical regression; one wording error fixed in v7.4.2 | PASS after correction |
 
 ## Audit logs
 
@@ -29,6 +32,7 @@ See [`verification/audit_trail/`](verification/audit_trail/) for the systematic 
 - `30_repo_finalization.md`: companion repository finalisation
 - `31_literature_positioning_audit.md`: published numbers of prior work used in Table 6
 - `32_bibliographic_crossref_audit.md`: Crossref/DataCite verification of all 33 references
+- `34_v7_4_1_integrity_audit.md`: integrity of revised manuscript v7.4.1 (figures, bibliography, citations, Table 6, new text)
 
 ## Chain of custody for Figure 5 (Pareto front)
 
@@ -75,7 +79,7 @@ unzip -p <revised-manuscript>.docx word/media/image8.png | md5sum
 # expected: d7ce1e67b5619d2b49a5e6c5bd9782d5
 ```
 
-Verified on revised manuscript v7.3.4 (audit 29). If later versions renumber their embedded media, hash all files under `word/media/`; one of them must match.
+Verified on revised manuscripts v7.3.4 (audit 29) and v7.4.1 (audit 34). If later versions renumber their embedded media, hash all files under `word/media/`; one of them must match.
 
 ## Known limitations
 

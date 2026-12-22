@@ -17,6 +17,7 @@ A summary is given in [`../../AUDIT_TRAIL.md`](../../AUDIT_TRAIL.md).
 | [30_repo_finalization.md](30_repo_finalization.md) | Repository finalisation (commit `36835b4`): audit trail, cache-producing script, matplotlib pin, contamination checks | PASS |
 | [31_literature_positioning_audit.md](31_literature_positioning_audit.md) | Verbatim published results of prior work for the positioning table (Table 6) | PASS |
 | [32_bibliographic_crossref_audit.md](32_bibliographic_crossref_audit.md) | All 33 references checked against Crossref/DataCite; 6 corrected, 14 completed | PASS after correction |
+| [34_v7_4_1_integrity_audit.md](34_v7_4_1_integrity_audit.md) | Revised manuscript v7.4.1: figures, bibliography, in-text citations, Table 6, new text | PASS after correction |
 
 ## Chain of custody
 
