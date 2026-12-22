@@ -20,7 +20,7 @@ denotes an entry threshold of 0.10 followed by Model B at 0.50, i.e. CONFIG-B.
 That preliminary comparison is NOT the one reported in the manuscript: the
 paper's CONFIG-A uses an entry threshold of 0.25, and the definitive
 comparison is produced by scripts/eval/definitive_comparison_q2.py. It is kept
-here unchanged for traceability (see verification/audit_trail/).
+here unchanged for traceability (see AUDIT_TRAIL.md).
 
 The published copy of the cache is results/in_domain/pipeline_raw_cache.json
 (MD5 4ca00748272cd251a57e12b0ad4bada9).

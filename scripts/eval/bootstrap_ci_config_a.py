@@ -9,7 +9,7 @@ retraining):
   at conf=0.05 floor + precomputed classifier probabilities)
 - experiments/crossdomain_ai_weapons_model_b_per_image.csv (AI Weapons,
   already computed with CONFIG-A: columns pipeline_hit@thr = cf>=thr AND
-  classifier, confirmed in PIPELINE_DEFINITIONS_AUDIT.md)
+  classifier)
 
 Significance test: a baseline vs pipeline difference is
 considered statistically significant at 95% if the confidence

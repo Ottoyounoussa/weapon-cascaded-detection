@@ -5,8 +5,9 @@
 ## Note on numerical values
 
 All numerical values in this repository (confidence intervals, mAP scores, 
-hyperparameters) correspond to the revised manuscript submitted to the Journal 
-of Computer Science. Any earlier draft circulating with different values is superseded.
+hyperparameters) correspond to the manuscript submitted to the Journal of 
+Computer Science. Where another document gives a different value, the values 
+here and in the manuscript take precedence.
 
 Code, metadata and result files for a two-stage firearm detector:
 
@@ -57,7 +58,7 @@ scripts/eval/          stratified FPR, full pipeline, CONFIG-A/B/C, conservative
 scripts/figures/       Pareto/trade-off figure, qualitative figure (selection + rendering)
 verification/          independent checks (video-disjoint splits, balanced crop pool, cross-domain counts, classifier fit)
 verification/logs/     result logs of the verification scripts (e.g., verify_video_split.log ending with "ALL ASSERTIONS PASSED")
-verification/audit_trail/  pre-resubmission audits 26–34 (figures, values, Fig. 5 forensics, manuscripts, repository, literature, references); summary in AUDIT_TRAIL.md
+AUDIT_TRAIL.md          reproducibility certificate: chain of custody and MD5 of Figure 5
 data/                  split definition, targeted-subset manifest, classifier crop metadata, AI Weapons manifest (relative paths)
 results/               reference outputs: statistics, per-frame/per-image results, raw inference caches, detector training log, classifier summaries
 docs/                  archived training report of the final classifier (Model B, ensemble comparison) and the crop-dataset generation report (REHEAD_DATASET_REPORT.md)
