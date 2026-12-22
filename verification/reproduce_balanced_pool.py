@@ -1,6 +1,7 @@
 """Reproduce rehead/metadata_balanced.csv from rehead/metadata.csv.
 
-The original script was deleted on 2026-12-15. This reconstruction keeps every
+The original script is not shipped; this re-implementation reproduces
+the same classifier training pool from raw metadata. It keeps every
 false-positive crop and subsamples true-firearm crops to 5x the FP count within
 each split, with pandas DataFrame.sample(random_state=42) (NumPy RandomState(42)).
 It asserts that the result is the same crop set as the archived balanced file.

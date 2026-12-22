@@ -58,7 +58,8 @@ scripts/eval/          stratified FPR, full pipeline, CONFIG-A/B/C, conservative
 scripts/figures/       Pareto/trade-off figure, qualitative figure (selection + rendering)
 verification/          independent checks (video-disjoint splits, balanced crop pool, cross-domain counts, classifier fit)
 verification/logs/     result logs of the verification scripts (e.g., verify_video_split.log ending with "ALL ASSERTIONS PASSED")
-AUDIT_TRAIL.md          reproducibility certificate: chain of custody and MD5 of Figure 5
+REPRODUCIBILITY.md     reproducibility notes: environment, figure checksums,
+                       chain of custody for Figure 5, verification commands
 data/                  split definition, targeted-subset manifest, classifier crop metadata, AI Weapons manifest (relative paths)
 results/               reference outputs: statistics, per-frame/per-image results, raw inference caches, detector training log, classifier summaries
 docs/                  archived training report of the final classifier (Model B, ensemble comparison) and the crop-dataset generation report (REHEAD_DATASET_REPORT.md)
@@ -97,7 +98,7 @@ python scripts/eval/definitive_pipeline_evaluation.py  # -> DEFINITIVE_PIPELINE_
 python scripts/eval/evaluate_conservative_pipeline.py  # -> conservative_metrics.json
 python scripts/eval/evaluate_conservative_crossdomain.py
 python verification/reproduce_balanced_pool.py
-python verification/point6_ai_weapons_counts.py
+python verification/crossdomain_image_counts.py
 ```
 
 These six commands were run from a clean copy of this repository; the four JSON outputs are

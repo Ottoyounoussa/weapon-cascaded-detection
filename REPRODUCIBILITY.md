@@ -138,3 +138,81 @@ Absolute paths in the metadata files were rewritten to be relative to the worksp
 `config.py`. They start with `video_temporal/`, `cross_domain/` or `ai_weapons/`. No other field
 was changed. `verification/reproduce_balanced_pool.py` checks the two classifier metadata files
 against each other.
+
+## 7. Figure checksums and chain of custody for Figure 5
+
+### Figure checksums
+
+| Figure | File | MD5 |
+|---|---|---|
+| 1 | `figures/fig1_pipeline_diagram.png` | `3160c7ab5c35a8cb44f705753f0bf359` |
+| 2 | `figures/fig2_classifier_ablation.png` | `8ed5d6c868f34551ab9738a3847ec9d2` |
+| 3 | `figures/fig3_fpr_stratified.png` | `bbcca7b5a3ea4b551db7cf8bac1d098f` |
+| 4 | `figures/fig4_cross_domain.png` | `eb82b5f2b53fa94b9b37628492e1a054` |
+| 5 | `figures/fig5_pareto_tradeoff.png` | `d7ce1e67b5619d2b49a5e6c5bd9782d5` |
+| 6 | `figures/fig6_qualitative_examples.png` | `b4fc6d8135e011eaf244c73dd531ed15` |
+
+### Chain of custody for Figure 5 (Pareto front)
+
+```
+Frozen detector and Model B checkpoints
+  → results/in_domain/pipeline_raw_cache.json
+       raw per-frame predictions on the 2,358 test frames
+       (produced by scripts/pipeline/compare_thresholded_baseline.py;
+        MD5 4ca00748272cd251a57e12b0ad4bada9)
+  → results/statistics/{DEFINITIVE_PIPELINE_METRICS, definitive_comparison_q2_raw,
+                        conservative_metrics, pareto_v2_raw}.json
+       (produced by scripts/eval/definitive_pipeline_evaluation.py,
+        scripts/eval/definitive_comparison_q2.py,
+        scripts/eval/evaluate_conservative_pipeline.py,
+        scripts/figures/render_pareto_v2.py)
+  → figures/fig5_pareto_tradeoff.png
+       (produced by scripts/figures/render_fig5_pareto_tradeoff.py;
+        MD5 d7ce1e67b5619d2b49a5e6c5bd9782d5)
+```
+
+### Environment and commands
+
+Byte-identical figures were obtained with matplotlib 3.11.2 (pip wheel, Python >= 3.11), numpy 2.2.6
+and the serif font resolving to Liberation Serif. Another matplotlib version or font gives figures
+with the same plotted content but a different MD5.
+
+```bash
+pip install -r requirements.txt
+python scripts/figures/render_fig5_pareto_tradeoff.py
+md5sum figures/fig5_pareto_tradeoff.png
+# expected: d7ce1e67b5619d2b49a5e6c5bd9782d5
+```
+
+The Figure 5 embedded in the manuscript DOCX can be checked with:
+
+```bash
+unzip -p <manuscript.docx> word/media/image8.png | md5sum
+# expected: d7ce1e67b5619d2b49a5e6c5bd9782d5
+```
+
+If the media are numbered differently, hash every file under `word/media/`: one of them must match.
+
+The independent checks in `verification/` are run with:
+
+```bash
+python verification/verify_video_split.py          # needs the extracted frames and crops
+python verification/reproduce_balanced_pool.py
+python verification/crossdomain_image_counts.py
+python verification/diag_modelb_memorization.py    # needs the classifier checkpoints and crops
+```
+
+Their outputs are in `verification/logs/`.
+
+### Scope
+
+- **Deterministic part.** Every step from the published raw cache to the result files and figures
+  is deterministic and bit-identical.
+- **Inference pass.** Re-running `scripts/pipeline/compare_thresholded_baseline.py` needs the frozen
+  checkpoints and the Ruiz-Santaquiteria test frames, which are not distributed here. In another
+  software environment, the re-run reproduces the cache up to GPU floating-point non-determinism:
+  all 1,582 detections are recovered, but one detection (confidence 0.25001 vs 0.24993) falls on
+  the other side of the 0.25 threshold. The published cache is therefore the reference input for
+  every reported number.
+- **Paired tests.** The McNemar analyses were computed on the published caches. Their scripts are
+  not included.
