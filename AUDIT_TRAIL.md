@@ -14,6 +14,21 @@ The detailed audits, with commands and results, are in [`verification/audit_trai
 | 27 | About 118 table cells and 139 distinct prose values checked against the repository; nine corrections applied in the revision | PASS |
 | 28 | Figure 5: origin of the submitted CONFIG-A coordinates identified; MD5 chain from raw cache to figure | PASS |
 | 29 | Final revised DOCX: embedded figures byte-identical to `figures/`; all corrections present; no superseded value | PASS |
+| 30 | Companion repository finalisation: audit trail, cache-producing script, matplotlib pin, contamination checks | PASS |
+| 31 | Published results of prior work quoted verbatim for the positioning table (Table 6) | PASS |
+| 32 | All 33 references verified against Crossref/DataCite; 6 entries corrected, 14 completed | PASS after correction |
+
+## Audit logs
+
+See [`verification/audit_trail/`](verification/audit_trail/) for the systematic audits performed on the manuscript:
+
+- `26_figures_bitforbit_audit.md`: MD5 verification of the six scientific figures
+- `27_tables_values_audit.md`: scan of about 118 table cells and 139 distinct prose values
+- `28_pareto_forensic_audit.md`: forensic reconstruction of the history of Figure 5
+- `29_manuscript_integrity.md`: integrity of the revised DOCX
+- `30_repo_finalization.md`: companion repository finalisation
+- `31_literature_positioning_audit.md`: published numbers of prior work used in Table 6
+- `32_bibliographic_crossref_audit.md`: Crossref/DataCite verification of all 33 references
 
 ## Chain of custody for Figure 5 (Pareto front)
 
@@ -56,9 +71,11 @@ The full chain from the raw cache is reproduced in a scratch workspace with the 
 ## Reviewer verification of the manuscript figure
 
 ```bash
-unzip -p ARTICLE_JCS_v7_3_4.docx word/media/image8.png | md5sum
+unzip -p <revised-manuscript>.docx word/media/image8.png | md5sum
 # expected: d7ce1e67b5619d2b49a5e6c5bd9782d5
 ```
+
+Verified on revised manuscript v7.3.4 (audit 29). If later versions renumber their embedded media, hash all files under `word/media/`; one of them must match.
 
 ## Known limitations
 

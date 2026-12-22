@@ -55,6 +55,7 @@ scripts/eval/          stratified FPR, full pipeline, CONFIG-A/B/C, conservative
 scripts/figures/       Pareto/trade-off figure, qualitative figure (selection + rendering)
 verification/          independent checks (video-disjoint splits, balanced crop pool, cross-domain counts, classifier fit)
 verification/logs/     result logs of the verification scripts (e.g., verify_video_split.log ending with "ALL ASSERTIONS PASSED")
+verification/audit_trail/  pre-resubmission audits 26–32 (figures, values, Fig. 5 forensics, manuscript, repository, literature, references); summary in AUDIT_TRAIL.md
 data/                  split definition, targeted-subset manifest, classifier crop metadata, AI Weapons manifest (relative paths)
 results/               reference outputs: statistics, per-frame/per-image results, raw inference caches, detector training log, classifier summaries
 docs/                  archived training report of the final classifier (Model B, ensemble comparison) and the crop-dataset generation report (REHEAD_DATASET_REPORT.md)

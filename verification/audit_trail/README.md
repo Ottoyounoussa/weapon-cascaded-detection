@@ -14,6 +14,9 @@ A summary is given in [`../../AUDIT_TRAIL.md`](../../AUDIT_TRAIL.md).
 | [27_tables_values_audit.md](27_tables_values_audit.md) | About 118 table cells and 139 distinct prose values checked against the repository; origin of four superseded CIs | PASS after corrections C1–C5, P1–P3 |
 | [28_pareto_forensic_audit.md](28_pareto_forensic_audit.md) | Forensic reconstruction of Figure 5: origin of the submitted CONFIG-A coordinates; MD5 chain from the raw cache to the figure; integrity of raw files; re-run of the inference pass | PASS |
 | [29_manuscript_integrity.md](29_manuscript_integrity.md) | Final revised DOCX: embedded figures, corrections and residual values | PASS |
+| [30_repo_finalization.md](30_repo_finalization.md) | Repository finalisation (commit `36835b4`): audit trail, cache-producing script, matplotlib pin, contamination checks | PASS |
+| [31_literature_positioning_audit.md](31_literature_positioning_audit.md) | Verbatim published results of prior work for the positioning table (Table 6) | PASS |
+| [32_bibliographic_crossref_audit.md](32_bibliographic_crossref_audit.md) | All 33 references checked against Crossref/DataCite; 6 corrected, 14 completed | PASS after correction |
 
 ## Chain of custody
 
