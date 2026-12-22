@@ -4,6 +4,11 @@ torch==2.5.1
 torchvision==0.20.1
 numpy==2.2.6
 pandas==2.3.3
-matplotlib==3.10.8
+# matplotlib 3.11.2 (requires Python >= 3.11) is required for byte-identical regeneration of
+# figures/fig2-fig5 (e.g. fig5_pareto_tradeoff.png, MD5 d7ce1e67b5619d2b49a5e6c5bd9782d5).
+# Earlier versions produce visually identical figures with different pixel-level encoding.
+# On Python 3.10 (the version used for training and inference) 3.10.8 is installed instead.
+matplotlib==3.11.2; python_version >= "3.11"
+matplotlib==3.10.8; python_version < "3.11"
 pillow==12.3.0
 opencv-python==4.12.0.88
