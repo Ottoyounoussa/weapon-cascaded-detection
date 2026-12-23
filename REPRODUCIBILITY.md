@@ -200,6 +200,7 @@ python verification/verify_video_split.py          # needs the extracted frames 
 python verification/reproduce_balanced_pool.py
 python verification/crossdomain_image_counts.py
 python verification/diag_modelb_memorization.py    # needs the classifier checkpoints and crops
+python verification/paired_mcnemar_tests.py
 ```
 
 Their outputs are in `verification/logs/`.
@@ -214,5 +215,6 @@ Their outputs are in `verification/logs/`.
   all 1,582 detections are recovered, but one detection (confidence 0.25001 vs 0.24993) falls on
   the other side of the 0.25 threshold. The published cache is therefore the reference input for
   every reported number.
-- **Paired tests.** The McNemar analyses were computed on the published caches. Their scripts are
-  not included.
+- **Paired tests.** The McNemar tests of CONFIG-A against the baseline at 0.50 (in-domain per
+  category, cross-domain overall and per replica subtype) are recomputed from the published caches
+  by `verification/paired_mcnemar_tests.py` (exact two-sided binomial test, standard library only).

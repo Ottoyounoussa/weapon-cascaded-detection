@@ -1,0 +1,10 @@
+In-domain test split (per-frame false alarm)
+confusion_sans_arme    n= 471  baseline@0.50  14 ( 2.97 %)  CONFIG-A  10 ( 2.12 %)  only baseline   8  only CONFIG-A   4  McNemar exact p = 0.388
+confusion_pure         n= 579  baseline@0.50   3 ( 0.52 %)  CONFIG-A   4 ( 0.69 %)  only baseline   1  only CONFIG-A   2  McNemar exact p = 1.000
+armes_propres          n= 905  baseline@0.50  10 ( 1.10 %)  CONFIG-A  18 ( 1.99 %)  only baseline   1  only CONFIG-A   9  McNemar exact p = 0.021
+background_pur         n= 403  baseline@0.50   9 ( 2.23 %)  CONFIG-A   5 ( 1.24 %)  only baseline   5  only CONFIG-A   1  McNemar exact p = 0.219
+
+Cross-domain AI Weapons (per-image false alarm)
+all                    n= 256  baseline@0.50  25 ( 9.77 %)  CONFIG-A  17 ( 6.64 %)  only baseline  13  only CONFIG-A   5  McNemar exact p = 0.096
+Airsoft Gun            n= 117  baseline@0.50  12 (10.26 %)  CONFIG-A   9 ( 7.69 %)  only baseline   6  only CONFIG-A   3  McNemar exact p = 0.508
+Toy Gun                n= 139  baseline@0.50  13 ( 9.35 %)  CONFIG-A   8 ( 5.76 %)  only baseline   7  only CONFIG-A   2  McNemar exact p = 0.180

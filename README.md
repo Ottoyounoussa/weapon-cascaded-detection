@@ -30,20 +30,23 @@ The verifier is a **boolean filter**: a kept detection keeps its YOLO score, and
 
 | Metric | Baseline YOLOv8s @ 0.25 | CONFIG-A |
 |---|---|---|
-| FPR `confusion_sans_arme` (confusable object, no firearm; n = 471) | 5.94 % [4.03, 8.07] | 2.12 % [0.85, 3.40] |
-| FPR `confusion_pure` (firearm + confusable object; n = 579) | 1.55 % [0.69, 2.59] | 0.69 % [0.17, 1.38] |
-| FPR `armes_propres` (firearm, no confusable object; n = 905) | 2.43 % [1.44, 3.43] | 1.99 % [1.10, 2.87] |
-| FPR `background_pur` (neither; n = 403) | 3.97 % [2.23, 5.71] | 1.24 % [0.25, 2.23] |
+| FPR `confusion_sans_arme` = *confusion_without_gun* (confusable object, no firearm; n = 471) | 5.94 % [4.03, 8.07] | 2.12 % [0.85, 3.40] |
+| FPR `confusion_pure` = *confusion_pure* (firearm + confusable object; n = 579) | 1.55 % [0.69, 2.59] | 0.69 % [0.17, 1.38] |
+| FPR `armes_propres` = *clean_firearms* (firearm, no confusable object; n = 905) | 2.43 % [1.44, 3.43] | 1.99 % [1.10, 2.87] |
+| FPR `background_pur` = *pure_background* (neither; n = 403) | 3.97 % [2.23, 5.71] | 1.24 % [0.25, 2.23] |
 | mAP50 | 0.8809 [0.8641, 0.8978] | 0.8376 [0.8214, 0.8582] |
 | Precision / Recall | 0.9600 / 0.8772 | 0.9736 / 0.8394 |
 
 Cross-domain (AI Weapons, 256 photographs of firearm replicas, every detection is a false alarm):
 image-level false-alarm rate at confidence 0.25 goes from **14.45 % [10.16, 19.14]** to
-**6.64 % [3.52, 9.77]** (37 → 17 images, −54.1 %).
+**6.64 % [3.52, 9.77]** (37 → 17 images, −54.1 %). Against the baseline at confidence 0.50
+(25/256 = 9.77 %) the reduction is −32 % (13 images flagged only by the baseline, 5 only by
+CONFIG-A; exact McNemar p = 0.096), see `verification/paired_mcnemar_tests.py`.
 
 Point estimates come from `results/statistics/DEFINITIVE_PIPELINE_METRICS.json` and
 `definitive_comparison_q2_raw.json`; intervals from `results/statistics/ci_metrics_config_a.json`.
-Category identifiers are kept as they appear in the code and data files.
+Category identifiers are kept as they appear in the code and data files; the names used in the
+paper are given in italics.
 
 ## Repository layout
 
@@ -56,7 +59,8 @@ scripts/train/         detector fine-tuning (Ultralytics) and classifier trainin
 scripts/eval/          stratified FPR, full pipeline, CONFIG-A/B/C, conservative variant, cross-domain, bootstrap, timing, error analysis,
                        classifier threshold sweep and ensemble evaluation
 scripts/figures/       Pareto/trade-off figure, qualitative figure (selection + rendering)
-verification/          independent checks (video-disjoint splits, balanced crop pool, cross-domain counts, classifier fit)
+verification/          independent checks (video-disjoint splits, balanced crop pool, cross-domain counts, classifier fit,
+                       paired McNemar tests against the baseline at 0.50)
 verification/logs/     result logs of the verification scripts (e.g., verify_video_split.log ending with "ALL ASSERTIONS PASSED")
 REPRODUCIBILITY.md     reproducibility notes: environment, figure checksums,
                        chain of custody for Figure 5, verification commands
@@ -165,7 +169,8 @@ are available from the corresponding author upon reasonable request.
 ### In-domain: Ruiz-Santaquiteria firearm video dataset
 - Repository: https://data.mendeley.com/datasets/bbzpxhd22j/2
 - DOI: 10.17632/bbzpxhd22j.2
-- Reference: Ruiz-Santaquiteria, J. et al. (2024). "A video dataset for firearm detection".
+- Reference: Ruiz-Santaquiteria, J., Muñoz, J.D., Maigler, F.J., Deniz, O. and Bueno, G. (2024).
+  "Firearm-related action recognition and object detection dataset for video surveillance systems".
   Data in Brief, 52, 110030. DOI: 10.1016/j.dib.2024.110030
 - License: CC BY-NC 3.0
 
