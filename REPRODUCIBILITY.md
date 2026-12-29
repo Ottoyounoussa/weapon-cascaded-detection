@@ -149,7 +149,7 @@ against each other.
 | 2 | `figures/fig2_classifier_ablation.png` | `8ed5d6c868f34551ab9738a3847ec9d2` |
 | 3 | `figures/fig3_fpr_stratified.png` | `bbcca7b5a3ea4b551db7cf8bac1d098f` |
 | 4 | `figures/fig4_cross_domain.png` | `eb82b5f2b53fa94b9b37628492e1a054` |
-| 5 | `figures/fig5_pareto_tradeoff.png` | `d7ce1e67b5619d2b49a5e6c5bd9782d5` |
+| 5 | `figures/fig5_pareto_tradeoff.png` | `3be9db70da5067b48d6847418a361919` |
 | 6 | `figures/fig6_qualitative_examples.png` | `b4fc6d8135e011eaf244c73dd531ed15` |
 
 ### Chain of custody for Figure 5 (Pareto front)
@@ -160,35 +160,55 @@ Frozen detector and Model B checkpoints
        raw per-frame predictions on the 2,358 test frames
        (produced by scripts/pipeline/compare_thresholded_baseline.py;
         MD5 4ca00748272cd251a57e12b0ad4bada9)
-  → results/statistics/{DEFINITIVE_PIPELINE_METRICS, definitive_comparison_q2_raw,
-                        conservative_metrics, pareto_v2_raw}.json
-       (produced by scripts/eval/definitive_pipeline_evaluation.py,
-        scripts/eval/definitive_comparison_q2.py,
-        scripts/eval/evaluate_conservative_pipeline.py,
-        scripts/figures/render_pareto_v2.py)
+  → results/statistics/baseline_sweep.json
+       recall and mean FP-R of the baseline at every threshold from 0.25 to 0.75,
+       CONFIG-A and CONFIG-A-Conservative
+       (produced by scripts/baseline_sweep.py; MD5 aea2665b9754a04db7dd766c02b6fc54)
   → figures/fig5_pareto_tradeoff.png
-       (produced by scripts/figures/render_fig5_pareto_tradeoff.py;
-        MD5 d7ce1e67b5619d2b49a5e6c5bd9782d5)
+       (produced by scripts/make_fig5_pareto.py from 12 of the thresholds;
+        MD5 3be9db70da5067b48d6847418a361919)
 ```
+
+The earlier four-threshold version of the figure (baselines at 0.10, 0.25, 0.50 and 0.75; MD5
+`d7ce1e67b5619d2b49a5e6c5bd9782d5`) is produced by `scripts/figures/render_fig5_pareto_tradeoff.py`
+from `DEFINITIVE_PIPELINE_METRICS.json`, `definitive_comparison_q2_raw.json`,
+`conservative_metrics.json` and `pareto_v2_raw.json`; it is written to
+`figures/fig5_pareto_four_thresholds.png` and is not shipped.
+
+### Statistical result files
+
+| File | Produced by | MD5 |
+|---|---|---|
+| `results/statistics/baseline_sweep.json` | `scripts/baseline_sweep.py` | `aea2665b9754a04db7dd766c02b6fc54` |
+| `results/statistics/video_level_ci.json` | `scripts/video_level_ci.py` | `6d62124e2cd8ae00c8606bb0531aae61` |
+| `results/statistics/mcnemar_video_level.json` | `scripts/mcnemar_video_level.py` | `4ecbb4042b728a4006d77cb3522feadc` |
+
+All three read only `results/in_domain/pipeline_raw_cache.json` (MD5 `4ca00748272cd251a57e12b0ad4bada9`)
+and `results/cross_domain/crossdomain_raw_cache.json` (MD5 `01f2379186f48f066a0be57281f5ac49`).
 
 ### Environment and commands
 
-Byte-identical figures were obtained with matplotlib 3.11.2 (pip wheel, Python >= 3.11), numpy 2.2.6
-and the serif font resolving to Liberation Serif. Another matplotlib version or font gives figures
-with the same plotted content but a different MD5.
+Figures 1 to 4 and 6 were obtained byte-identically with matplotlib 3.11.2 (pip wheel, Python >= 3.11),
+numpy 2.2.6 and the serif font resolving to Liberation Serif. Figure 5 was obtained with Python 3.10.19,
+matplotlib 3.10.8, numpy 2.2.6, torch 2.5.1, ultralytics 8.4.115 and the DejaVu Sans font. Another
+matplotlib version or font gives figures with the same plotted content but a different MD5; the JSON
+result files do not depend on the plotting environment.
 
 ```bash
 pip install -r requirements.txt
-python scripts/figures/render_fig5_pareto_tradeoff.py
-md5sum figures/fig5_pareto_tradeoff.png
-# expected: d7ce1e67b5619d2b49a5e6c5bd9782d5
+python scripts/baseline_sweep.py
+python scripts/video_level_ci.py
+python scripts/mcnemar_video_level.py
+python scripts/make_fig5_pareto.py
+md5sum figures/fig5_pareto_tradeoff.png results/statistics/{baseline_sweep,video_level_ci,mcnemar_video_level}.json
+# expected: 3be9db70da5067b48d6847418a361919 (Fig. 5) and the MD5s of the table above
 ```
 
 The Figure 5 embedded in the manuscript DOCX can be checked with:
 
 ```bash
 unzip -p <manuscript.docx> word/media/image8.png | md5sum
-# expected: d7ce1e67b5619d2b49a5e6c5bd9782d5
+# expected: 3be9db70da5067b48d6847418a361919
 ```
 
 If the media are numbered differently, hash every file under `word/media/`: one of them must match.
@@ -218,3 +238,6 @@ Their outputs are in `verification/logs/`.
 - **Paired tests.** The McNemar tests of CONFIG-A against the baseline at 0.50 (in-domain per
   category, cross-domain overall and per replica subtype) are recomputed from the published caches
   by `verification/paired_mcnemar_tests.py` (exact two-sided binomial test, standard library only).
+  These tests treat frames as independent. The clustered versions (Durkalski et al., 2003; sign-flip
+  permutation within clips; binary per-clip McNemar), with clips or videos as clusters, are computed by
+  `scripts/mcnemar_video_level.py`; the video-level bootstrap intervals by `scripts/video_level_ci.py`.

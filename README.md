@@ -26,15 +26,15 @@ The verifier is a **boolean filter**: a kept detection keeps its YOLO score, and
 | **CONFIG-A-Conservative** | keep if `conf ≥ 0.25` **and** (`conf ≥ 0.75` **or** `P(FP) < 0.50`) | recall-preserving variant |
 | CONFIG-B / CONFIG-C | same filter with entry threshold 0.10 / 0.05 | reported for comparison only |
 
-## Main results (test split, 2,358 frames; percentile bootstrap, 1,000 resamples, seed 42)
+## Main results (test split, 2,358 frames from 61 clips; video-level percentile bootstrap, 1,000 resamples, seed 42)
 
 | Metric | Baseline YOLOv8s @ 0.25 | CONFIG-A |
 |---|---|---|
-| FPR `confusion_sans_arme` = *confusion_without_gun* (confusable object, no firearm; n = 471) | 5.94 % [4.03, 8.07] | 2.12 % [0.85, 3.40] |
-| FPR `confusion_pure` = *confusion_pure* (firearm + confusable object; n = 579) | 1.55 % [0.69, 2.59] | 0.69 % [0.17, 1.38] |
-| FPR `armes_propres` = *clean_firearms* (firearm, no confusable object; n = 905) | 2.43 % [1.44, 3.43] | 1.99 % [1.10, 2.87] |
-| FPR `background_pur` = *pure_background* (neither; n = 403) | 3.97 % [2.23, 5.71] | 1.24 % [0.25, 2.23] |
-| mAP50 | 0.8809 [0.8641, 0.8978] | 0.8376 [0.8214, 0.8582] |
+| FPR `confusion_sans_arme` = *confusion_without_gun* (confusable object, no firearm; n = 471) | 5.94 % [3.04, 11.02] | 2.12 % [0.70, 4.11] |
+| FPR `confusion_pure` = *confusion_pure* (firearm + confusable object; n = 579) | 1.55 % [0.32, 3.11] | 0.69 % [0.00, 1.72] |
+| FPR `armes_propres` = *clean_firearms* (firearm, no confusable object; n = 905) | 2.43 % [0.82, 4.39] | 1.99 % [0.38, 3.93] |
+| FPR `background_pur` = *pure_background* (neither; n = 403) | 3.97 % [2.08, 6.23] | 1.24 % [0.26, 2.33] |
+| mAP50 | 0.8809 [0.7990, 0.9456] | 0.8376 [0.7583, 0.9034] |
 | Precision / Recall | 0.9600 / 0.8772 | 0.9736 / 0.8394 |
 
 Cross-domain (AI Weapons, 256 photographs of firearm replicas, every detection is a false alarm):
@@ -43,8 +43,16 @@ image-level false-alarm rate at confidence 0.25 goes from **14.45 % [10.16, 19.1
 (25/256 = 9.77 %) the reduction is −32 % (13 images flagged only by the baseline, 5 only by
 CONFIG-A; exact McNemar p = 0.096), see `verification/paired_mcnemar_tests.py`.
 
+Baseline threshold sweep (`results/statistics/baseline_sweep.json`, Fig. 5): a tuned confidence
+threshold on the baseline alone matches or exceeds CONFIG-A in-domain; thresholds 0.56 to 0.64 strictly
+dominate it on mean FP-R and recall. CONFIG-A-Conservative matches the baseline at 0.44 in-domain
+(mean FP-R 1.91 % vs 2.13 %, recall 0.872 vs 0.873; clustered McNemar p = 0.87) and reduces the AI Weapons
+false-alarm images from 29 to 18 (exact McNemar p = 0.027).
+
 Point estimates come from `results/statistics/DEFINITIVE_PIPELINE_METRICS.json` and
-`definitive_comparison_q2_raw.json`; intervals from `results/statistics/ci_metrics_config_a.json`.
+`definitive_comparison_q2_raw.json`; intervals from `results/statistics/video_level_ci.json`
+(frame-level intervals, which ignore the clustering of frames within clips, are kept in
+`ci_metrics_config_a.json`).
 Category identifiers are kept as they appear in the code and data files; the names used in the
 paper are given in italics.
 
@@ -58,7 +66,9 @@ scripts/data/          video split, frame extraction, annotation conversion, tar
 scripts/train/         detector fine-tuning (Ultralytics) and classifier training (ResNet18 ensemble and v1–v5 variants)
 scripts/eval/          stratified FPR, full pipeline, CONFIG-A/B/C, conservative variant, cross-domain, bootstrap, timing, error analysis,
                        classifier threshold sweep and ensemble evaluation
-scripts/figures/       Pareto/trade-off figure, qualitative figure (selection + rendering)
+scripts/figures/       earlier Pareto/trade-off figures, qualitative figure (selection + rendering)
+scripts/               baseline_sweep.py, video_level_ci.py, mcnemar_video_level.py (statistical analyses),
+                       make_fig5_pareto.py (Fig. 5)
 verification/          independent checks (video-disjoint splits, balanced crop pool, cross-domain counts, classifier fit,
                        paired McNemar tests against the baseline at 0.50)
 verification/logs/     result logs of the verification scripts (e.g., verify_video_split.log ending with "ALL ASSERTIONS PASSED")
@@ -113,6 +123,16 @@ identical to the files in `results/statistics/`.
 build_targeted_dataset`, then `scripts/train/train_baseline_targeted.py`, then the scripts in
 `scripts/eval/`. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for all hyper-parameters, seeds and
 known gaps.
+
+### Reproducing statistical analyses
+
+These scripts read only the inference caches in `results/` and write to `results/statistics/`
+(Fig. 5 to `figures/`):
+
+- Baseline threshold sweep: `python scripts/baseline_sweep.py`
+- Video-level confidence intervals: `python scripts/video_level_ci.py`
+- Clustered McNemar tests (Durkalski 2003): `python scripts/mcnemar_video_level.py`
+- Fig. 5 Pareto tradeoff: `python scripts/make_fig5_pareto.py` (run after `baseline_sweep.py`)
 
 ### Training the ResNet18 verifier from scratch
 
@@ -179,6 +199,11 @@ are available from the corresponding author upon reasonable request.
 - URL: https://universe.roboflow.com/platinum-pythons/ai-weapons
 - Exported: 2023-09-01
 - License: CC BY 4.0
+
+## References
+
+- Durkalski, V.L., Palesch, Y.Y., Lipsitz, S.R., Rust, P.F. (2003). "Analysis of clustered matched-pair
+  data." Statistics in Medicine, 22(15): 2417-2428. DOI: 10.1002/sim.1438
 
 ## License
 

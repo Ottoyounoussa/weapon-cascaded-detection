@@ -17,7 +17,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 SRC = cfg.REPO_ROOT / "results" / "statistics" / "pareto_v2_raw.json"
-OUT = cfg.REPO_ROOT / "figures" / "fig5_pareto_tradeoff.png"
+OUT = cfg.REPO_ROOT / "figures" / "fig5_pareto_four_thresholds.png"  # earlier version; the current Fig. 5 is made by scripts/make_fig5_pareto.py
 CM = 1 / 2.54
 # key in the data file -> (display name, marker, colour, label offset in points)
 POINTS = {

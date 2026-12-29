@@ -1,0 +1,582 @@
+{
+ "CONFIG-A": {
+  "fp_frames": {
+   "confusion_sans_arme": 10,
+   "confusion_pure": 4,
+   "armes_propres": 18,
+   "background_pur": 5
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.5109084006392435,
+  "recall": 0.8394466546239099,
+  "recall_gt_iou50": 0.8450134770889488,
+  "map50": 0.8375944938226417,
+  "n_detections": 1293,
+  "ai_weapons_false_alarm_images": 17
+ },
+ "Conservative": {
+  "fp_frames": {
+   "confusion_sans_arme": 14,
+   "confusion_pure": 4,
+   "armes_propres": 18,
+   "background_pur": 8
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.9093268440546047,
+  "recall": 0.8719470914577383,
+  "recall_gt_iou50": 0.878032345013477,
+  "map50": 0.8715410249700537,
+  "n_detections": 1349,
+  "ai_weapons_false_alarm_images": 18
+ },
+ "baseline@0.25": {
+  "fp_frames": {
+   "confusion_sans_arme": 28,
+   "confusion_pure": 9,
+   "armes_propres": 22,
+   "background_pur": 16
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 3.475091249536323,
+  "recall": 0.8772058650384773,
+  "recall_gt_iou50": 0.8888140161725068,
+  "map50": 0.8809233218035085,
+  "n_detections": 1400,
+  "ai_weapons_false_alarm_images": 37
+ },
+ "baseline@0.26": {
+  "fp_frames": {
+   "confusion_sans_arme": 28,
+   "confusion_pure": 9,
+   "armes_propres": 22,
+   "background_pur": 15
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 3.413056510082228,
+  "recall": 0.8772058650384773,
+  "recall_gt_iou50": 0.8888140161725068,
+  "map50": 0.8809233218035085,
+  "n_detections": 1398,
+  "ai_weapons_false_alarm_images": 37
+ },
+ "baseline@0.28": {
+  "fp_frames": {
+   "confusion_sans_arme": 26,
+   "confusion_pure": 8,
+   "armes_propres": 22,
+   "background_pur": 15
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 3.2637215046368637,
+  "recall": 0.8772058650384773,
+  "recall_gt_iou50": 0.887466307277628,
+  "map50": 0.8809233218035085,
+  "n_detections": 1391,
+  "ai_weapons_false_alarm_images": 37
+ },
+ "baseline@0.30": {
+  "fp_frames": {
+   "confusion_sans_arme": 24,
+   "confusion_pure": 6,
+   "armes_propres": 19,
+   "background_pur": 15
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 2.988335678095878,
+  "recall": 0.8772058650384773,
+  "recall_gt_iou50": 0.8854447439353099,
+  "map50": 0.8763042741844609,
+  "n_detections": 1380,
+  "ai_weapons_false_alarm_images": 37
+ },
+ "baseline@0.32": {
+  "fp_frames": {
+   "confusion_sans_arme": 24,
+   "confusion_pure": 6,
+   "armes_propres": 19,
+   "background_pur": 14
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 2.9263009386417833,
+  "recall": 0.8772058650384773,
+  "recall_gt_iou50": 0.883423180592992,
+  "map50": 0.8763042741844609,
+  "n_detections": 1375,
+  "ai_weapons_false_alarm_images": 36
+ },
+ "baseline@0.34": {
+  "fp_frames": {
+   "confusion_sans_arme": 23,
+   "confusion_pure": 6,
+   "armes_propres": 17,
+   "background_pur": 13
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 2.7559390241398893,
+  "recall": 0.8772058650384773,
+  "recall_gt_iou50": 0.883423180592992,
+  "map50": 0.8763042741844609,
+  "n_detections": 1371,
+  "ai_weapons_false_alarm_images": 33
+ },
+ "baseline@0.36": {
+  "fp_frames": {
+   "confusion_sans_arme": 22,
+   "confusion_pure": 6,
+   "armes_propres": 15,
+   "background_pur": 11
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 2.5235423701839004,
+  "recall": 0.8790115906575805,
+  "recall_gt_iou50": 0.8820754716981132,
+  "map50": 0.8763042741844609,
+  "n_detections": 1364,
+  "ai_weapons_false_alarm_images": 32
+ },
+ "baseline@0.38": {
+  "fp_frames": {
+   "confusion_sans_arme": 22,
+   "confusion_pure": 6,
+   "armes_propres": 14,
+   "background_pur": 10
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 2.433883321337541,
+  "recall": 0.878305375968315,
+  "recall_gt_iou50": 0.8814016172506739,
+  "map50": 0.8763042741844609,
+  "n_detections": 1361,
+  "ai_weapons_false_alarm_images": 31
+ },
+ "baseline@0.40": {
+  "fp_frames": {
+   "confusion_sans_arme": 21,
+   "confusion_pure": 6,
+   "armes_propres": 14,
+   "background_pur": 10
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 2.3808047650742714,
+  "recall": 0.8768929465897839,
+  "recall_gt_iou50": 0.8800539083557951,
+  "map50": 0.8715761028500293,
+  "n_detections": 1358,
+  "ai_weapons_false_alarm_images": 30
+ },
+ "baseline@0.42": {
+  "fp_frames": {
+   "confusion_sans_arme": 20,
+   "confusion_pure": 5,
+   "armes_propres": 13,
+   "background_pur": 10
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 2.2569240064999105,
+  "recall": 0.8768929465897839,
+  "recall_gt_iou50": 0.8800539083557951,
+  "map50": 0.8715761028500293,
+  "n_detections": 1355,
+  "ai_weapons_false_alarm_images": 30
+ },
+ "baseline@0.44": {
+  "fp_frames": {
+   "confusion_sans_arme": 19,
+   "confusion_pure": 4,
+   "armes_propres": 12,
+   "background_pur": 10
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 2.1330432479255506,
+  "recall": 0.872717543246549,
+  "recall_gt_iou50": 0.876010781671159,
+  "map50": 0.8715761028500293,
+  "n_detections": 1346,
+  "ai_weapons_false_alarm_images": 29
+ },
+ "baseline@0.46": {
+  "fp_frames": {
+   "confusion_sans_arme": 15,
+   "confusion_pure": 4,
+   "armes_propres": 11,
+   "background_pur": 9
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.8310699740261127,
+  "recall": 0.8693102393849379,
+  "recall_gt_iou50": 0.8726415094339622,
+  "map50": 0.8667953271333344,
+  "n_detections": 1334,
+  "ai_weapons_false_alarm_images": 27
+ },
+ "baseline@0.48": {
+  "fp_frames": {
+   "confusion_sans_arme": 14,
+   "confusion_pure": 4,
+   "armes_propres": 10,
+   "background_pur": 9
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.7503671083705776,
+  "recall": 0.8665472654202342,
+  "recall_gt_iou50": 0.8699460916442049,
+  "map50": 0.8667953271333344,
+  "n_detections": 1328,
+  "ai_weapons_false_alarm_images": 26
+ },
+ "baseline@0.50": {
+  "fp_frames": {
+   "confusion_sans_arme": 14,
+   "confusion_pure": 3,
+   "armes_propres": 10,
+   "background_pur": 9
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.7071892154517523,
+  "recall": 0.8644905061447958,
+  "recall_gt_iou50": 0.8679245283018868,
+  "map50": 0.8570797281178659,
+  "n_detections": 1324,
+  "ai_weapons_false_alarm_images": 25
+ },
+ "baseline@0.52": {
+  "fp_frames": {
+   "confusion_sans_arme": 14,
+   "confusion_pure": 3,
+   "armes_propres": 9,
+   "background_pur": 8
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.6175301666053927,
+  "recall": 0.8609594326984682,
+  "recall_gt_iou50": 0.8645552560646901,
+  "map50": 0.8570784110680574,
+  "n_detections": 1317,
+  "ai_weapons_false_alarm_images": 23
+ },
+ "baseline@0.54": {
+  "fp_frames": {
+   "confusion_sans_arme": 12,
+   "confusion_pure": 3,
+   "armes_propres": 9,
+   "background_pur": 8
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.5113730540788535,
+  "recall": 0.8582583435261226,
+  "recall_gt_iou50": 0.8618598382749326,
+  "map50": 0.8522693832902797,
+  "n_detections": 1311,
+  "ai_weapons_false_alarm_images": 22
+ },
+ "baseline@0.56": {
+  "fp_frames": {
+   "confusion_sans_arme": 11,
+   "confusion_pure": 3,
+   "armes_propres": 9,
+   "background_pur": 7
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.3962597583614895,
+  "recall": 0.8534386102859806,
+  "recall_gt_iou50": 0.8571428571428571,
+  "map50": 0.8522693832902797,
+  "n_detections": 1302,
+  "ai_weapons_false_alarm_images": 18
+ },
+ "baseline@0.58": {
+  "fp_frames": {
+   "confusion_sans_arme": 10,
+   "confusion_pure": 2,
+   "armes_propres": 6,
+   "background_pur": 6
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.1550956415485045,
+  "recall": 0.8520880656998078,
+  "recall_gt_iou50": 0.8557951482479784,
+  "map50": 0.8522693087407452,
+  "n_detections": 1294,
+  "ai_weapons_false_alarm_images": 14
+ },
+ "baseline@0.60": {
+  "fp_frames": {
+   "confusion_sans_arme": 10,
+   "confusion_pure": 2,
+   "armes_propres": 6,
+   "background_pur": 6
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.1550956415485045,
+  "recall": 0.8486188770458385,
+  "recall_gt_iou50": 0.8524258760107817,
+  "map50": 0.8474115827416933,
+  "n_detections": 1289,
+  "ai_weapons_false_alarm_images": 13
+ },
+ "baseline@0.62": {
+  "fp_frames": {
+   "confusion_sans_arme": 9,
+   "confusion_pure": 1,
+   "armes_propres": 6,
+   "background_pur": 6
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 1.0588391923664093,
+  "recall": 0.8459177878734929,
+  "recall_gt_iou50": 0.8497304582210242,
+  "map50": 0.8424663023039367,
+  "n_detections": 1283,
+  "ai_weapons_false_alarm_images": 12
+ },
+ "baseline@0.64": {
+  "fp_frames": {
+   "confusion_sans_arme": 8,
+   "confusion_pure": 1,
+   "armes_propres": 3,
+   "background_pur": 6
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 0.922887707926344,
+  "recall": 0.8432785834935057,
+  "recall_gt_iou50": 0.8470350404312669,
+  "map50": 0.8424663023039367,
+  "n_detections": 1275,
+  "ai_weapons_false_alarm_images": 11
+ },
+ "baseline@0.66": {
+  "fp_frames": {
+   "confusion_sans_arme": 8,
+   "confusion_pure": 1,
+   "armes_propres": 2,
+   "background_pur": 6
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 0.8952633985340788,
+  "recall": 0.8374177296289824,
+  "recall_gt_iou50": 0.8409703504043127,
+  "map50": 0.8326033320813206,
+  "n_detections": 1265,
+  "ai_weapons_false_alarm_images": 9
+ },
+ "baseline@0.68": {
+  "fp_frames": {
+   "confusion_sans_arme": 8,
+   "confusion_pure": 1,
+   "armes_propres": 2,
+   "background_pur": 6
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 0.8952633985340788,
+  "recall": 0.8326598811811987,
+  "recall_gt_iou50": 0.8362533692722371,
+  "map50": 0.8326018407806803,
+  "n_detections": 1258,
+  "ai_weapons_false_alarm_images": 7
+ },
+ "baseline@0.70": {
+  "fp_frames": {
+   "confusion_sans_arme": 7,
+   "confusion_pure": 1,
+   "armes_propres": 2,
+   "background_pur": 5
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 0.7801501028167149,
+  "recall": 0.8251390587687111,
+  "recall_gt_iou50": 0.8288409703504043,
+  "map50": 0.8227419436528152,
+  "n_detections": 1245,
+  "ai_weapons_false_alarm_images": 5
+ },
+ "baseline@0.72": {
+  "fp_frames": {
+   "confusion_sans_arme": 7,
+   "confusion_pure": 1,
+   "armes_propres": 1,
+   "background_pur": 5
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 0.7525257934244497,
+  "recall": 0.8169739064593162,
+  "recall_gt_iou50": 0.8207547169811321,
+  "map50": 0.8128653065517573,
+  "n_detections": 1232,
+  "ai_weapons_false_alarm_images": 4
+ },
+ "baseline@0.74": {
+  "fp_frames": {
+   "confusion_sans_arme": 6,
+   "confusion_pure": 0,
+   "armes_propres": 1,
+   "background_pur": 5
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 0.6562693442423545,
+  "recall": 0.8059838953928593,
+  "recall_gt_iou50": 0.8099730458221024,
+  "map50": 0.8029891505290219,
+  "n_detections": 1214,
+  "ai_weapons_false_alarm_images": 4
+ },
+ "baseline@0.75": {
+  "fp_frames": {
+   "confusion_sans_arme": 6,
+   "confusion_pure": 0,
+   "armes_propres": 1,
+   "background_pur": 5
+  },
+  "n_frames": {
+   "confusion_sans_arme": 471,
+   "confusion_pure": 579,
+   "armes_propres": 905,
+   "background_pur": 403
+  },
+  "mean_fpr_pct": 0.6562693442423545,
+  "recall": 0.7970506436018405,
+  "recall_gt_iou50": 0.8012129380053908,
+  "map50": 0.7930831672139991,
+  "n_detections": 1201,
+  "ai_weapons_false_alarm_images": 3
+ }
+}
