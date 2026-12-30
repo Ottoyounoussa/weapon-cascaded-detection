@@ -66,9 +66,9 @@ scripts/data/          video split, frame extraction, annotation conversion, tar
 scripts/train/         detector fine-tuning (Ultralytics) and classifier training (ResNet18 ensemble and v1–v5 variants)
 scripts/eval/          stratified FPR, full pipeline, CONFIG-A/B/C, conservative variant, cross-domain, bootstrap, timing, error analysis,
                        classifier threshold sweep and ensemble evaluation
-scripts/figures/       earlier Pareto/trade-off figures, qualitative figure (selection + rendering)
+scripts/figures/       earlier Pareto/trade-off figures, earlier in-domain qualitative figure (selection + rendering)
 scripts/               baseline_sweep.py, video_level_ci.py, mcnemar_video_level.py (statistical analyses),
-                       make_fig5_pareto.py (Fig. 5)
+                       make_fig5_pareto.py (Fig. 5), make_fig6_qualitative.py (Fig. 6)
 verification/          independent checks (video-disjoint splits, balanced crop pool, cross-domain counts, classifier fit,
                        paired McNemar tests against the baseline at 0.50)
 verification/logs/     result logs of the verification scripts (e.g., verify_video_split.log ending with "ALL ASSERTIONS PASSED")
@@ -78,7 +78,7 @@ data/                  split definition, targeted-subset manifest, classifier cr
 results/               reference outputs: statistics, per-frame/per-image results, raw inference caches, detector training log, classifier summaries
 docs/                  archived training report of the final classifier (Model B, ensemble comparison) and the crop-dataset generation report (REHEAD_DATASET_REPORT.md)
 figures/               Fig. 1 pipeline diagram, Fig. 2 classifier ablation, Fig. 3 stratified FPR,
-                       Fig. 4 cross-domain FPR, Fig. 5 Pareto trade-off, Fig. 6 qualitative examples
+                       Fig. 4 cross-domain FPR, Fig. 5 Pareto trade-off, Fig. 6 cross-domain qualitative examples
 ```
 
 ## Setup
@@ -126,13 +126,14 @@ known gaps.
 
 ### Reproducing statistical analyses
 
-These scripts read only the inference caches in `results/` and write to `results/statistics/`
-(Fig. 5 to `figures/`):
+These scripts read the inference caches in `results/` and write to `results/statistics/`
+(Fig. 5 and Fig. 6 to `figures/`); only Fig. 6 also needs the AI Weapons images (`JCS_AI_WEAPONS_ROOT`):
 
 - Baseline threshold sweep: `python scripts/baseline_sweep.py`
 - Video-level confidence intervals: `python scripts/video_level_ci.py`
 - Clustered McNemar tests (Durkalski 2003): `python scripts/mcnemar_video_level.py`
 - Fig. 5 Pareto tradeoff: `python scripts/make_fig5_pareto.py` (run after `baseline_sweep.py`)
+- Fig. 6 cross-domain qualitative: `python scripts/make_fig6_qualitative.py`
 
 ### Training the ResNet18 verifier from scratch
 
@@ -174,11 +175,12 @@ contrast 0.3, saturation 0.2), RandomAffine (rotation ±10°, translation 10 %),
   reproduce the released checkpoints bit-for-bit. The inference caches shipped in `results/` make every
   reported number exactly reproducible without re-training.
 - **Images, frames and crops are not redistributed.** The source video shows identifiable actors;
-  obtain the datasets from their original providers.
+  obtain the datasets from their original providers. The only exception is Fig. 6, which reproduces
+  six AI Weapons images (CC BY 4.0, see Datasets).
 - Comments and docstrings are in English; some printed messages and plot labels in the scripts are still in French.
-- Figure 1 (method diagram) is included as an image only. Figures 2–5 are regenerated from the
-  files in `results/` by `scripts/figures/render_fig{2,3,4,5}_*.py` (CPU only); Figure 6 by
-  `scripts/figures/select_qualitative_examples.py` + `render_qualitative_figure.py` (needs the test images).
+- Figure 1 (method diagram) is included as an image only. Figures 2–4 are regenerated from the
+  files in `results/` by `scripts/figures/render_fig{2,3,4}_*.py` (CPU only); Figure 5 by
+  `scripts/make_fig5_pareto.py`; Figure 6 by `scripts/make_fig6_qualitative.py` (needs the AI Weapons images).
 
 ### Trained model weights
 Trained model weights (YOLOv8s baseline detector and ResNet18 Model B classifier) 
@@ -199,6 +201,10 @@ are available from the corresponding author upon reasonable request.
 - URL: https://universe.roboflow.com/platinum-pythons/ai-weapons
 - Exported: 2023-09-01
 - License: CC BY 4.0
+- Fig. 6 reproduces 6 images from AI Weapons (platinum-pythons/ai-weapons v40, CC BY 4.0), compatible
+  with this article's publication licence. Changes made for display: cropping, 3x3 median filtering,
+  contrast equalisation of dark images and pixelation of one face; file names are listed in
+  `results/statistics/fig6_qualitative_selection.json`.
 
 ## References
 

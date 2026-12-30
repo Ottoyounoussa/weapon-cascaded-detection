@@ -1,0 +1,227 @@
+{
+ "source": "Roboflow Universe platinum-pythons/ai-weapons v40 (CC BY 4.0)",
+ "baseline": "conf >= 0.44",
+ "conservative": "conf >= 0.25 and (conf >= 0.75 or P(FP) < 0.50)",
+ "display_processing": "3x3 median filter on all panels (removes salt-and-pepper augmentation noise present in the dataset export); CLAHE + gamma on luminance for panels with mean luma < 90 (d, f, c); crops keep every drawn box; detections were computed on the unprocessed images",
+ "selection_notes": {
+  "rule": "Images with an identifiable minor or of uncertain age, and images of commercial origin (packaging, studio or product shots, watermarks, brand logos, film stills) were excluded by visual inspection of all 34 discordant images (16 removed, 13 shared, 5 added alarms). Group A: two highest-confidence images per class.",
+  "panel_b": "img_1546 preferred to img_438 (same noise level, mean luma 43, box covers the grip and the area below the replica)",
+  "panel_d": "cropped to y 420-1572 (4:3); face pixelated",
+  "panel_e": "cropped to y 0-900 (all three boxes inside)",
+  "panel_f": "only eligible image of the added-alarm group; cropped to x 255-580; the helmeted head (seen from behind) lies outside the crop"
+ },
+ "png_md5": "6fd29fd17e406c0f7f6681b3537a5172",
+ "panels": [
+  {
+   "panel": "a",
+   "group": "A",
+   "ai_weapons_class": "Airsoft Gun",
+   "image": "original_size_img_106_jpg.rf.a9902f4306ab357e09d4bc3fd7d70daf.jpg",
+   "display_crop_xyxy": [
+    0,
+    0,
+    602,
+    428
+   ],
+   "mean_luma_raw": 117.4,
+   "face_regions_pixelated_xyxy": [],
+   "detections_conf_ge_0.25": [
+    {
+     "conf": 0.5639,
+     "p_fp": 0.926,
+     "box_xyxy": [
+      170.7,
+      186.3,
+      268.7,
+      355.9
+     ],
+     "baseline_0.44": true,
+     "conservative_kept": false
+    }
+   ],
+   "baseline_alarm": true,
+   "conservative_alarm": false
+  },
+  {
+   "panel": "b",
+   "group": "A",
+   "ai_weapons_class": "Airsoft Gun",
+   "image": "original_size_img_1546_jpg.rf.0c2404daf1033a0c10862c4e4ee9f922.jpg",
+   "display_crop_xyxy": [
+    0,
+    24,
+    480,
+    336
+   ],
+   "mean_luma_raw": 123.4,
+   "face_regions_pixelated_xyxy": [],
+   "detections_conf_ge_0.25": [
+    {
+     "conf": 0.4795,
+     "p_fp": 0.5774,
+     "box_xyxy": [
+      214.2,
+      93.3,
+      365.4,
+      194.8
+     ],
+     "baseline_0.44": true,
+     "conservative_kept": false
+    }
+   ],
+   "baseline_alarm": true,
+   "conservative_alarm": false
+  },
+  {
+   "panel": "c",
+   "group": "A",
+   "ai_weapons_class": "Toy Gun",
+   "image": "original_size_img_275_jpg.rf.4cfdf8fb86c36f59f0445838e2653343.jpg",
+   "display_crop_xyxy": [
+    0,
+    0,
+    1440,
+    960
+   ],
+   "mean_luma_raw": 79.3,
+   "face_regions_pixelated_xyxy": [],
+   "detections_conf_ge_0.25": [
+    {
+     "conf": 0.5921,
+     "p_fp": 0.9923,
+     "box_xyxy": [
+      372.0,
+      494.2,
+      696.7,
+      653.0
+     ],
+     "baseline_0.44": true,
+     "conservative_kept": false
+    }
+   ],
+   "baseline_alarm": true,
+   "conservative_alarm": false
+  },
+  {
+   "panel": "d",
+   "group": "A",
+   "ai_weapons_class": "Toy Gun",
+   "image": "original_size_img_223_jpg.rf.33abd689eeba723a397e633a41b69992.jpg",
+   "display_crop_xyxy": [
+    0,
+    420,
+    1536,
+    1572
+   ],
+   "mean_luma_raw": 37.5,
+   "face_regions_pixelated_xyxy": [
+    [
+     450,
+     130,
+     960,
+     840
+    ]
+   ],
+   "detections_conf_ge_0.25": [
+    {
+     "conf": 0.4946,
+     "p_fp": 0.886,
+     "box_xyxy": [
+      769.0,
+      873.4,
+      1065.8,
+      1516.2
+     ],
+     "baseline_0.44": true,
+     "conservative_kept": false
+    }
+   ],
+   "baseline_alarm": true,
+   "conservative_alarm": false
+  },
+  {
+   "panel": "e",
+   "group": "B",
+   "ai_weapons_class": "Airsoft Gun",
+   "image": "original_size_img_258_jpg.rf.31d3e3a612b744f6eeb2ea1ed6588274.jpg",
+   "display_crop_xyxy": [
+    0,
+    0,
+    1200,
+    900
+   ],
+   "mean_luma_raw": 115.8,
+   "face_regions_pixelated_xyxy": [],
+   "detections_conf_ge_0.25": [
+    {
+     "conf": 0.6882,
+     "p_fp": 0.0002,
+     "box_xyxy": [
+      642.9,
+      204.0,
+      1067.6,
+      342.5
+     ],
+     "baseline_0.44": true,
+     "conservative_kept": true
+    },
+    {
+     "conf": 0.5331,
+     "p_fp": 0.0009,
+     "box_xyxy": [
+      85.9,
+      204.5,
+      453.7,
+      328.9
+     ],
+     "baseline_0.44": true,
+     "conservative_kept": true
+    },
+    {
+     "conf": 0.523,
+     "p_fp": 0.0267,
+     "box_xyxy": [
+      150.2,
+      390.0,
+      624.3,
+      529.0
+     ],
+     "baseline_0.44": true,
+     "conservative_kept": true
+    }
+   ],
+   "baseline_alarm": true,
+   "conservative_alarm": true
+  },
+  {
+   "panel": "f",
+   "group": "C",
+   "ai_weapons_class": "Airsoft Gun",
+   "image": "original_size_img_1662_jpg.rf.543d9d176b12bf969b935c6bb4216db3.jpg",
+   "display_crop_xyxy": [
+    255,
+    0,
+    580,
+    244
+   ],
+   "mean_luma_raw": 42.6,
+   "face_regions_pixelated_xyxy": [],
+   "detections_conf_ge_0.25": [
+    {
+     "conf": 0.3352,
+     "p_fp": 0.4491,
+     "box_xyxy": [
+      435.5,
+      44.5,
+      490.4,
+      243.2
+     ],
+     "baseline_0.44": false,
+     "conservative_kept": true
+    }
+   ],
+   "baseline_alarm": false,
+   "conservative_alarm": true
+  }
+ ]
+}

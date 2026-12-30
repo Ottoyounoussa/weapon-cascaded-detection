@@ -150,7 +150,7 @@ against each other.
 | 3 | `figures/fig3_fpr_stratified.png` | `bbcca7b5a3ea4b551db7cf8bac1d098f` |
 | 4 | `figures/fig4_cross_domain.png` | `eb82b5f2b53fa94b9b37628492e1a054` |
 | 5 | `figures/fig5_pareto_tradeoff.png` | `3be9db70da5067b48d6847418a361919` |
-| 6 | `figures/fig6_qualitative_examples.png` | `b4fc6d8135e011eaf244c73dd531ed15` |
+| 6 | `figures/fig6_qualitative_examples.png` | `6fd29fd17e406c0f7f6681b3537a5172` |
 
 ### Chain of custody for Figure 5 (Pareto front)
 
@@ -182,15 +182,18 @@ from `DEFINITIVE_PIPELINE_METRICS.json`, `definitive_comparison_q2_raw.json`,
 | `results/statistics/baseline_sweep.json` | `scripts/baseline_sweep.py` | `aea2665b9754a04db7dd766c02b6fc54` |
 | `results/statistics/video_level_ci.json` | `scripts/video_level_ci.py` | `6d62124e2cd8ae00c8606bb0531aae61` |
 | `results/statistics/mcnemar_video_level.json` | `scripts/mcnemar_video_level.py` | `4ecbb4042b728a4006d77cb3522feadc` |
+| `results/statistics/fig6_qualitative_selection.json` | `scripts/make_fig6_qualitative.py` | `9d75fbecd17164846d0e5c01db254073` |
 
-All three read only `results/in_domain/pipeline_raw_cache.json` (MD5 `4ca00748272cd251a57e12b0ad4bada9`)
+The first three read only `results/in_domain/pipeline_raw_cache.json` (MD5 `4ca00748272cd251a57e12b0ad4bada9`)
 and `results/cross_domain/crossdomain_raw_cache.json` (MD5 `01f2379186f48f066a0be57281f5ac49`).
+The Fig. 6 selection file is written together with Figure 6 from the cross-domain cache and six AI Weapons
+images; it lists the file names, detections, verifier scores, crops and the display-only processing.
 
 ### Environment and commands
 
-Figures 1 to 4 and 6 were obtained byte-identically with matplotlib 3.11.2 (pip wheel, Python >= 3.11),
-numpy 2.2.6 and the serif font resolving to Liberation Serif. Figure 5 was obtained with Python 3.10.19,
-matplotlib 3.10.8, numpy 2.2.6, torch 2.5.1, ultralytics 8.4.115 and the DejaVu Sans font. Another
+Figures 1 to 4 were obtained byte-identically with matplotlib 3.11.2 (pip wheel, Python >= 3.11),
+numpy 2.2.6 and the serif font resolving to Liberation Serif. Figures 5 and 6 were obtained with Python 3.10.19,
+matplotlib 3.10.8, numpy 2.2.6, torch 2.5.1, ultralytics 8.4.115, opencv-python 4.12.0 and the DejaVu Sans font. Another
 matplotlib version or font gives figures with the same plotted content but a different MD5; the JSON
 result files do not depend on the plotting environment.
 
@@ -200,8 +203,11 @@ python scripts/baseline_sweep.py
 python scripts/video_level_ci.py
 python scripts/mcnemar_video_level.py
 python scripts/make_fig5_pareto.py
-md5sum figures/fig5_pareto_tradeoff.png results/statistics/{baseline_sweep,video_level_ci,mcnemar_video_level}.json
-# expected: 3be9db70da5067b48d6847418a361919 (Fig. 5) and the MD5s of the table above
+JCS_AI_WEAPONS_ROOT=<AI Weapons export> python scripts/make_fig6_qualitative.py   # needs the images
+md5sum figures/fig5_pareto_tradeoff.png figures/fig6_qualitative_examples.png \
+       results/statistics/{baseline_sweep,video_level_ci,mcnemar_video_level,fig6_qualitative_selection}.json
+# expected: 3be9db70da5067b48d6847418a361919 (Fig. 5), 6fd29fd17e406c0f7f6681b3537a5172 (Fig. 6)
+# and the MD5s of the table above
 ```
 
 The Figure 5 embedded in the manuscript DOCX can be checked with:
