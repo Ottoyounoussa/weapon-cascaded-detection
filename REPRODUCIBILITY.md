@@ -147,7 +147,7 @@ against each other.
 |---|---|---|
 | 1 | `figures/fig1_pipeline_diagram.png` | `3160c7ab5c35a8cb44f705753f0bf359` |
 | 2 | `figures/fig2_classifier_ablation.png` | `8ed5d6c868f34551ab9738a3847ec9d2` |
-| 3 | `figures/fig3_fpr_stratified.png` | `bbcca7b5a3ea4b551db7cf8bac1d098f` |
+| 3 | `figures/fig3_fpr_stratified.png` | `5e2fee064f3862f37aed2f944218c9a7` |
 | 4 | `figures/fig4_cross_domain.png` | `eb82b5f2b53fa94b9b37628492e1a054` |
 | 5 | `figures/fig5_pareto_tradeoff.png` | `3be9db70da5067b48d6847418a361919` |
 | 6 | `figures/fig6_qualitative_examples.png` | `6fd29fd17e406c0f7f6681b3537a5172` |
@@ -191,9 +191,9 @@ images; it lists the file names, detections, verifier scores, crops and the disp
 
 ### Environment and commands
 
-Figures 1 to 4 were obtained byte-identically with matplotlib 3.11.2 (pip wheel, Python >= 3.11),
-numpy 2.2.6 and the serif font resolving to Liberation Serif. Figures 5 and 6 were obtained with Python 3.10.19,
-matplotlib 3.10.8, numpy 2.2.6, torch 2.5.1, ultralytics 8.4.115, opencv-python 4.12.0 and the DejaVu Sans font. Another
+Figures 1, 2 and 4 were obtained byte-identically with matplotlib 3.11.2 (pip wheel, Python >= 3.11),
+numpy 2.2.6 and the serif font resolving to Liberation Serif. Figures 3, 5 and 6 were obtained with Python 3.10.19,
+matplotlib 3.10.8, numpy 2.2.6, torch 2.5.1, ultralytics 8.4.115, opencv-python 4.12.0 and the DejaVu Sans font (Figure 3: sans-serif font resolving to Liberation Sans). Another
 matplotlib version or font gives figures with the same plotted content but a different MD5; the JSON
 result files do not depend on the plotting environment.
 

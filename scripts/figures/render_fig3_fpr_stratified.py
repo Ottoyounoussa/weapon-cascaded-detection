@@ -1,89 +1,129 @@
 """Fig. 3 -- stratified false positive rate at confidence 0.25, baseline vs. CONFIG-A.
 
-Bar heights are the point estimates on the 2,358-frame test split
-(results/statistics/definitive_comparison_q2_raw.json); error bars are the 95 %
-percentile bootstrap intervals (1,000 resamples, seed 42) from
-results/statistics/ci_metrics_config_a.json. A category is marked when the two
-95 % intervals do not overlap.
-Output: figures/fig3_fpr_stratified.png
+Bar heights are the point estimates on the 2,358-frame test split; error bars are the 95 % video-level
+percentile bootstrap intervals (clips resampled within each category, 1,000 resamples, seed 42), read from
+results/statistics/video_level_ci.json (written by scripts/video_level_ci.py). Point estimates are printed
+above the bars. The relative reduction of CONFIG-A with respect to the baseline is printed below each
+category; it is shown in grey (#B0B0B0) when the 95 % interval of the paired per-video difference
+(CONFIG-A - baseline) includes 0, in dark grey (#444444) otherwise. Palette: baseline #4A6572,
+CONFIG-A #D97A3E.
+
+Note on reproducibility: deterministic byte-identical output requires
+a pinned environment (matplotlib, fontconfig, backend). The reference
+MD5 5e2fee064f3862f37aed2f944218c9a7 was produced in the environment
+documented in requirements.txt (Python 3.10.19, matplotlib 3.10.8, numpy 2.2.6,
+Agg backend, sans-serif font resolving to Liberation Sans; see REPRODUCIBILITY.md).
+
+Usage: python scripts/figures/render_fig3_fpr_stratified.py [--video-ci results/statistics/video_level_ci.json]
+                                                            [--out figures/fig3_fpr_stratified.png]
 """
+import argparse
 import json
-import sys
 from pathlib import Path
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-import config as cfg  # noqa: E402
-
-import matplotlib  # noqa: E402
+import matplotlib
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-import numpy as np  # noqa: E402
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
+from matplotlib.offsetbox import AnchoredOffsetbox, DrawingArea, HPacker, TextArea, VPacker
+from matplotlib.transforms import blended_transform_factory
+import numpy as np
+from PIL import Image
 
-STATS = cfg.REPO_ROOT / "results" / "statistics"
-OUT = cfg.REPO_ROOT / "figures" / "fig3_fpr_stratified.png"
+ROOT = Path(__file__).resolve().parents[2]
+ap = argparse.ArgumentParser()
+ap.add_argument("--video-ci", default=str(ROOT / "results" / "statistics" / "video_level_ci.json"))
+ap.add_argument("--out", default=str(ROOT / "figures" / "fig3_fpr_stratified.png"))
+args = ap.parse_args()
+
 CM = 1 / 2.54
-THR = "0.25"
-# Category identifiers as stored in the data files, with display labels and test-split sizes.
-CATEGORIES = [("confusion_sans_arme", "Confusable object,\nno firearm", 471),
-              ("confusion_pure", "Firearm +\nconfusable object", 579),
-              ("armes_propres", "Firearm,\nno confusable object", 905),
-              ("background_pur", "Background\nonly", 403)]
-POINT_KEYS = {"baseline": "baseline@0.25", "pipeline": "pipeline CONFIG-A (baseline@0.25+classifier)"}
+# Identifier in the data files -> name used in the article
+CATEGORIES = [("confusion_sans_arme", "confusion_without_gun"),
+              ("confusion_pure", "confusion_pure"),
+              ("armes_propres", "clean_firearms"),
+              ("background_pur", "pure_background")]
+# key, legend label (bold part, regular part), bar colour, error-bar / value colour
+SYSTEMS = [("baseline@0.25", "Baseline YOLOv8s", "(conf ≥ 0.25)", "#4A6572", "#2E4049"),
+           ("CONFIG-A", "CONFIG-A", "(YOLOv8s + ResNet18 verifier)", "#D97A3E", "#A4531F")]
+TEXT_DARK, TEXT_MID, AXIS_GREY, GRID_GREY = "#222222", "#6B6B6B", "#8A8A8A", "#E3E3E3"
 
 plt.rcParams.update({
-    "font.family": "serif",
-    "font.serif": ["Times New Roman", "Liberation Serif", "Nimbus Roman", "DejaVu Serif"],
-    "font.size": 9, "axes.titlesize": 10, "axes.labelsize": 9, "legend.fontsize": 8,
-    "xtick.labelsize": 8, "ytick.labelsize": 8, "axes.spines.top": False, "axes.spines.right": False,
-    "savefig.dpi": 600,
+    "font.family": "sans-serif",
+    "font.sans-serif": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans"],
+    "font.size": 10, "axes.labelsize": 11.5, "xtick.labelsize": 9.5, "ytick.labelsize": 9.5,
+    "legend.fontsize": 10, "axes.edgecolor": AXIS_GREY, "axes.linewidth": 0.8,
+    "xtick.color": AXIS_GREY, "ytick.color": AXIS_GREY, "xtick.labelcolor": TEXT_DARK,
+    "ytick.labelcolor": TEXT_DARK, "axes.labelcolor": TEXT_DARK,
 })
 
+d = json.loads(Path(args.video_ci).read_text())
+rates, sizes, diffs = d["rates"], d["videos_per_category"], d["paired_differences_pp"]
 
-def main():
-    point = json.load(open(STATS / "definitive_comparison_q2_raw.json"))["configs"]
-    ci = json.load(open(STATS / "ci_metrics_config_a.json"))["in_domain"]
-    fig, ax = plt.subplots(figsize=(16 * CM, 10 * CM))
-    x = np.arange(len(CATEGORIES))
-    w = 0.36
-    styles = {"baseline": ("Baseline YOLOv8s", "#9e9e9e", -w / 2),
-              "pipeline": ("CONFIG-A (YOLOv8s + ResNet18 verifier)", "#2166ac", w / 2)}
-    tops = {}
-    for system, (label, color, dx) in styles.items():
-        vals, lo, hi = [], [], []
-        for cat, _, _ in CATEGORIES:
-            v = 100 * point[POINT_KEYS[system]]["fpr_by_category"][cat]
-            c = ci[system]["fpr_by_category"][cat][THR]
-            vals.append(v)
-            lo.append(v - 100 * c["ci95_low"])
-            hi.append(100 * c["ci95_high"] - v)
-        bars = ax.bar(x + dx, vals, w, color=color, edgecolor="black", linewidth=0.5, label=label,
-                      yerr=[lo, hi], capsize=3, error_kw={"linewidth": 0.8})
-        for xi, v, h in zip(x + dx, vals, hi):
-            ax.text(xi, v + h + 0.15, f"{v:.2f}", ha="center", fontsize=7)
-        tops[system] = [v + h for v, h in zip(vals, hi)]
-    for i, (cat, _, _) in enumerate(CATEGORIES):
-        b = ci["baseline"]["fpr_by_category"][cat][THR]
-        p = ci["pipeline"]["fpr_by_category"][cat][THR]
-        separated = p["ci95_high"] < b["ci95_low"] or b["ci95_high"] < p["ci95_low"]
-        print(f"{cat:20s} baseline CI [{100*b['ci95_low']:.2f}, {100*b['ci95_high']:.2f}]  "
-              f"CONFIG-A CI [{100*p['ci95_low']:.2f}, {100*p['ci95_high']:.2f}]  non-overlapping={separated}")
-        if separated:
-            y = max(tops["baseline"][i], tops["pipeline"][i]) + 0.75
-            ax.plot([i - w / 2, i + w / 2], [y, y], color="black", linewidth=0.8)
-            ax.text(i, y + 0.1, "***", ha="center", fontsize=10)
-    ax.set_xticks(x)
-    ax.set_xticklabels([f"{lab}\n(n = {n})" for _, lab, n in CATEGORIES])
-    ax.set_ylabel("False Positive Rate (%)")
-    ax.set_ylim(0, 10)
-    ax.set_title("False positive rate by frame category at confidence 0.25 (test split, n = 2,358)")
-    ax.grid(axis="y", linewidth=0.4, alpha=0.5)
-    ax.legend(loc="upper right", frameon=False)
-    ax.text(0.99, 0.80, "Error bars: 95 % bootstrap CI\n*** non-overlapping 95 % CIs",
-            transform=ax.transAxes, ha="right", va="top", fontsize=7)
-    fig.tight_layout()
-    fig.savefig(OUT, bbox_inches="tight")
-    print(f"Figure: {OUT.relative_to(cfg.REPO_ROOT)}")
+fig, ax = plt.subplots(figsize=(20 * CM, 11 * CM))
+x = np.arange(len(CATEGORIES)) * 1.0
+w = 0.34
+points = {}
+for k, (key, _, _, color, dark) in enumerate(SYSTEMS):
+    dx = (k - 0.5) * w
+    v = np.array([rates[c][key]["point_pct"] for c, _ in CATEGORIES])
+    lo = np.array([rates[c][key]["ci_video_pct"][0] for c, _ in CATEGORIES])
+    hi = np.array([rates[c][key]["ci_video_pct"][1] for c, _ in CATEGORIES])
+    points[key] = v
+    ax.bar(x + dx, v, w, color=color, edgecolor="white", linewidth=0.5, zorder=2)
+    ax.errorbar(x + dx, v, yerr=[v - lo, hi - v], fmt="none", ecolor=dark, elinewidth=1.0,
+                capsize=3.5, capthick=1.0, zorder=3)
+    for xi, vi, hii in zip(x + dx, v, hi):
+        ax.annotate(f"{vi:.2f}%", (xi, hii), xytext=(0, 3), textcoords="offset points",
+                    ha="center", va="bottom", fontsize=10, fontweight="bold", color=dark, zorder=4)
 
+# Category labels: name (italic monospace), sizes (grey), relative reduction (italic, dark grey)
+tr = blended_transform_factory(ax.transData, ax.transAxes)
+base, conf = points["baseline@0.25"], points["CONFIG-A"]
+for i, (c, name) in enumerate(CATEGORIES):
+    red = 100 * (conf[i] - base[i]) / base[i]
+    # Reduction greyed out when the 95 % CI of the paired per-video difference includes 0
+    lo_d, hi_d = diffs[c]["CONFIG-A - baseline@0.25"]["ci_video"]
+    sig = hi_d < 0 or lo_d > 0
+    ax.annotate(name, (x[i], 0), xycoords=tr, xytext=(0, -8), textcoords="offset points", ha="center",
+                va="top", fontsize=10, family="DejaVu Sans Mono", style="italic", color=TEXT_DARK)
+    ax.annotate(f"({sizes[c]['frames']} frames, {sizes[c]['videos']} clips)", (x[i], 0), xycoords=tr,
+                xytext=(0, -22), textcoords="offset points", ha="center", va="top", fontsize=9, color=TEXT_MID)
+    ax.annotate(f"\u2212{abs(red):.0f}%", (x[i], 0), xycoords=tr, xytext=(0, -35), textcoords="offset points",
+                ha="center", va="top", fontsize=9, style="italic", color="#444444" if sig else "#B0B0B0")
+ax.set_xticks(x)
+ax.set_xticklabels([])
+ax.tick_params(axis="x", length=0)
+ax.set_xlim(x[0] - 0.6, x[-1] + 0.6)
 
-if __name__ == "__main__":
-    main()
+ax.set_ylabel("False positive rate (%)", labelpad=6)
+ax.set_ylim(0, 12)
+ax.set_yticks(range(0, 13, 2))
+ax.tick_params(axis="y", length=3, width=0.8)
+ax.yaxis.grid(True, color=GRID_GREY, linewidth=0.3)
+ax.set_axisbelow(True)
+for s in ("top", "right"):
+    ax.spines[s].set_visible(False)
+
+rows = []
+for _, bold, reg, col, _ in SYSTEMS:
+    sw = DrawingArea(11, 11, 0, 0)
+    sw.add_artist(Rectangle((0, 0), 11, 11, facecolor=col, edgecolor="white", linewidth=0.5))
+    rows.append(HPacker(children=[sw, TextArea(bold, textprops=dict(fontsize=10, fontweight="bold", color=TEXT_DARK)),
+                                  TextArea(reg, textprops=dict(fontsize=10, color=TEXT_DARK))],
+                        align="center", pad=0, sep=4))
+legend_box = VPacker(children=rows, align="left", pad=0, sep=6)
+leg = AnchoredOffsetbox(loc="upper right", child=legend_box, bbox_to_anchor=(1.0, 1.0), bbox_transform=ax.transAxes,
+                        frameon=True, pad=0.55, borderpad=0.0)
+leg.patch.set(edgecolor="#D0D0D0", linewidth=0.5, boxstyle="square,pad=0")
+ax.add_artist(leg)
+fig.subplots_adjust(left=0.075, right=0.99, top=0.97, bottom=0.2)
+fig.canvas.draw()
+bb = leg.get_window_extent(fig.canvas.get_renderer()).transformed(ax.transAxes.inverted())
+ax.text(bb.x1, bb.y0 - 0.03, "Error bars: 95% video-level bootstrap CIs (1000 resamples).\n"
+        "See Table 3 for paired per-video differences and significance.",
+        transform=ax.transAxes, ha="right", va="top", fontsize=9, color=TEXT_MID, linespacing=1.35)
+
+fig.savefig(args.out, dpi=600, facecolor="white", metadata={"Software": None}, pil_kwargs={"optimize": False})
+Image.open(args.out).convert("RGB").save(args.out, dpi=(600, 600))  # opaque RGB, lossless
+for (c, name), b, a in zip(CATEGORIES, base, conf):
+    print(f"{name:22s} {b:.2f}% -> {a:.2f}%  ({100 * (a - b) / b:+.2f}%)")
+print(f"Figure: {args.out}")
